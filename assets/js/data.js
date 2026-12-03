@@ -7,7 +7,7 @@
    ========================================================= */
 window.ELF_DATA = {
   "version": 1,
-  "updatedAt": "2026-12-03T21:29:54.046Z",
+  "updatedAt": "2026-12-03T21:31:07.976Z",
   "settings": {
     "storeName": "The Elf Shop",
     "since": 2013,
@@ -3588,12 +3588,14 @@ window.ELF_DATA = {
       "cat": "kitchen",
       "price": 450,
       "oldPrice": null,
-      "tags": [
-        "new"
-      ],
+      "tags": [],
       "size": "150",
       "hidden": false,
-      "images": [],
+      "images": [
+        "assets/products/korean-style-pot-size-20-mx82keo70.jpg",
+        "assets/products/korean-style-pot-size-20-mx82keo71.jpg",
+        "assets/products/korean-style-pot-size-20-mx82keo72.jpg"
+      ],
       "art": {
         "type": "ramen",
         "c1": "#FFE9E3",
