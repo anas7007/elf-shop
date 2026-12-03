@@ -7,7 +7,7 @@
    ========================================================= */
 window.ELF_DATA = {
   "version": 1,
-  "updatedAt": "2026-12-03T15:11:51.077Z",
+  "updatedAt": "2026-12-03T15:20:31.235Z",
   "settings": {
     "storeName": "The Elf Shop",
     "since": 2013,
@@ -3065,7 +3065,13 @@ window.ELF_DATA = {
       ],
       "size": "10",
       "hidden": false,
-      "images": [],
+      "images": [
+        "assets/products/grape-candy-mx7pbsoy0.jpg",
+        "assets/products/grape-candy-mx7pbsoy1.jpg",
+        "assets/products/grape-candy-mx7pbsoy2.jpg",
+        "assets/products/grape-candy-mx7pbsoy3.jpg",
+        "assets/products/grape-candy-mx7pbsoy4.jpg"
+      ],
       "art": {
         "type": "ramen",
         "c1": "#FFE9E3",
@@ -3078,8 +3084,8 @@ window.ELF_DATA = {
         "ko": ""
       },
       "desc": {
-        "ar": "",
-        "en": "",
+        "ar": "بنبوني بطعم العنب الكوري",
+        "en": "BnBoni Grape Flavor Korean",
         "ko": ""
       },
       "usage": {
