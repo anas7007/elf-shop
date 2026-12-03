@@ -7,7 +7,7 @@
    ========================================================= */
 window.ELF_DATA = {
   "version": 1,
-  "updatedAt": "2026-12-03T15:36:00.211Z",
+  "updatedAt": "2026-12-03T15:40:09.165Z",
   "settings": {
     "storeName": "The Elf Shop",
     "since": 2013,
@@ -3252,9 +3252,14 @@ window.ELF_DATA = {
       "tags": [
         "new"
       ],
-      "size": "350",
+      "size": "30",
       "hidden": false,
-      "images": [],
+      "images": [
+        "assets/products/yogam-chips-mx7q11l60.jpg",
+        "assets/products/yogam-chips-mx7q11l61.jpg",
+        "assets/products/yogam-chips-mx7q11l62.jpg",
+        "assets/products/yogam-chips-mx7q11l63.jpg"
+      ],
       "art": {
         "type": "ramen",
         "c1": "#FFE9E3",
@@ -3263,12 +3268,12 @@ window.ELF_DATA = {
       },
       "name": {
         "ar": "شيبس يوجام",
-        "en": "yogam chips",
+        "en": "yogam chips roasted onion",
         "ko": ""
       },
       "desc": {
-        "ar": "",
-        "en": "",
+        "ar": "شيبسي يوجام بالبصل المكرمل ( كيس واحد ) ",
+        "en": "Caramel Onion Chipsey Ujam (1 pcs)",
         "ko": ""
       },
       "usage": {
