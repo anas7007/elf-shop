@@ -7,7 +7,7 @@
    ========================================================= */
 window.ELF_DATA = {
   "version": 1,
-  "updatedAt": "2026-12-03T21:10:55.295Z",
+  "updatedAt": "2026-12-03T21:18:14.340Z",
   "settings": {
     "storeName": "The Elf Shop",
     "since": 2013,
@@ -3445,7 +3445,14 @@ window.ELF_DATA = {
       ],
       "size": "20",
       "hidden": false,
-      "images": [],
+      "images": [
+        "assets/products/orio-biscuts-mx823tqb0.jpg",
+        "assets/products/orio-biscuts-mx823tqb1.jpg",
+        "assets/products/orio-biscuts-mx823tqb2.jpg",
+        "assets/products/orio-biscuts-mx823tqb3.jpg",
+        "assets/products/orio-biscuts-mx823tqb4.jpg",
+        "assets/products/orio-biscuts-mx823tqb5.jpg"
+      ],
       "art": {
         "type": "ramen",
         "c1": "#FFE9E3",
@@ -3453,13 +3460,13 @@ window.ELF_DATA = {
         "label": "ORIO"
       },
       "name": {
-        "ar": "بسكويت أوريو",
+        "ar": "بسكويت أوريو (قطعه)",
         "en": "orio biscuts",
         "ko": ""
       },
       "desc": {
-        "ar": "",
-        "en": "",
+        "ar": "بسكوت اوريو الكوري النباتي .. بسكوت خفيف وطعم رائع ",
+        "en": "Korean Vegan Oreo Cookies .. Light cookie and great taste",
         "ko": ""
       },
       "usage": {
