@@ -7,7 +7,7 @@
    ========================================================= */
 window.ELF_DATA = {
   "version": 1,
-  "updatedAt": "2026-12-03T20:49:28.456Z",
+  "updatedAt": "2026-12-03T21:05:28.837Z",
   "settings": {
     "storeName": "The Elf Shop",
     "since": 2013,
@@ -3365,7 +3365,16 @@ window.ELF_DATA = {
       ],
       "size": "5",
       "hidden": false,
-      "images": [],
+      "images": [
+        "assets/products/gensing-tea-mx81nf2c0.jpg",
+        "assets/products/gensing-tea-mx81nf2c1.jpg",
+        "assets/products/gensing-tea-mx81nf2c2.jpg",
+        "assets/products/gensing-tea-mx81nf2c3.jpg",
+        "assets/products/gensing-tea-mx81nf2c4.jpg",
+        "assets/products/gensing-tea-mx81nf2c5.jpg",
+        "assets/products/gensing-tea-mx81nf2c6.jpg",
+        "assets/products/gensing-tea-mx81nf2c7.jpg"
+      ],
       "art": {
         "type": "ramen",
         "c1": "#FFE9E3",
@@ -3373,18 +3382,18 @@ window.ELF_DATA = {
         "label": "GENSING"
       },
       "name": {
-        "ar": "شاي جينسينغ",
+        "ar": "شاي جينسينغ باكيت (٣ جرام)",
         "en": "gensing tea",
         "ko": ""
       },
       "desc": {
-        "ar": "",
+        "ar": "​شاي الجينسنغ الكوري الفوري (Korean One Ginseng Tea)\nاستمتع بطعم الجينسنغ الكوري الأصيل وفوائده الطبيعية في ثوانٍ! حبيبات سريعة الذوبان غنية بخلاصة جذور وثمار الجينسنغ الكوري المنتقاة بعناية، تمنحك دفئًا ونشاطًا متجددًا طوال اليوم بنكهة متوازنة ومذاق غني بدون مرارة زائدة. مثالي للتحضير الساخن أو البارد في أي وقت.",
         "en": "",
         "ko": ""
       },
       "usage": {
-        "ar": "",
-        "en": "",
+        "ar": "أفرغ محتوى ظرف واحد (3 جم) في كوب من الماء الساخن أو البارد (80–100 مل)، قلّبه جيدًا حتى يذوب تمامًا، واستمتع به كما هو أو مع إضافة القليل من العسل",
+        "en": "Empty the contents of one container (3g) into a cup of hot or cold water (80–100ml), stir well until it's completely dissolved, and enjoy it as is or with a little added honey",
         "ko": ""
       }
     },
