@@ -7,7 +7,7 @@
    ========================================================= */
 window.ELF_DATA = {
   "version": 1,
-  "updatedAt": "2026-12-03T15:40:09.165Z",
+  "updatedAt": "2026-12-03T20:49:28.456Z",
   "settings": {
     "storeName": "The Elf Shop",
     "since": 2013,
@@ -3321,11 +3321,18 @@ window.ELF_DATA = {
       "price": 60,
       "oldPrice": null,
       "tags": [
-        "new"
+        "best"
       ],
       "size": "13",
       "hidden": false,
-      "images": [],
+      "images": [
+        "assets/products/kim-nori-mx812u120.jpg",
+        "assets/products/kim-nori-mx812u121.jpg",
+        "assets/products/kim-nori-mx812u122.jpg",
+        "assets/products/kim-nori-mx812u123.jpg",
+        "assets/products/kim-nori-mx812u124.jpg",
+        "assets/products/kim-nori-mx812u125.jpg"
+      ],
       "art": {
         "type": "ramen",
         "c1": "#FFE9E3",
@@ -3333,13 +3340,13 @@ window.ELF_DATA = {
         "label": "KIM"
       },
       "name": {
-        "ar": "كيم نوري",
+        "ar": "كيم نوري (مجموعه من ٥ ورقات)",
         "en": "kim nori",
         "ko": ""
       },
       "desc": {
-        "ar": "",
-        "en": "",
+        "ar": "ورق نوري من اجود الانواع الكوريه لعمل الكيمباب الكوري او السوشي ",
+        "en": "Korean Nori Seaweed Sheets from the finest Korean types for making Korean Kimbap or Sushi",
         "ko": ""
       },
       "usage": {
