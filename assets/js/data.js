@@ -7,7 +7,7 @@
    ========================================================= */
 window.ELF_DATA = {
   "version": 1,
-  "updatedAt": "2026-12-03T21:05:28.837Z",
+  "updatedAt": "2026-12-03T21:10:55.295Z",
   "settings": {
     "storeName": "The Elf Shop",
     "since": 2013,
@@ -3403,11 +3403,16 @@ window.ELF_DATA = {
       "price": 35,
       "oldPrice": null,
       "tags": [
-        "new"
+        "best"
       ],
       "size": "15",
       "hidden": false,
-      "images": [],
+      "images": [
+        "assets/products/gensing-liqued-mx81ueyn0.jpg",
+        "assets/products/gensing-liqued-mx81ueyn1.jpg",
+        "assets/products/gensing-liqued-mx81ueyn2.jpg",
+        "assets/products/gensing-liqued-mx81ueyn3.jpg"
+      ],
       "art": {
         "type": "ramen",
         "c1": "#FFE9E3",
@@ -3415,17 +3420,17 @@ window.ELF_DATA = {
         "label": "GENSING"
       },
       "name": {
-        "ar": "جينسينغ سائل",
+        "ar": "جينسينغ سائل باكيت (١٢ جرام )",
         "en": "gensing liqued",
         "ko": ""
       },
       "desc": {
-        "ar": "",
-        "en": "",
+        "ar": "​ستيك خلاصة الجينسنغ الأحمر الكوري وفطر الريشي الذهبي (6 سنوات)\nجرعتكِ اليومية المركزة من الطاقة والحيوية في عبوة عملية سهلة الاستخدام! يجمع هذا المستخلص الفاخر بين فوائد الجينسنغ الأحمر الكوري المعتق لمدة 6 سنوات وخلاصة فطر الريشي الذهبي (لينجزي) لدعم النشاط البدني والذهني وتعزيز المناعة. جاهز للتناول مباشرة في أي وقت ومكان دون الحاجة لتحضير.",
+        "en": "​Red Ginseng Korean Extract Stick and Golden Reishi Mushroom (6 years)\nYour daily concentrated dose of energy and vitality in a practical and easy-to-use package! This luxurious extract combines the benefits of 6-year-old matured Red Korean Ginseng and Golden Reishi Mushroom (Lingzhi) extract to support physical and mental activity and boost immunity. Ready to consume directly at any time and place without the need for preparation.",
         "ko": ""
       },
       "usage": {
-        "ar": "",
+        "ar": "يُتناول ظرف واحد يوميًا مباشرة من العبوة أو يُخفف في القليل من الماء الدافئ أو البارد حسب الرغبة.",
         "en": "",
         "ko": ""
       }
