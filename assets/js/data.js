@@ -7,7 +7,7 @@
    ========================================================= */
 window.ELF_DATA = {
   "version": 1,
-  "updatedAt": "2026-12-03T15:20:31.235Z",
+  "updatedAt": "2026-12-03T15:29:35.132Z",
   "settings": {
     "storeName": "The Elf Shop",
     "since": 2013,
@@ -3133,11 +3133,17 @@ window.ELF_DATA = {
       "price": 100,
       "oldPrice": null,
       "tags": [
-        "new"
+        "best"
       ],
       "size": "20",
       "hidden": false,
-      "images": [],
+      "images": [
+        "assets/products/stales-chopstisks-mx7pngd80.jpg",
+        "assets/products/stales-chopstisks-mx7pngd81.jpg",
+        "assets/products/stales-chopstisks-mx7pngd82.jpg",
+        "assets/products/stales-chopstisks-mx7pngd83.jpg",
+        "assets/products/stales-chopstisks-mx7pngd84.jpg"
+      ],
       "art": {
         "type": "ramen",
         "c1": "#FFE9E3",
@@ -3145,8 +3151,8 @@ window.ELF_DATA = {
         "label": "STALES"
       },
       "name": {
-        "ar": "أعواد أكل متجففة",
-        "en": "stales chopstisks",
+        "ar": "أعواد أكل ستالس",
+        "en": "Stainless steel chopstisks",
         "ko": ""
       },
       "desc": {
