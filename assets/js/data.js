@@ -7,7 +7,7 @@
    ========================================================= */
 window.ELF_DATA = {
   "version": 1,
-  "updatedAt": "2026-12-03T15:29:35.132Z",
+  "updatedAt": "2026-12-03T15:33:19.857Z",
   "settings": {
     "storeName": "The Elf Shop",
     "since": 2013,
@@ -3172,11 +3172,16 @@ window.ELF_DATA = {
       "price": 60,
       "oldPrice": null,
       "tags": [
-        "new"
+        "best"
       ],
       "size": "20",
       "hidden": false,
-      "images": [],
+      "images": [
+        "assets/products/wooden-chopstisks-mx7ps9rj0.jpg",
+        "assets/products/wooden-chopstisks-mx7ps9rj1.jpg",
+        "assets/products/wooden-chopstisks-mx7ps9rj2.jpg",
+        "assets/products/wooden-chopstisks-mx7ps9rj3.jpg"
+      ],
       "art": {
         "type": "ramen",
         "c1": "#FFE9E3",
