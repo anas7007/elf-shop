@@ -7,7 +7,7 @@
    ========================================================= */
 window.ELF_DATA = {
   "version": 1,
-  "updatedAt": "2026-11-27T22:39:39.629Z",
+  "updatedAt": "2026-12-03T15:11:51.077Z",
   "settings": {
     "storeName": "The Elf Shop",
     "since": 2013,
@@ -162,6 +162,44 @@ window.ELF_DATA = {
         "ar": "مشابك، ميداليات وأكثر",
         "en": "Clips, keychains & more",
         "ko": "헤어클립, 키링 등"
+      }
+    },
+    {
+      "id": "kpop-product",
+      "art": {
+        "type": "bottle",
+        "c1": "#E8ECFF",
+        "c2": "#2B35D8",
+        "label": ""
+      },
+      "name": {
+        "ar": "منتج كي بوب",
+        "en": "kpop product",
+        "ko": ""
+      },
+      "desc": {
+        "ar": "",
+        "en": "",
+        "ko": ""
+      }
+    },
+    {
+      "id": "culture-product",
+      "art": {
+        "type": "bottle",
+        "c1": "#E8ECFF",
+        "c2": "#2B35D8",
+        "label": ""
+      },
+      "name": {
+        "ar": "منتج ثقافي",
+        "en": "culture product",
+        "ko": ""
+      },
+      "desc": {
+        "ar": "",
+        "en": "",
+        "ko": ""
       }
     }
   ],
@@ -2966,6 +3004,1826 @@ window.ELF_DATA = {
       "name": {
         "ar": "مديهيل ماسك ورقي بيرش ديرما بلاس",
         "en": "mediheal birch dermaplus mask",
+        "ko": ""
+      },
+      "desc": {
+        "ar": "",
+        "en": "",
+        "ko": ""
+      },
+      "usage": {
+        "ar": "",
+        "en": "",
+        "ko": ""
+      }
+    },
+    {
+      "id": "maxim-coffe",
+      "cat": "kitchen",
+      "price": 25,
+      "oldPrice": null,
+      "tags": [
+        "best"
+      ],
+      "size": "15",
+      "hidden": false,
+      "images": [
+        "assets/products/maxim-coffe-mx7p0nc30.jpg",
+        "assets/products/maxim-coffe-mx7p0nc31.jpg",
+        "assets/products/maxim-coffe-mx7p0nc32.jpg",
+        "assets/products/maxim-coffe-mx7p0nc33.jpg"
+      ],
+      "art": {
+        "type": "ramen",
+        "c1": "#FFE9E3",
+        "c2": "#D7261E",
+        "label": "MAXIM"
+      },
+      "name": {
+        "ar": "ماكسيم قهوة",
+        "en": "maxim coffe",
+        "ko": ""
+      },
+      "desc": {
+        "ar": "استمتع بطعم قهوه ماكسيم موكا الكوريه ",
+        "en": "Enjoy the taste of MAXIM Mocha Korean coffee",
+        "ko": ""
+      },
+      "usage": {
+        "ar": "يضاف اليها نصف كوب ماء او لبن وتقلب ",
+        "en": "Add half a cup of water or milk and stir",
+        "ko": ""
+      }
+    },
+    {
+      "id": "grape-candy",
+      "cat": "kitchen",
+      "price": 15,
+      "oldPrice": null,
+      "tags": [
+        "new"
+      ],
+      "size": "10",
+      "hidden": false,
+      "images": [],
+      "art": {
+        "type": "ramen",
+        "c1": "#FFE9E3",
+        "c2": "#D7261E",
+        "label": "GRAPE"
+      },
+      "name": {
+        "ar": "حلوى عنب",
+        "en": "grape candy",
+        "ko": ""
+      },
+      "desc": {
+        "ar": "",
+        "en": "",
+        "ko": ""
+      },
+      "usage": {
+        "ar": "",
+        "en": "",
+        "ko": ""
+      }
+    },
+    {
+      "id": "chopsticks-case",
+      "cat": "kitchen",
+      "price": 60,
+      "oldPrice": null,
+      "tags": [
+        "new"
+      ],
+      "size": "70",
+      "hidden": false,
+      "images": [],
+      "art": {
+        "type": "ramen",
+        "c1": "#FFE9E3",
+        "c2": "#D7261E",
+        "label": "CHOPSTICKS"
+      },
+      "name": {
+        "ar": "غلاف لأعواد الأكل",
+        "en": "chopsticks case",
+        "ko": ""
+      },
+      "desc": {
+        "ar": "",
+        "en": "",
+        "ko": ""
+      },
+      "usage": {
+        "ar": "",
+        "en": "",
+        "ko": ""
+      }
+    },
+    {
+      "id": "stales-chopstisks",
+      "cat": "kitchen",
+      "price": 100,
+      "oldPrice": null,
+      "tags": [
+        "new"
+      ],
+      "size": "20",
+      "hidden": false,
+      "images": [],
+      "art": {
+        "type": "ramen",
+        "c1": "#FFE9E3",
+        "c2": "#D7261E",
+        "label": "STALES"
+      },
+      "name": {
+        "ar": "أعواد أكل متجففة",
+        "en": "stales chopstisks",
+        "ko": ""
+      },
+      "desc": {
+        "ar": "",
+        "en": "",
+        "ko": ""
+      },
+      "usage": {
+        "ar": "",
+        "en": "",
+        "ko": ""
+      }
+    },
+    {
+      "id": "wooden-chopstisks",
+      "cat": "kitchen",
+      "price": 60,
+      "oldPrice": null,
+      "tags": [
+        "new"
+      ],
+      "size": "20",
+      "hidden": false,
+      "images": [],
+      "art": {
+        "type": "ramen",
+        "c1": "#FFE9E3",
+        "c2": "#D7261E",
+        "label": "WOODEN"
+      },
+      "name": {
+        "ar": "أعواد أكل خشبية",
+        "en": "wooden chopstisks",
+        "ko": ""
+      },
+      "desc": {
+        "ar": "",
+        "en": "",
+        "ko": ""
+      },
+      "usage": {
+        "ar": "",
+        "en": "",
+        "ko": ""
+      }
+    },
+    {
+      "id": "maxim-coffe-arabica",
+      "cat": "kitchen",
+      "price": 25,
+      "oldPrice": null,
+      "tags": [
+        "new"
+      ],
+      "size": "15",
+      "hidden": false,
+      "images": [],
+      "art": {
+        "type": "ramen",
+        "c1": "#FFE9E3",
+        "c2": "#D7261E",
+        "label": "MAXIM"
+      },
+      "name": {
+        "ar": "ماكسيم قهوة عربيكا",
+        "en": "maxim coffe arabica",
+        "ko": ""
+      },
+      "desc": {
+        "ar": "",
+        "en": "",
+        "ko": ""
+      },
+      "usage": {
+        "ar": "",
+        "en": "",
+        "ko": ""
+      }
+    },
+    {
+      "id": "yogam-chips",
+      "cat": "kitchen",
+      "price": 65,
+      "oldPrice": null,
+      "tags": [
+        "new"
+      ],
+      "size": "350",
+      "hidden": false,
+      "images": [],
+      "art": {
+        "type": "ramen",
+        "c1": "#FFE9E3",
+        "c2": "#D7261E",
+        "label": "YOGAM"
+      },
+      "name": {
+        "ar": "شيبس يوجام",
+        "en": "yogam chips",
+        "ko": ""
+      },
+      "desc": {
+        "ar": "",
+        "en": "",
+        "ko": ""
+      },
+      "usage": {
+        "ar": "",
+        "en": "",
+        "ko": ""
+      }
+    },
+    {
+      "id": "bibigo-ramen",
+      "cat": "kitchen",
+      "price": 100,
+      "oldPrice": null,
+      "tags": [
+        "new"
+      ],
+      "size": "100",
+      "hidden": false,
+      "images": [],
+      "art": {
+        "type": "ramen",
+        "c1": "#FFE9E3",
+        "c2": "#D7261E",
+        "label": "BIBIGO"
+      },
+      "name": {
+        "ar": "بيبيغو رامن",
+        "en": "bibigo ramen",
+        "ko": ""
+      },
+      "desc": {
+        "ar": "",
+        "en": "",
+        "ko": ""
+      },
+      "usage": {
+        "ar": "",
+        "en": "",
+        "ko": ""
+      }
+    },
+    {
+      "id": "kim-nori",
+      "cat": "kitchen",
+      "price": 60,
+      "oldPrice": null,
+      "tags": [
+        "new"
+      ],
+      "size": "13",
+      "hidden": false,
+      "images": [],
+      "art": {
+        "type": "ramen",
+        "c1": "#FFE9E3",
+        "c2": "#D7261E",
+        "label": "KIM"
+      },
+      "name": {
+        "ar": "كيم نوري",
+        "en": "kim nori",
+        "ko": ""
+      },
+      "desc": {
+        "ar": "",
+        "en": "",
+        "ko": ""
+      },
+      "usage": {
+        "ar": "",
+        "en": "",
+        "ko": ""
+      }
+    },
+    {
+      "id": "gensing-tea",
+      "cat": "kitchen",
+      "price": 35,
+      "oldPrice": null,
+      "tags": [
+        "new"
+      ],
+      "size": "5",
+      "hidden": false,
+      "images": [],
+      "art": {
+        "type": "ramen",
+        "c1": "#FFE9E3",
+        "c2": "#D7261E",
+        "label": "GENSING"
+      },
+      "name": {
+        "ar": "شاي جينسينغ",
+        "en": "gensing tea",
+        "ko": ""
+      },
+      "desc": {
+        "ar": "",
+        "en": "",
+        "ko": ""
+      },
+      "usage": {
+        "ar": "",
+        "en": "",
+        "ko": ""
+      }
+    },
+    {
+      "id": "gensing-liqued",
+      "cat": "kitchen",
+      "price": 35,
+      "oldPrice": null,
+      "tags": [
+        "new"
+      ],
+      "size": "15",
+      "hidden": false,
+      "images": [],
+      "art": {
+        "type": "ramen",
+        "c1": "#FFE9E3",
+        "c2": "#D7261E",
+        "label": "GENSING"
+      },
+      "name": {
+        "ar": "جينسينغ سائل",
+        "en": "gensing liqued",
+        "ko": ""
+      },
+      "desc": {
+        "ar": "",
+        "en": "",
+        "ko": ""
+      },
+      "usage": {
+        "ar": "",
+        "en": "",
+        "ko": ""
+      }
+    },
+    {
+      "id": "orio-biscuts",
+      "cat": "kitchen",
+      "price": 65,
+      "oldPrice": null,
+      "tags": [
+        "new"
+      ],
+      "size": "20",
+      "hidden": false,
+      "images": [],
+      "art": {
+        "type": "ramen",
+        "c1": "#FFE9E3",
+        "c2": "#D7261E",
+        "label": "ORIO"
+      },
+      "name": {
+        "ar": "بسكويت أوريو",
+        "en": "orio biscuts",
+        "ko": ""
+      },
+      "desc": {
+        "ar": "",
+        "en": "",
+        "ko": ""
+      },
+      "usage": {
+        "ar": "",
+        "en": "",
+        "ko": ""
+      }
+    },
+    {
+      "id": "barley-biscuits",
+      "cat": "kitchen",
+      "price": 65,
+      "oldPrice": null,
+      "tags": [
+        "new"
+      ],
+      "size": "20",
+      "hidden": false,
+      "images": [],
+      "art": {
+        "type": "ramen",
+        "c1": "#FFE9E3",
+        "c2": "#D7261E",
+        "label": "BARLEY"
+      },
+      "name": {
+        "ar": "بسكويت الشعير",
+        "en": "barley biscuits",
+        "ko": ""
+      },
+      "desc": {
+        "ar": "",
+        "en": "",
+        "ko": ""
+      },
+      "usage": {
+        "ar": "",
+        "en": "",
+        "ko": ""
+      }
+    },
+    {
+      "id": "korean-style-pot-size-14",
+      "cat": "kitchen",
+      "price": 400,
+      "oldPrice": null,
+      "tags": [
+        "new"
+      ],
+      "size": "100",
+      "hidden": false,
+      "images": [],
+      "art": {
+        "type": "ramen",
+        "c1": "#FFE9E3",
+        "c2": "#D7261E",
+        "label": "KOREAN-STY"
+      },
+      "name": {
+        "ar": "إناء بالطراز الكوري حجم 14",
+        "en": "Korean-style pot size 14",
+        "ko": ""
+      },
+      "desc": {
+        "ar": "",
+        "en": "",
+        "ko": ""
+      },
+      "usage": {
+        "ar": "",
+        "en": "",
+        "ko": ""
+      }
+    },
+    {
+      "id": "korean-style-pot-size-16",
+      "cat": "kitchen",
+      "price": 400,
+      "oldPrice": null,
+      "tags": [
+        "new"
+      ],
+      "size": "100",
+      "hidden": false,
+      "images": [],
+      "art": {
+        "type": "ramen",
+        "c1": "#FFE9E3",
+        "c2": "#D7261E",
+        "label": "KOREAN-STY"
+      },
+      "name": {
+        "ar": "إناء بالطراز الكوري حجم 16",
+        "en": "Korean-style pot size 16",
+        "ko": ""
+      },
+      "desc": {
+        "ar": "",
+        "en": "",
+        "ko": ""
+      },
+      "usage": {
+        "ar": "",
+        "en": "",
+        "ko": ""
+      }
+    },
+    {
+      "id": "korean-style-pot-size-20",
+      "cat": "kitchen",
+      "price": 450,
+      "oldPrice": null,
+      "tags": [
+        "new"
+      ],
+      "size": "150",
+      "hidden": false,
+      "images": [],
+      "art": {
+        "type": "ramen",
+        "c1": "#FFE9E3",
+        "c2": "#D7261E",
+        "label": "KOREAN-STY"
+      },
+      "name": {
+        "ar": "إناء بالطراز الكوري حجم 20",
+        "en": "Korean-style pot size 20",
+        "ko": ""
+      },
+      "desc": {
+        "ar": "",
+        "en": "",
+        "ko": ""
+      },
+      "usage": {
+        "ar": "",
+        "en": "",
+        "ko": ""
+      }
+    },
+    {
+      "id": "korean-style-pot-size-22",
+      "cat": "kitchen",
+      "price": 450,
+      "oldPrice": null,
+      "tags": [
+        "new"
+      ],
+      "size": "150",
+      "hidden": false,
+      "images": [],
+      "art": {
+        "type": "ramen",
+        "c1": "#FFE9E3",
+        "c2": "#D7261E",
+        "label": "KOREAN-STY"
+      },
+      "name": {
+        "ar": "إناء بالطراز الكوري حجم 22",
+        "en": "Korean-style pot size 22",
+        "ko": ""
+      },
+      "desc": {
+        "ar": "",
+        "en": "",
+        "ko": ""
+      },
+      "usage": {
+        "ar": "",
+        "en": "",
+        "ko": ""
+      }
+    },
+    {
+      "id": "bt21-bracelets",
+      "cat": "kpop-product",
+      "price": 5,
+      "oldPrice": null,
+      "tags": [
+        "new"
+      ],
+      "size": "",
+      "hidden": false,
+      "images": [],
+      "art": {
+        "type": "bottle",
+        "c1": "#E8ECFF",
+        "c2": "#2B35D8",
+        "label": "BT21"
+      },
+      "name": {
+        "ar": "سلاسل bt21",
+        "en": "bt21 Bracelets",
+        "ko": ""
+      },
+      "desc": {
+        "ar": "",
+        "en": "",
+        "ko": ""
+      },
+      "usage": {
+        "ar": "",
+        "en": "",
+        "ko": ""
+      }
+    },
+    {
+      "id": "a4-notebook",
+      "cat": "kpop-product",
+      "price": 60,
+      "oldPrice": null,
+      "tags": [
+        "new"
+      ],
+      "size": "",
+      "hidden": false,
+      "images": [],
+      "art": {
+        "type": "bottle",
+        "c1": "#E8ECFF",
+        "c2": "#2B35D8",
+        "label": "A4"
+      },
+      "name": {
+        "ar": "دفتر ملاحظات a4",
+        "en": "a4 notebook",
+        "ko": ""
+      },
+      "desc": {
+        "ar": "",
+        "en": "",
+        "ko": ""
+      },
+      "usage": {
+        "ar": "",
+        "en": "",
+        "ko": ""
+      }
+    },
+    {
+      "id": "a5-notebook",
+      "cat": "kpop-product",
+      "price": 35,
+      "oldPrice": null,
+      "tags": [
+        "new"
+      ],
+      "size": "",
+      "hidden": false,
+      "images": [],
+      "art": {
+        "type": "bottle",
+        "c1": "#E8ECFF",
+        "c2": "#2B35D8",
+        "label": "A5"
+      },
+      "name": {
+        "ar": "دفتر ملاحظات a5",
+        "en": "a5 notebook",
+        "ko": ""
+      },
+      "desc": {
+        "ar": "",
+        "en": "",
+        "ko": ""
+      },
+      "usage": {
+        "ar": "",
+        "en": "",
+        "ko": ""
+      }
+    },
+    {
+      "id": "small-maket",
+      "cat": "kpop-product",
+      "price": 35,
+      "oldPrice": null,
+      "tags": [
+        "new"
+      ],
+      "size": "",
+      "hidden": false,
+      "images": [],
+      "art": {
+        "type": "bottle",
+        "c1": "#E8ECFF",
+        "c2": "#2B35D8",
+        "label": "SMALL"
+      },
+      "name": {
+        "ar": "سوق صغير",
+        "en": "small maket",
+        "ko": ""
+      },
+      "desc": {
+        "ar": "",
+        "en": "",
+        "ko": ""
+      },
+      "usage": {
+        "ar": "",
+        "en": "",
+        "ko": ""
+      }
+    },
+    {
+      "id": "kpop-key-chain",
+      "cat": "kpop-product",
+      "price": 20,
+      "oldPrice": null,
+      "tags": [
+        "new"
+      ],
+      "size": "",
+      "hidden": false,
+      "images": [],
+      "art": {
+        "type": "bottle",
+        "c1": "#E8ECFF",
+        "c2": "#2B35D8",
+        "label": "KPOP"
+      },
+      "name": {
+        "ar": "سلسلة مفتاح كي بوب",
+        "en": "kpop key chain",
+        "ko": ""
+      },
+      "desc": {
+        "ar": "",
+        "en": "",
+        "ko": ""
+      },
+      "usage": {
+        "ar": "",
+        "en": "",
+        "ko": ""
+      }
+    },
+    {
+      "id": "coaster",
+      "cat": "kpop-product",
+      "price": 20,
+      "oldPrice": null,
+      "tags": [
+        "new"
+      ],
+      "size": "",
+      "hidden": false,
+      "images": [],
+      "art": {
+        "type": "bottle",
+        "c1": "#E8ECFF",
+        "c2": "#2B35D8",
+        "label": "COASTER"
+      },
+      "name": {
+        "ar": "كوبستر",
+        "en": "coaster",
+        "ko": ""
+      },
+      "desc": {
+        "ar": "",
+        "en": "",
+        "ko": ""
+      },
+      "usage": {
+        "ar": "",
+        "en": "",
+        "ko": ""
+      }
+    },
+    {
+      "id": "mugs",
+      "cat": "kpop-product",
+      "price": 60,
+      "oldPrice": null,
+      "tags": [
+        "new"
+      ],
+      "size": "",
+      "hidden": false,
+      "images": [],
+      "art": {
+        "type": "bottle",
+        "c1": "#E8ECFF",
+        "c2": "#2B35D8",
+        "label": "MUGS"
+      },
+      "name": {
+        "ar": "كوبات",
+        "en": "mugs",
+        "ko": ""
+      },
+      "desc": {
+        "ar": "",
+        "en": "",
+        "ko": ""
+      },
+      "usage": {
+        "ar": "",
+        "en": "",
+        "ko": ""
+      }
+    },
+    {
+      "id": "exo-bag",
+      "cat": "kpop-product",
+      "price": 200,
+      "oldPrice": null,
+      "tags": [
+        "new"
+      ],
+      "size": "",
+      "hidden": false,
+      "images": [],
+      "art": {
+        "type": "bottle",
+        "c1": "#E8ECFF",
+        "c2": "#2B35D8",
+        "label": "EXO"
+      },
+      "name": {
+        "ar": "حقيبة إكسو",
+        "en": "exo bag",
+        "ko": ""
+      },
+      "desc": {
+        "ar": "",
+        "en": "",
+        "ko": ""
+      },
+      "usage": {
+        "ar": "",
+        "en": "",
+        "ko": ""
+      }
+    },
+    {
+      "id": "kpop-bag",
+      "cat": "kpop-product",
+      "price": 200,
+      "oldPrice": null,
+      "tags": [
+        "new"
+      ],
+      "size": "",
+      "hidden": false,
+      "images": [],
+      "art": {
+        "type": "bottle",
+        "c1": "#E8ECFF",
+        "c2": "#2B35D8",
+        "label": "KPOP"
+      },
+      "name": {
+        "ar": "حقيبة كي بوب",
+        "en": "kpop bag",
+        "ko": ""
+      },
+      "desc": {
+        "ar": "",
+        "en": "",
+        "ko": ""
+      },
+      "usage": {
+        "ar": "",
+        "en": "",
+        "ko": ""
+      }
+    },
+    {
+      "id": "enimi-bag",
+      "cat": "kpop-product",
+      "price": 200,
+      "oldPrice": null,
+      "tags": [
+        "new"
+      ],
+      "size": "",
+      "hidden": false,
+      "images": [],
+      "art": {
+        "type": "bottle",
+        "c1": "#E8ECFF",
+        "c2": "#2B35D8",
+        "label": "ENIMI"
+      },
+      "name": {
+        "ar": "حقيبة إينيمي",
+        "en": "enimi bag",
+        "ko": ""
+      },
+      "desc": {
+        "ar": "",
+        "en": "",
+        "ko": ""
+      },
+      "usage": {
+        "ar": "",
+        "en": "",
+        "ko": ""
+      }
+    },
+    {
+      "id": "kpop-poster",
+      "cat": "kpop-product",
+      "price": 10,
+      "oldPrice": null,
+      "tags": [
+        "new"
+      ],
+      "size": "",
+      "hidden": false,
+      "images": [],
+      "art": {
+        "type": "bottle",
+        "c1": "#E8ECFF",
+        "c2": "#2B35D8",
+        "label": "KPOP"
+      },
+      "name": {
+        "ar": "بوستر كي بوب",
+        "en": "kpop poster",
+        "ko": ""
+      },
+      "desc": {
+        "ar": "",
+        "en": "",
+        "ko": ""
+      },
+      "usage": {
+        "ar": "",
+        "en": "",
+        "ko": ""
+      }
+    },
+    {
+      "id": "dreams-cape-1st-mini-album",
+      "cat": "kpop-product",
+      "price": 1000,
+      "oldPrice": null,
+      "tags": [
+        "new"
+      ],
+      "size": "",
+      "hidden": false,
+      "images": [],
+      "art": {
+        "type": "bottle",
+        "c1": "#E8ECFF",
+        "c2": "#2B35D8",
+        "label": "DREAMS"
+      },
+      "name": {
+        "ar": "أحلام كيب ألبوم مصغر الأول",
+        "en": "dreams cape 1st mini album",
+        "ko": ""
+      },
+      "desc": {
+        "ar": "",
+        "en": "",
+        "ko": ""
+      },
+      "usage": {
+        "ar": "",
+        "en": "",
+        "ko": ""
+      }
+    },
+    {
+      "id": "korean-traditional-drum-key-chain",
+      "cat": "culture-product",
+      "price": 200,
+      "oldPrice": null,
+      "tags": [
+        "new"
+      ],
+      "size": "",
+      "hidden": false,
+      "images": [],
+      "art": {
+        "type": "bottle",
+        "c1": "#E8ECFF",
+        "c2": "#2B35D8",
+        "label": "KOREAN"
+      },
+      "name": {
+        "ar": "سلسلة مفتاح طبل تقليدي كوري",
+        "en": "korean traditional drum key chain",
+        "ko": ""
+      },
+      "desc": {
+        "ar": "",
+        "en": "",
+        "ko": ""
+      },
+      "usage": {
+        "ar": "",
+        "en": "",
+        "ko": ""
+      }
+    },
+    {
+      "id": "traditional-card-pack-of-2",
+      "cat": "culture-product",
+      "price": 100,
+      "oldPrice": null,
+      "tags": [
+        "new"
+      ],
+      "size": "",
+      "hidden": false,
+      "images": [],
+      "art": {
+        "type": "bottle",
+        "c1": "#E8ECFF",
+        "c2": "#2B35D8",
+        "label": "TRADITIONA"
+      },
+      "name": {
+        "ar": "عبوة بطاقات تقليدية من 2",
+        "en": "traditional card pack of 2",
+        "ko": ""
+      },
+      "desc": {
+        "ar": "",
+        "en": "",
+        "ko": ""
+      },
+      "usage": {
+        "ar": "",
+        "en": "",
+        "ko": ""
+      }
+    },
+    {
+      "id": "socks",
+      "cat": "culture-product",
+      "price": 45,
+      "oldPrice": null,
+      "tags": [
+        "new"
+      ],
+      "size": "",
+      "hidden": false,
+      "images": [],
+      "art": {
+        "type": "bottle",
+        "c1": "#E8ECFF",
+        "c2": "#2B35D8",
+        "label": "SOCKS"
+      },
+      "name": {
+        "ar": "جوارب",
+        "en": "socks",
+        "ko": ""
+      },
+      "desc": {
+        "ar": "",
+        "en": "",
+        "ko": ""
+      },
+      "usage": {
+        "ar": "",
+        "en": "",
+        "ko": ""
+      }
+    },
+    {
+      "id": "face-mask",
+      "cat": "culture-product",
+      "price": 150,
+      "oldPrice": null,
+      "tags": [
+        "new"
+      ],
+      "size": "",
+      "hidden": false,
+      "images": [],
+      "art": {
+        "type": "bottle",
+        "c1": "#E8ECFF",
+        "c2": "#2B35D8",
+        "label": "FACE"
+      },
+      "name": {
+        "ar": "ماسك وجه",
+        "en": "face mask",
+        "ko": ""
+      },
+      "desc": {
+        "ar": "",
+        "en": "",
+        "ko": ""
+      },
+      "usage": {
+        "ar": "",
+        "en": "",
+        "ko": ""
+      }
+    },
+    {
+      "id": "korean-mobile-accessories",
+      "cat": "culture-product",
+      "price": 70,
+      "oldPrice": null,
+      "tags": [
+        "new"
+      ],
+      "size": "",
+      "hidden": false,
+      "images": [],
+      "art": {
+        "type": "bottle",
+        "c1": "#E8ECFF",
+        "c2": "#2B35D8",
+        "label": "KOREAN"
+      },
+      "name": {
+        "ar": "اكسسوارات الهاتف المحمول الكورية",
+        "en": "korean mobile accessories",
+        "ko": ""
+      },
+      "desc": {
+        "ar": "",
+        "en": "",
+        "ko": ""
+      },
+      "usage": {
+        "ar": "",
+        "en": "",
+        "ko": ""
+      }
+    },
+    {
+      "id": "korean-key-chain",
+      "cat": "culture-product",
+      "price": 150,
+      "oldPrice": null,
+      "tags": [
+        "new"
+      ],
+      "size": "",
+      "hidden": false,
+      "images": [],
+      "art": {
+        "type": "bottle",
+        "c1": "#E8ECFF",
+        "c2": "#2B35D8",
+        "label": "KOREAN"
+      },
+      "name": {
+        "ar": "سلسلة مفتاح كورية",
+        "en": "korean key chain",
+        "ko": ""
+      },
+      "desc": {
+        "ar": "",
+        "en": "",
+        "ko": ""
+      },
+      "usage": {
+        "ar": "",
+        "en": "",
+        "ko": ""
+      }
+    },
+    {
+      "id": "bororo-book-for-children",
+      "cat": "culture-product",
+      "price": 300,
+      "oldPrice": null,
+      "tags": [
+        "new"
+      ],
+      "size": "",
+      "hidden": false,
+      "images": [],
+      "art": {
+        "type": "bottle",
+        "c1": "#E8ECFF",
+        "c2": "#2B35D8",
+        "label": "BORORO"
+      },
+      "name": {
+        "ar": "كتاب بورورو للأطفال",
+        "en": "bororo book for children",
+        "ko": ""
+      },
+      "desc": {
+        "ar": "",
+        "en": "",
+        "ko": ""
+      },
+      "usage": {
+        "ar": "",
+        "en": "",
+        "ko": ""
+      }
+    },
+    {
+      "id": "korean-traditional-paper-fan",
+      "cat": "culture-product",
+      "price": 250,
+      "oldPrice": null,
+      "tags": [
+        "new"
+      ],
+      "size": "",
+      "hidden": false,
+      "images": [],
+      "art": {
+        "type": "bottle",
+        "c1": "#E8ECFF",
+        "c2": "#2B35D8",
+        "label": "KOREAN"
+      },
+      "name": {
+        "ar": "مروحة ورق تقليدية كورية",
+        "en": "korean traditional paper fan",
+        "ko": ""
+      },
+      "desc": {
+        "ar": "",
+        "en": "",
+        "ko": ""
+      },
+      "usage": {
+        "ar": "",
+        "en": "",
+        "ko": ""
+      }
+    },
+    {
+      "id": "bts-insaial-silver",
+      "cat": "accessories",
+      "price": 100,
+      "oldPrice": null,
+      "tags": [
+        "new"
+      ],
+      "size": "",
+      "hidden": false,
+      "images": [],
+      "art": {
+        "type": "clip",
+        "c1": "#F5F6FF",
+        "c2": "#C9A44C",
+        "label": "BTS"
+      },
+      "name": {
+        "ar": "بي تي اس  انسيال فضي",
+        "en": "BTS Insaial Silver",
+        "ko": ""
+      },
+      "desc": {
+        "ar": "",
+        "en": "",
+        "ko": ""
+      },
+      "usage": {
+        "ar": "",
+        "en": "",
+        "ko": ""
+      }
+    },
+    {
+      "id": "series-gold",
+      "cat": "accessories",
+      "price": 130,
+      "oldPrice": null,
+      "tags": [
+        "new"
+      ],
+      "size": "",
+      "hidden": false,
+      "images": [],
+      "art": {
+        "type": "clip",
+        "c1": "#F5F6FF",
+        "c2": "#C9A44C",
+        "label": "SERIES"
+      },
+      "name": {
+        "ar": "سسلسله ذهبي",
+        "en": "Series Gold",
+        "ko": ""
+      },
+      "desc": {
+        "ar": "",
+        "en": "",
+        "ko": ""
+      },
+      "usage": {
+        "ar": "",
+        "en": "",
+        "ko": ""
+      }
+    },
+    {
+      "id": "bts-insaial-gold",
+      "cat": "accessories",
+      "price": 100,
+      "oldPrice": null,
+      "tags": [
+        "new"
+      ],
+      "size": "",
+      "hidden": false,
+      "images": [],
+      "art": {
+        "type": "clip",
+        "c1": "#F5F6FF",
+        "c2": "#C9A44C",
+        "label": "BTS"
+      },
+      "name": {
+        "ar": "بي تي اس انسيال ذهبي",
+        "en": "BTS Insaial Gold",
+        "ko": ""
+      },
+      "desc": {
+        "ar": "",
+        "en": "",
+        "ko": ""
+      },
+      "usage": {
+        "ar": "",
+        "en": "",
+        "ko": ""
+      }
+    },
+    {
+      "id": "rabbit-pendant-silver",
+      "cat": "accessories",
+      "price": 200,
+      "oldPrice": null,
+      "tags": [
+        "new"
+      ],
+      "size": "",
+      "hidden": false,
+      "images": [],
+      "art": {
+        "type": "clip",
+        "c1": "#F5F6FF",
+        "c2": "#C9A44C",
+        "label": "RABBIT"
+      },
+      "name": {
+        "ar": "حلق ارنب فضي",
+        "en": "Rabbit Pendant Silver",
+        "ko": ""
+      },
+      "desc": {
+        "ar": "",
+        "en": "",
+        "ko": ""
+      },
+      "usage": {
+        "ar": "",
+        "en": "",
+        "ko": ""
+      }
+    },
+    {
+      "id": "rabbit-pendant-gold",
+      "cat": "accessories",
+      "price": 200,
+      "oldPrice": null,
+      "tags": [
+        "new"
+      ],
+      "size": "",
+      "hidden": false,
+      "images": [],
+      "art": {
+        "type": "clip",
+        "c1": "#F5F6FF",
+        "c2": "#C9A44C",
+        "label": "RABBIT"
+      },
+      "name": {
+        "ar": "حلق ارنب ذهبي",
+        "en": "Rabbit Pendant Gold",
+        "ko": ""
+      },
+      "desc": {
+        "ar": "",
+        "en": "",
+        "ko": ""
+      },
+      "usage": {
+        "ar": "",
+        "en": "",
+        "ko": ""
+      }
+    },
+    {
+      "id": "pearl-pendant-gold",
+      "cat": "accessories",
+      "price": 150,
+      "oldPrice": null,
+      "tags": [
+        "new"
+      ],
+      "size": "",
+      "hidden": false,
+      "images": [],
+      "art": {
+        "type": "clip",
+        "c1": "#F5F6FF",
+        "c2": "#C9A44C",
+        "label": "PEARL"
+      },
+      "name": {
+        "ar": "حلق لؤلؤ ذهبي",
+        "en": "Pearl Pendant Gold",
+        "ko": ""
+      },
+      "desc": {
+        "ar": "",
+        "en": "",
+        "ko": ""
+      },
+      "usage": {
+        "ar": "",
+        "en": "",
+        "ko": ""
+      }
+    },
+    {
+      "id": "pearl-pendant-silver",
+      "cat": "accessories",
+      "price": 100,
+      "oldPrice": null,
+      "tags": [
+        "new"
+      ],
+      "size": "",
+      "hidden": false,
+      "images": [],
+      "art": {
+        "type": "clip",
+        "c1": "#F5F6FF",
+        "c2": "#C9A44C",
+        "label": "PEARL"
+      },
+      "name": {
+        "ar": "حلق لؤلؤ فضي",
+        "en": "Pearl Pendant Silver",
+        "ko": ""
+      },
+      "desc": {
+        "ar": "",
+        "en": "",
+        "ko": ""
+      },
+      "usage": {
+        "ar": "",
+        "en": "",
+        "ko": ""
+      }
+    },
+    {
+      "id": "unicorn-pendant-gold",
+      "cat": "accessories",
+      "price": 100,
+      "oldPrice": null,
+      "tags": [
+        "new"
+      ],
+      "size": "",
+      "hidden": false,
+      "images": [],
+      "art": {
+        "type": "clip",
+        "c1": "#F5F6FF",
+        "c2": "#C9A44C",
+        "label": "UNICORN"
+      },
+      "name": {
+        "ar": "حلق يوني كورن ذهبي",
+        "en": "Unicorn Pendant Gold",
+        "ko": ""
+      },
+      "desc": {
+        "ar": "",
+        "en": "",
+        "ko": ""
+      },
+      "usage": {
+        "ar": "",
+        "en": "",
+        "ko": ""
+      }
+    },
+    {
+      "id": "unicorn-pendant-silver",
+      "cat": "accessories",
+      "price": 130,
+      "oldPrice": null,
+      "tags": [
+        "new"
+      ],
+      "size": "",
+      "hidden": false,
+      "images": [],
+      "art": {
+        "type": "clip",
+        "c1": "#F5F6FF",
+        "c2": "#C9A44C",
+        "label": "UNICORN"
+      },
+      "name": {
+        "ar": "حلق يوني كورن فضي",
+        "en": "Unicorn Pendant Silver",
+        "ko": ""
+      },
+      "desc": {
+        "ar": "",
+        "en": "",
+        "ko": ""
+      },
+      "usage": {
+        "ar": "",
+        "en": "",
+        "ko": ""
+      }
+    },
+    {
+      "id": "teddy-bear-pendant-small",
+      "cat": "accessories",
+      "price": 50,
+      "oldPrice": null,
+      "tags": [
+        "new"
+      ],
+      "size": "",
+      "hidden": false,
+      "images": [],
+      "art": {
+        "type": "clip",
+        "c1": "#F5F6FF",
+        "c2": "#C9A44C",
+        "label": "TEDDY"
+      },
+      "name": {
+        "ar": "حلق دبدوب صغير",
+        "en": "Teddy Bear Pendant Small",
+        "ko": ""
+      },
+      "desc": {
+        "ar": "",
+        "en": "",
+        "ko": ""
+      },
+      "usage": {
+        "ar": "",
+        "en": "",
+        "ko": ""
+      }
+    },
+    {
+      "id": "color-crystal-pendant",
+      "cat": "accessories",
+      "price": 100,
+      "oldPrice": null,
+      "tags": [
+        "new"
+      ],
+      "size": "",
+      "hidden": false,
+      "images": [],
+      "art": {
+        "type": "clip",
+        "c1": "#F5F6FF",
+        "c2": "#C9A44C",
+        "label": "COLOR"
+      },
+      "name": {
+        "ar": "حلق الوان كريستال",
+        "en": "Color Crystal Pendant",
+        "ko": ""
+      },
+      "desc": {
+        "ar": "",
+        "en": "",
+        "ko": ""
+      },
+      "usage": {
+        "ar": "",
+        "en": "",
+        "ko": ""
+      }
+    },
+    {
+      "id": "baby-beads-series",
+      "cat": "accessories",
+      "price": 40,
+      "oldPrice": null,
+      "tags": [
+        "new"
+      ],
+      "size": "",
+      "hidden": false,
+      "images": [],
+      "art": {
+        "type": "clip",
+        "c1": "#F5F6FF",
+        "c2": "#C9A44C",
+        "label": "BABY"
+      },
+      "name": {
+        "ar": "سلسله خرز اطفال",
+        "en": "Baby Beads Series",
+        "ko": ""
+      },
+      "desc": {
+        "ar": "",
+        "en": "",
+        "ko": ""
+      },
+      "usage": {
+        "ar": "",
+        "en": "",
+        "ko": ""
+      }
+    },
+    {
+      "id": "bts-silver-series",
+      "cat": "accessories",
+      "price": 100,
+      "oldPrice": null,
+      "tags": [
+        "new"
+      ],
+      "size": "",
+      "hidden": false,
+      "images": [],
+      "art": {
+        "type": "clip",
+        "c1": "#F5F6FF",
+        "c2": "#C9A44C",
+        "label": "BTS"
+      },
+      "name": {
+        "ar": "بي تي اس سلسله فضي",
+        "en": "BTS Silver Series",
+        "ko": ""
+      },
+      "desc": {
+        "ar": "",
+        "en": "",
+        "ko": ""
+      },
+      "usage": {
+        "ar": "",
+        "en": "",
+        "ko": ""
+      }
+    },
+    {
+      "id": "enamel-gold-star",
+      "cat": "accessories",
+      "price": 100,
+      "oldPrice": null,
+      "tags": [
+        "new"
+      ],
+      "size": "",
+      "hidden": false,
+      "images": [],
+      "art": {
+        "type": "clip",
+        "c1": "#F5F6FF",
+        "c2": "#C9A44C",
+        "label": "ENAMEL"
+      },
+      "name": {
+        "ar": "انسيال نجمه ذهبي",
+        "en": "Enamel Gold Star",
+        "ko": ""
+      },
+      "desc": {
+        "ar": "",
+        "en": "",
+        "ko": ""
+      },
+      "usage": {
+        "ar": "",
+        "en": "",
+        "ko": ""
+      }
+    },
+    {
+      "id": "enamel-gold-hand",
+      "cat": "accessories",
+      "price": 100,
+      "oldPrice": null,
+      "tags": [
+        "new"
+      ],
+      "size": "",
+      "hidden": false,
+      "images": [],
+      "art": {
+        "type": "clip",
+        "c1": "#F5F6FF",
+        "c2": "#C9A44C",
+        "label": "ENAMEL"
+      },
+      "name": {
+        "ar": "انسيال يد ذهبي",
+        "en": "Enamel Gold Hand",
+        "ko": ""
+      },
+      "desc": {
+        "ar": "",
+        "en": "",
+        "ko": ""
+      },
+      "usage": {
+        "ar": "",
+        "en": "",
+        "ko": ""
+      }
+    },
+    {
+      "id": "enamel-silver-hand",
+      "cat": "accessories",
+      "price": 100,
+      "oldPrice": null,
+      "tags": [
+        "new"
+      ],
+      "size": "",
+      "hidden": false,
+      "images": [],
+      "art": {
+        "type": "clip",
+        "c1": "#F5F6FF",
+        "c2": "#C9A44C",
+        "label": "ENAMEL"
+      },
+      "name": {
+        "ar": "انسيال يد فضي",
+        "en": "Enamel Silver Hand",
+        "ko": ""
+      },
+      "desc": {
+        "ar": "",
+        "en": "",
+        "ko": ""
+      },
+      "usage": {
+        "ar": "",
+        "en": "",
+        "ko": ""
+      }
+    },
+    {
+      "id": "jungkook-silver-necklace",
+      "cat": "accessories",
+      "price": 30,
+      "oldPrice": null,
+      "tags": [
+        "new"
+      ],
+      "size": "",
+      "hidden": false,
+      "images": [],
+      "art": {
+        "type": "clip",
+        "c1": "#F5F6FF",
+        "c2": "#C9A44C",
+        "label": "JUNGKOOK"
+      },
+      "name": {
+        "ar": "حلق جونكوك فضي",
+        "en": "Jungkook Silver Necklace",
+        "ko": ""
+      },
+      "desc": {
+        "ar": "",
+        "en": "",
+        "ko": ""
+      },
+      "usage": {
+        "ar": "",
+        "en": "",
+        "ko": ""
+      }
+    },
+    {
+      "id": "bts-series-big-brooch",
+      "cat": "accessories",
+      "price": 50,
+      "oldPrice": null,
+      "tags": [
+        "new"
+      ],
+      "size": "",
+      "hidden": false,
+      "images": [],
+      "art": {
+        "type": "clip",
+        "c1": "#F5F6FF",
+        "c2": "#C9A44C",
+        "label": "BTS"
+      },
+      "name": {
+        "ar": "سلسله بي تي اس دبوس كبير",
+        "en": "BTS Series Big Brooch",
         "ko": ""
       },
       "desc": {
