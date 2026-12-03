@@ -7,7 +7,7 @@
    ========================================================= */
 window.ELF_DATA = {
   "version": 1,
-  "updatedAt": "2026-12-03T15:33:19.857Z",
+  "updatedAt": "2026-12-03T15:36:00.211Z",
   "settings": {
     "storeName": "The Elf Shop",
     "since": 2013,
@@ -3214,7 +3214,14 @@ window.ELF_DATA = {
       ],
       "size": "15",
       "hidden": false,
-      "images": [],
+      "images": [
+        "assets/products/maxim-coffe-arabica-mx7pvphu0.jpg",
+        "assets/products/maxim-coffe-arabica-mx7pvphu1.jpg",
+        "assets/products/maxim-coffe-arabica-mx7pvphu2.jpg",
+        "assets/products/maxim-coffe-arabica-mx7pvphu3.jpg",
+        "assets/products/maxim-coffe-arabica-mx7pvphu4.jpg",
+        "assets/products/maxim-coffe-arabica-mx7pvphu5.jpg"
+      ],
       "art": {
         "type": "ramen",
         "c1": "#FFE9E3",
