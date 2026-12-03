@@ -7,7 +7,7 @@
    ========================================================= */
 window.ELF_DATA = {
   "version": 1,
-  "updatedAt": "2026-12-03T21:18:14.340Z",
+  "updatedAt": "2026-12-03T21:24:17.318Z",
   "settings": {
     "storeName": "The Elf Shop",
     "since": 2013,
@@ -3485,7 +3485,16 @@ window.ELF_DATA = {
       ],
       "size": "20",
       "hidden": false,
-      "images": [],
+      "images": [
+        "assets/products/barley-biscuits-mx82blt00.jpg",
+        "assets/products/barley-biscuits-mx82blt01.jpg",
+        "assets/products/barley-biscuits-mx82blt02.jpg",
+        "assets/products/barley-biscuits-mx82blt03.jpg",
+        "assets/products/barley-biscuits-mx82blt04.jpg",
+        "assets/products/barley-biscuits-mx82blt05.jpg",
+        "assets/products/barley-biscuits-mx82blt06.jpg",
+        "assets/products/barley-biscuits-mx82blt07.jpg"
+      ],
       "art": {
         "type": "ramen",
         "c1": "#FFE9E3",
@@ -3493,13 +3502,13 @@ window.ELF_DATA = {
         "label": "BARLEY"
       },
       "name": {
-        "ar": "بسكويت الشعير",
+        "ar": "بسكويت الشعير (باكيت)",
         "en": "barley biscuits",
         "ko": ""
       },
       "desc": {
-        "ar": "",
-        "en": "",
+        "ar": "سناك كوري مقرمش بنكهة تجمع بين الحلو والمالح بطريقة خفيفة وسهلة التناول:\n​المكونات الرئيسية: أرز، دقيق الأرز اللزج، نشا البطاطس، سكر، جلوكوز، وملح.\n​المميزات: قرمشة لذيذة خفيفة، نكهة حلوة-مالحة متوازنة، وتغليف فردي عملي يحافظ على الطزاجة وسهولة الحمل.\n​تنويه الحساسية: يحتوي على مكونات مثل الصويا، وقد يحتوي على آثار قمح أو مكسرات أو حليب بحسب بيانات العبوة",
+        "en": "Crunchy Korean snack with a balanced sweet and salty flavor, light and easy to eat:\n​Main ingredients: Rice, glutinous rice flour, potato starch, sugar, glucose, and salt.\n​Features: Delicious and light crunch, balanced sweet-salty flavor, and practical individual packaging that maintains freshness and ease of carrying.\n​Allergy note: Contains ingredients such as soy, and may contain traces of wheat, nuts, or milk according to the package data",
         "ko": ""
       },
       "usage": {
