@@ -7,7 +7,7 @@
    ========================================================= */
 window.ELF_DATA = {
   "version": 1,
-  "updatedAt": "2026-12-04T17:35:42.552Z",
+  "updatedAt": "2026-12-04T17:36:47.922Z",
   "settings": {
     "storeName": "The Elf Shop",
     "since": 2013,
@@ -4478,7 +4478,10 @@ window.ELF_DATA = {
       ],
       "size": "",
       "hidden": false,
-      "images": [],
+      "images": [
+        "assets/products/rabbit-pendant-gold-mx99mwj50.jpg",
+        "assets/products/rabbit-pendant-gold-mx99mwj51.jpg"
+      ],
       "art": {
         "type": "clip",
         "c1": "#F5F6FF",
