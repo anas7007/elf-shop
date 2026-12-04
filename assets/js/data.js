@@ -7,7 +7,7 @@
    ========================================================= */
 window.ELF_DATA = {
   "version": 1,
-  "updatedAt": "2026-12-04T17:50:06.929Z",
+  "updatedAt": "2026-12-04T17:54:05.316Z",
   "settings": {
     "storeName": "The Elf Shop",
     "since": 2013,
@@ -1792,7 +1792,13 @@ window.ELF_DATA = {
       ],
       "size": "110",
       "hidden": false,
-      "images": [],
+      "images": [
+        "assets/products/tooth-brush-set-mx9a94zo0.jpg",
+        "assets/products/tooth-brush-set-mx9a94zo1.jpg",
+        "assets/products/tooth-brush-set-mx9a94zo2.jpg",
+        "assets/products/tooth-brush-set-mx9a94zo3.jpg",
+        "assets/products/tooth-brush-set-mx9a94zo4.jpg"
+      ],
       "art": {
         "type": "bottle",
         "c1": "#E8ECFF",
@@ -1801,12 +1807,12 @@ window.ELF_DATA = {
       },
       "name": {
         "ar": "مجموعة فرش أسنان",
-        "en": "tooth brush set",
+        "en": "Atomy tooth brush set",
         "ko": ""
       },
       "desc": {
-        "ar": "",
-        "en": "",
+        "ar": "مجموعه السفر والخروج من اتومي للاسنان مكونه من فرشه بشعر طبيعي وناعم وسلاكه اسنان علي شكل فرشه ومعجون اسنان صغير بال propolis الطبيعي للاسنان الحساسه ",
+        "en": "Travel and Outdoor Set from ATOMI for teeth, consisting of a brush with natural and soft hair, dental floss in the shape of a brush, and a small toothpaste with natural propolis for sensitive teeth",
         "ko": ""
       },
       "usage": {
