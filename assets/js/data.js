@@ -7,7 +7,7 @@
    ========================================================= */
 window.ELF_DATA = {
   "version": 1,
-  "updatedAt": "2026-12-04T17:48:36.822Z",
+  "updatedAt": "2026-12-04T17:50:06.929Z",
   "settings": {
     "storeName": "The Elf Shop",
     "since": 2013,
@@ -108,25 +108,6 @@ window.ELF_DATA = {
       }
     },
     {
-      "id": "kpop",
-      "art": {
-        "type": "lightstick",
-        "c1": "#EEF0FF",
-        "c2": "#5B3FD8",
-        "label": ""
-      },
-      "name": {
-        "ar": "منتجات الكيبوب",
-        "en": "K-Pop Products",
-        "ko": "K-팝 굿즈"
-      },
-      "desc": {
-        "ar": "ألبومات، فوتوكارد ولايت ستيك",
-        "en": "Albums, photocards & lightsticks",
-        "ko": "앨범, 포토카드, 응원봉"
-      }
-    },
-    {
       "id": "accessories",
       "art": {
         "type": "clip",
@@ -148,7 +129,7 @@ window.ELF_DATA = {
     {
       "id": "kpop-product",
       "art": {
-        "type": "album",
+        "type": "lightstick",
         "c1": "#E8ECFF",
         "c2": "#2B35D8",
         "label": ""
@@ -159,7 +140,7 @@ window.ELF_DATA = {
         "ko": ""
       },
       "desc": {
-        "ar": "",
+        "ar": "ألبومات، فوتوكارد ولايت ستيك",
         "en": "",
         "ko": ""
       }
