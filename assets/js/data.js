@@ -7,7 +7,7 @@
    ========================================================= */
 window.ELF_DATA = {
   "version": 1,
-  "updatedAt": "2026-12-04T17:38:15.695Z",
+  "updatedAt": "2026-12-04T17:39:45.033Z",
   "settings": {
     "storeName": "The Elf Shop",
     "since": 2013,
@@ -4583,7 +4583,9 @@ window.ELF_DATA = {
       ],
       "size": "",
       "hidden": false,
-      "images": [],
+      "images": [
+        "assets/products/unicorn-pendant-gold-mx99qp6x0.jpg"
+      ],
       "art": {
         "type": "clip",
         "c1": "#F5F6FF",
