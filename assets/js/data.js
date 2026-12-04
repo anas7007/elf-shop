@@ -7,7 +7,7 @@
    ========================================================= */
 window.ELF_DATA = {
   "version": 1,
-  "updatedAt": "2026-12-04T17:41:59.478Z",
+  "updatedAt": "2026-12-04T17:43:15.145Z",
   "settings": {
     "storeName": "The Elf Shop",
     "since": 2013,
@@ -4204,7 +4204,11 @@ window.ELF_DATA = {
       ],
       "size": "",
       "hidden": false,
-      "images": [],
+      "images": [
+        "assets/products/korean-mobile-accessories-mx99v7bb0.jpg",
+        "assets/products/korean-mobile-accessories-mx99v7bb1.jpg",
+        "assets/products/korean-mobile-accessories-mx99v7bb2.jpg"
+      ],
       "art": {
         "type": "bottle",
         "c1": "#E8ECFF",
