@@ -7,7 +7,7 @@
    ========================================================= */
 window.ELF_DATA = {
   "version": 1,
-  "updatedAt": "2026-12-04T17:45:56.052Z",
+  "updatedAt": "2026-12-04T17:48:36.822Z",
   "settings": {
     "storeName": "The Elf Shop",
     "since": 2013,
@@ -127,25 +127,6 @@ window.ELF_DATA = {
       }
     },
     {
-      "id": "culture",
-      "art": {
-        "type": "fan",
-        "c1": "#FFF3E8",
-        "c2": "#1E2BD6",
-        "label": ""
-      },
-      "name": {
-        "ar": "منتجات الثقافة",
-        "en": "Culture Products",
-        "ko": "문화 상품"
-      },
-      "desc": {
-        "ar": "هدايا وتحف من التراث الكوري",
-        "en": "Gifts inspired by Korean heritage",
-        "ko": "한국 전통에서 영감 받은 선물"
-      }
-    },
-    {
       "id": "accessories",
       "art": {
         "type": "clip",
@@ -167,13 +148,13 @@ window.ELF_DATA = {
     {
       "id": "kpop-product",
       "art": {
-        "type": "bottle",
+        "type": "album",
         "c1": "#E8ECFF",
         "c2": "#2B35D8",
         "label": ""
       },
       "name": {
-        "ar": "منتج كي بوب",
+        "ar": "منتجات كي بوب",
         "en": "kpop product",
         "ko": ""
       },
@@ -186,19 +167,19 @@ window.ELF_DATA = {
     {
       "id": "culture-product",
       "art": {
-        "type": "bottle",
+        "type": "fan",
         "c1": "#E8ECFF",
         "c2": "#2B35D8",
         "label": ""
       },
       "name": {
-        "ar": "منتج ثقافي",
+        "ar": "منتجات الثقافه الكوريه",
         "en": "culture product",
         "ko": ""
       },
       "desc": {
-        "ar": "",
-        "en": "",
+        "ar": "هدايا وتحف من التراث الكوري",
+        "en": "Korean Culture Gifts",
         "ko": ""
       }
     }
