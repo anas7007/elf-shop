@@ -7,7 +7,7 @@
    ========================================================= */
 window.ELF_DATA = {
   "version": 1,
-  "updatedAt": "2026-12-04T16:54:37.418Z",
+  "updatedAt": "2026-12-04T17:19:25.586Z",
   "settings": {
     "storeName": "The Elf Shop",
     "since": 2013,
@@ -3699,12 +3699,13 @@ window.ELF_DATA = {
       "cat": "kpop-product",
       "price": 60,
       "oldPrice": null,
-      "tags": [
-        "new"
-      ],
+      "tags": [],
       "size": "",
       "hidden": false,
-      "images": [],
+      "images": [
+        "assets/products/a4-notebook-mx990k9c0.jpg",
+        "assets/products/a4-notebook-mx990k9c1.jpg"
+      ],
       "art": {
         "type": "bottle",
         "c1": "#E8ECFF",
@@ -3717,8 +3718,8 @@ window.ELF_DATA = {
         "ko": ""
       },
       "desc": {
-        "ar": "",
-        "en": "",
+        "ar": "دفاتر ملاحظات حجم كبير ٨٠ صفحه بمغني او ممثل كيبوب ",
+        "en": "Large notebooks 80 pages with K-pop singer or actor",
         "ko": ""
       },
       "usage": {
