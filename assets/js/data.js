@@ -7,7 +7,7 @@
    ========================================================= */
 window.ELF_DATA = {
   "version": 1,
-  "updatedAt": "2026-12-04T17:40:46.452Z",
+  "updatedAt": "2026-12-04T17:41:59.478Z",
   "settings": {
     "storeName": "The Elf Shop",
     "since": 2013,
@@ -4818,7 +4818,10 @@ window.ELF_DATA = {
       ],
       "size": "",
       "hidden": false,
-      "images": [],
+      "images": [
+        "assets/products/enamel-gold-hand-mx99tkxh0.jpg",
+        "assets/products/enamel-gold-hand-mx99tkxh1.jpg"
+      ],
       "art": {
         "type": "clip",
         "c1": "#F5F6FF",
