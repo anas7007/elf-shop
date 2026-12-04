@@ -7,7 +7,7 @@
    ========================================================= */
 window.ELF_DATA = {
   "version": 1,
-  "updatedAt": "2026-12-04T17:43:15.145Z",
+  "updatedAt": "2026-12-04T17:44:17.964Z",
   "settings": {
     "storeName": "The Elf Shop",
     "since": 2013,
@@ -4241,7 +4241,12 @@ window.ELF_DATA = {
       ],
       "size": "",
       "hidden": false,
-      "images": [],
+      "images": [
+        "assets/products/korean-key-chain-mx99wjsc0.jpg",
+        "assets/products/korean-key-chain-mx99wjsc1.jpg",
+        "assets/products/korean-key-chain-mx99wjsc2.jpg",
+        "assets/products/korean-key-chain-mx99wjsc3.jpg"
+      ],
       "art": {
         "type": "bottle",
         "c1": "#E8ECFF",
