@@ -7,7 +7,7 @@
    ========================================================= */
 window.ELF_DATA = {
   "version": 1,
-  "updatedAt": "2026-12-03T21:33:06.593Z",
+  "updatedAt": "2026-12-04T16:54:37.418Z",
   "settings": {
     "storeName": "The Elf Shop",
     "since": 2013,
@@ -3527,7 +3527,10 @@ window.ELF_DATA = {
       ],
       "size": "100",
       "hidden": false,
-      "images": [],
+      "images": [
+        "assets/products/korean-style-pot-size-14-mx984nzb0.jpg",
+        "assets/products/korean-style-pot-size-14-mx984nzb1.jpg"
+      ],
       "art": {
         "type": "ramen",
         "c1": "#FFE9E3",
