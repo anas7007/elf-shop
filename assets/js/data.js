@@ -7,7 +7,7 @@
    ========================================================= */
 window.ELF_DATA = {
   "version": 1,
-  "updatedAt": "2026-12-04T17:33:13.251Z",
+  "updatedAt": "2026-12-04T17:34:30.379Z",
   "settings": {
     "storeName": "The Elf Shop",
     "since": 2013,
@@ -4336,7 +4336,15 @@ window.ELF_DATA = {
       ],
       "size": "",
       "hidden": false,
-      "images": [],
+      "images": [
+        "assets/products/bts-insaial-silver-mx99jyei0.jpg",
+        "assets/products/bts-insaial-silver-mx99jyei1.jpg",
+        "assets/products/bts-insaial-silver-mx99jyei2.jpg",
+        "assets/products/bts-insaial-silver-mx99jyei3.jpg",
+        "assets/products/bts-insaial-silver-mx99jyei4.jpg",
+        "assets/products/bts-insaial-silver-mx99jyei5.jpg",
+        "assets/products/bts-insaial-silver-mx99jyei6.jpg"
+      ],
       "art": {
         "type": "clip",
         "c1": "#F5F6FF",
