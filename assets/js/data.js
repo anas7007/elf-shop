@@ -7,7 +7,7 @@
    ========================================================= */
 window.ELF_DATA = {
   "version": 1,
-  "updatedAt": "2026-12-04T17:44:17.964Z",
+  "updatedAt": "2026-12-04T17:45:56.052Z",
   "settings": {
     "storeName": "The Elf Shop",
     "since": 2013,
@@ -206,7 +206,7 @@ window.ELF_DATA = {
   "products": [
     {
       "id": "hanji-fan",
-      "cat": "culture",
+      "cat": "culture-product",
       "price": 330,
       "tags": [
         "best"
@@ -4289,39 +4289,6 @@ window.ELF_DATA = {
       "name": {
         "ar": "كتاب بورورو للأطفال",
         "en": "bororo book for children",
-        "ko": ""
-      },
-      "desc": {
-        "ar": "",
-        "en": "",
-        "ko": ""
-      },
-      "usage": {
-        "ar": "",
-        "en": "",
-        "ko": ""
-      }
-    },
-    {
-      "id": "korean-traditional-paper-fan",
-      "cat": "culture-product",
-      "price": 250,
-      "oldPrice": null,
-      "tags": [
-        "new"
-      ],
-      "size": "",
-      "hidden": false,
-      "images": [],
-      "art": {
-        "type": "bottle",
-        "c1": "#E8ECFF",
-        "c2": "#2B35D8",
-        "label": "KOREAN"
-      },
-      "name": {
-        "ar": "مروحة ورق تقليدية كورية",
-        "en": "korean traditional paper fan",
         "ko": ""
       },
       "desc": {
