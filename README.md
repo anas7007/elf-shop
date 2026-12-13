@@ -10,7 +10,7 @@ A fast, modern online store for authentic Korean skincare, sheet masks, Korean s
 - **Facebook / Meta Pixel:** ready for ad tracking, retargeting and custom audiences.
 - **Lead capture:** newsletter sign-ups, the contact form and orders are all emailed to `tes.korea2013@gmail.com`.
 
-There's no server, database or monthly fee. It's plain HTML/CSS/JS that can be hosted for free.
+The storefront is plain HTML/CSS/JS. Orders, stock, subscribers and email alerts run on Cloudflare's free tier (Pages Functions, a D1 database and one small Worker), so there's still no monthly fee.
 
 ---
 
@@ -96,6 +96,7 @@ assets/
   js/admin.js     Admin panel logic
   js/art.js       Illustrated placeholders shown until real photos are added
   js/geo.js       Egyptian governorates for checkout (and shipping fees)
+  js/advisor.js   AI skin advisor widget
   js/sheet.js     Reads .xlsx / .csv files for the admin import
   css/style.css   Storefront styles
   css/admin.css   Admin panel styles
@@ -106,6 +107,28 @@ functions/admin/api/   Cloudflare Pages Functions, admin-only (behind Cloudflare
   facebook-reviews.js  reads the Facebook page's reviews (Graph API)
 _routes.json      run Functions only for /admin/api/*
 ```
+
+---
+
+## 📦 Orders, stock, options and the AI advisor
+
+| Feature | Where | How it works |
+|---|---|---|
+| **Orders** | Admin → **Orders** (`/admin/orders`) | Checkout sends the order to `/api/orders`. Prices and shipping are recalculated on the server, stock is taken off in the same database transaction, and you get an email with the order ID, date/time, items (with the chosen option), subtotal, shipping, total and the customer's name, phone, email, governorate and address. Change the status (Pending → Confirmed → Delivered, or Cancelled); cancelling puts the items back in stock. Export to CSV. |
+| **Stock & expiry** | Admin → Products → a product → **Stock and expiry** | Saved instantly (no Publish needed). At 0 pieces, or after the expiry date, the product shows “Sold out” and can't be added to the cart. Leave stock empty to sell without counting. Bulk import understands `Stock Quantity` and `Expiry Date` columns. |
+| **Stock alerts** | Admin → Store settings → **Stock alerts** | Email right after an order when something sells out or reaches the low-stock level, plus a daily 8:00 (Cairo) report of products expiring within 30 days (both numbers adjustable). Each problem is reported once until it's fixed. |
+| **Options (variants)** | Admin → a product → **Options** | Colors (swatches), text buttons or photos — each option with its own name, photo and stock. Customers must choose one before adding to the cart. |
+| **Subscribers** | Admin → **Subscribers** (`/admin/subscribers`) | Every newsletter / pop-up sign-up, with CSV export for Excel, Brevo or Mailchimp. |
+| **Dashboard** | Admin → Dashboard | Total orders by status, sales, subscribers, and the stock/expiry alert list. |
+| **AI skin advisor** | ✨ button on every page + homepage section | Quick quiz (skin type, concerns, product type) or chat in Arabic/English/Korean. It only recommends products that are visible and in stock right now, with links and Add to cart. Uses Workers AI (up to 120 AI answers a day); after that, or if the AI is unavailable, it answers with a keyword match so it keeps working. |
+
+**Cloudflare setup (one time)**
+1. **D1 database:** Storage & databases → D1 → create `elf-shop` (and `elf-shop-preview` for test deployments). Tables are created automatically.
+2. **Email Routing** on elfshop.net (Email → Email Routing): enable it and verify **tes.korea2013@gmail.com** as a destination address. This is what lets the Worker email you.
+3. **Worker `elf-shop-jobs`:** Workers & Pages → Create → Import a repository → `elf-shop`, root directory `worker`. Put the D1 database ID into `worker/wrangler.toml`. It has no public address; it runs the daily check and sends the emails.
+4. **Pages project `elf-shop` → Settings → Bindings** (Production and Preview): D1 `DB` → the database, Service binding `JOBS` → `elf-shop-jobs`, Workers AI `AI`.
+
+**Files:** `functions/api/*` (public: stock, orders, subscribe, contact, advisor), `functions/admin/api/*` (admin only, behind Cloudflare Access: orders, stats, inventory, subscribers, translate, facebook-reviews), `functions/_lib/shop.js` (shared), `worker/` (emails + daily check), `assets/js/advisor.js` (the advisor widget). If the order system can't be reached, checkout falls back to the old email (FormSubmit) + WhatsApp route so no order is lost.
 
 ---
 

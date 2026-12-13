@@ -12,6 +12,9 @@
 /admin.html
   X-Robots-Tag: noindex, nofollow
   Cache-Control: no-store
+/admin/*
+  X-Robots-Tag: noindex, nofollow
+  Cache-Control: no-store
 
 # Store data changes whenever the admin panel publishes — always revalidate.
 /assets/js/data.js

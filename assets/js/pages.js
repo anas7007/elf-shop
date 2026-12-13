@@ -94,15 +94,39 @@
     const p = E.getProduct(id);
     const root = $("#product");
     if (!p) { root.innerHTML = `<div class="empty">${icon("search")}<h2>${esc(t("p.notfound"))}</h2><a class="btn btn-dark" href="shop.html">${esc(t("hero.cta"))}</a></div>`; return; }
-    let qty = 1, active = 0, tab = "desc";
+    let qty = 1, active = 0, tab = "desc", needOpt = false;
+    const hasOpts = E.hasVariants(p);
+    const urlV = new URLSearchParams(location.search).get("v");
+    let vSel = hasOpts && E.variantOf(p, urlV) ? urlV : null;
+    if (hasOpts && !vSel && p.variants.options.length === 1) vSel = p.variants.options[0].id;
     E.track("ViewContent", { content_ids: [p.id], content_type: "product", value: p.price, currency: "EGP" });
 
+    const optLabel = () => L(p.variants && p.variants.name) || t("p.option");
     function waText() {
-      return `${t("p.wa.msg")}\n• ${L(p.name)} × ${qty} — ${money(p.price * qty)}\n${E.absUrl(E.productUrl(p))}`;
+      const o = E.variantOf(p, vSel);
+      return `${t("p.wa.msg")}\n• ${L(p.name)}${o ? ` (${optLabel()}: ${L(o.name)})` : ""} × ${qty} — ${money(p.price * qty)}\n${E.absUrl(E.productUrl(p, vSel))}`;
+    }
+    function optionsHtml() {
+      if (!hasOpts) return "";
+      const type = p.variants.type || "text"; const sel = E.variantOf(p, vSel);
+      return `<div class="pd-opts ${needOpt && !vSel ? "need" : ""}">
+        <div class="pd-opts-label">${esc(optLabel())}: <b>${sel ? esc(L(sel.name)) : `<span class="muted">${esc(t("p.chooseOpt"))}</span>`}</b></div>
+        <div class="pd-opts-list ${type}" role="radiogroup" aria-label="${esc(optLabel())}">${p.variants.options.map(o => {
+          const out = E.isSoldOut(p, o.id);
+          return `<button type="button" role="radio" class="pd-opt ${o.id === vSel ? "active" : ""} ${out ? "out" : ""}" data-var="${esc(o.id)}" aria-checked="${o.id === vSel}" ${out ? 'aria-disabled="true"' : ""} title="${esc(L(o.name))}${out ? " — " + esc(t("badge.soldout")) : ""}">
+            ${type === "color" ? `<span class="sw" style="background:${/^#[0-9a-f]{3,8}$/i.test(o.swatch || "") ? o.swatch : "#ddd"}"></span>` : ""}
+            ${type === "image" && (o.image || (p.images || [])[0]) ? `<img src="${esc(o.image || p.images[0])}" alt="" loading="lazy">` : ""}
+            <span class="nm">${esc(L(o.name))}</span></button>`;
+        }).join("")}</div>
+        ${needOpt && !vSel ? `<p class="pd-opts-err" role="alert">${esc(t("p.mustChoose").replace("{label}", optLabel()))}</p>` : ""}
+      </div>`;
     }
     function render() {
       document.title = `${L(p.name)} | ${CFG.storeName}`;
-      const n = E.mediaCount(p);
+      const selOpt = E.variantOf(p, vSel);
+      const n = E.mediaCount(p) + (selOpt && selOpt.image && !(p.images || []).includes(selOpt.image) ? 1 : 0);
+      const st = E.stockOf(p, vSel);
+      const out = hasOpts ? (vSel ? !st.ok : E.isSoldOut(p)) : !st.ok;
       // reviews about this product first, then general store reviews (not ones about other products)
       const allRevs = (window.ELF_REVIEWS || []).filter(r => !/^customer name$/i.test((r.name || "").trim())); // skip unfilled placeholders
       const revs = allRevs.filter(r => r.product === p.id).concat(allRevs.filter(r => !r.product)).slice(0, 6);
@@ -111,8 +135,8 @@
         <nav class="crumbs"><a href="index.html">${esc(t("nav.home"))}</a><span>/</span><a href="shop.html?cat=${p.cat}">${esc(t("cat." + p.cat))}</a><span>/</span><b>${esc(L(p.name))}</b></nav>
         <div class="pd">
           <div class="pd-gallery">
-            <div class="pd-main">${E.media(p, active)}<div class="card-badges">${E.badges(p)}</div></div>
-            <div class="pd-thumbs">${Array.from({ length: n }, (_, i) => `<button type="button" class="${i === active ? "active" : ""}" data-img="${i}" aria-label="${i + 1}">${E.media(p, i)}</button>`).join("")}</div>
+            <div class="pd-main">${E.media(p, active, vSel)}<div class="card-badges">${E.badges(p)}</div></div>
+            <div class="pd-thumbs">${Array.from({ length: n }, (_, i) => `<button type="button" class="${i === active ? "active" : ""}" data-img="${i}" aria-label="${i + 1}">${E.media(p, i, vSel)}</button>`).join("")}</div>
           </div>
           <div class="pd-info">
             <a class="pd-cat" href="shop.html?cat=${p.cat}">${esc(t("cat." + p.cat))}</a>
@@ -120,13 +144,15 @@
             <div class="pd-price">${money(p.price)}${p.oldPrice ? `<s>${money(p.oldPrice)}</s><span class="save" dir="ltr">-${Math.round((1 - p.price / p.oldPrice) * 100)}%</span>` : ""}</div>
             <p class="pd-short">${esc(L(p.desc))}</p>
             ${p.size ? `<div class="pd-meta"><span>${esc(t("p.size"))}</span><b dir="ltr">${esc(p.size)}</b></div>` : ""}
+            ${optionsHtml()}
+            ${!out && st.qty != null && st.qty <= 5 ? `<p class="pd-left">${esc(t("p.onlyLeft").replace("{n}", st.qty))}</p>` : ""}
             <div class="pd-buy">
               <div class="qty lg">
                 <button type="button" data-pq="-1" aria-label="-">${icon("minus")}</button>
                 <span>${qty}</span>
                 <button type="button" data-pq="1" aria-label="+">${icon("plus")}</button>
               </div>
-              <button type="button" class="btn btn-dark grow" id="pd-add" ${p.soldOut ? "disabled" : ""}>${icon("bag")}<span>${esc(t(p.soldOut ? "badge.soldout" : "p.add"))}</span></button>
+              <button type="button" class="btn btn-dark grow" id="pd-add" ${out ? "disabled" : ""}>${icon("bag")}<span>${esc(t(out ? "badge.soldout" : "p.add"))}</span></button>
             </div>
             <a class="btn btn-wa block lg" id="pd-wa" href="${E.waLink(CFG.whatsappOrders, waText())}" target="_blank" rel="noopener">${icon("whatsapp")}<span>${esc(t("p.wa"))}</span></a>
             <ul class="pd-perks">
@@ -157,10 +183,23 @@
       const img = e.target.closest("[data-img]");
       if (img) { active = Number(img.dataset.img); render(); return; }
       const pq = e.target.closest("[data-pq]");
-      if (pq) { qty = Math.max(1, Math.min(99, qty + Number(pq.dataset.pq))); render(); return; }
+      if (pq) {
+        const st = E.stockOf(p, vSel); const max = st.qty != null ? Math.max(1, Math.min(99, st.qty)) : 99;
+        qty = Math.max(1, Math.min(max, qty + Number(pq.dataset.pq))); render(); return;
+      }
+      const vb = e.target.closest("[data-var]");
+      if (vb) {
+        if (vb.getAttribute("aria-disabled") === "true") return;
+        vSel = vb.dataset.var; needOpt = false; active = 0;
+        const st = E.stockOf(p, vSel); if (st.qty != null) qty = Math.max(1, Math.min(qty, st.qty));
+        history.replaceState(null, "", E.productUrl(p, vSel)); render(); return;
+      }
       const tb = e.target.closest("[data-tab]");
       if (tb) { tab = tb.dataset.tab; render(); return; }
-      if (e.target.closest("#pd-add")) { E.Cart.add(p.id, qty); return; }
+      if (e.target.closest("#pd-add")) {
+        if (hasOpts && !vSel) { needOpt = true; render(); const el = $(".pd-opts", root); if (el) el.scrollIntoView({ behavior: "smooth", block: "center" }); return; }
+        E.Cart.add(p.id, qty, false, vSel || undefined); return;
+      }
       if (e.target.closest("#pd-wa")) { E.track("Contact", { content_ids: [p.id], method: "whatsapp" }); return; }
       if (e.target.closest("#pd-share")) {
         const url = location.href;
@@ -168,6 +207,7 @@
       }
     });
     on(render);
+    document.addEventListener("elf:stock", render);
   }
 
   /* =================== CHECKOUT =================== */
@@ -185,9 +225,9 @@
         <aside class="co-summary">
           <h3>${esc(t("co.summary"))}</h3>
           <div class="co-items">${items.map(i => `
-            <div class="co-item">
-              <div class="ci-media">${E.media(i.p)}<b>${i.qty}</b></div>
-              <span>${esc(L(i.p.name))}</span>
+            <div class="co-item ${problemKeys().has(i.key) ? "out" : ""}">
+              <div class="ci-media">${E.media(i.p, 0, i.v)}<b>${i.qty}</b></div>
+              <span>${esc(L(i.p.name))}${i.variant ? `<small class="ci-var">${esc(L(i.variant.name))}</small>` : ""}${problemKeys().has(i.key) ? `<small class="ci-out">${esc(t("badge.soldout"))}</small>` : ""}</span>
               <strong>${money(i.p.price * i.qty)}</strong>
             </div>`).join("")}</div>
           ${E.shipBar()}
@@ -214,6 +254,13 @@
       </ol>`;
     }
 
+    const problemKeys = () => new Set(E.Cart.problems().map(i => i.key));
+    function problemsNote() {
+      const bad = E.Cart.problems(); if (!bad.length) return "";
+      return `<div class="co-alert" role="alert">${icon("bag")}<div><b>${esc(t("co.unavailable"))}</b>
+        <ul>${bad.map(i => { const st = E.stockOf(i.p, i.v); return `<li>${esc(L(i.p.name))}${i.variant ? " — " + esc(L(i.variant.name)) : ""}${st.ok && st.qty != null ? ` (${esc(t("p.onlyLeft").replace("{n}", st.qty))})` : ""}</li>`; }).join("")}</ul>
+        <button type="button" class="btn btn-outline" id="co-fix">${esc(t("co.fix"))}</button></div></div>`;
+    }
     function render() {
       if (done) return renderDone();
       const items = E.Cart.items();
@@ -226,6 +273,7 @@
       root.innerHTML = `
         <div class="co">
           <form class="co-form" id="co-form" novalidate>
+            ${problemsNote()}
             <section class="co-card">
               <h3><span class="step">1</span>${esc(t("co.details"))}</h3>
               <div class="fields">
@@ -303,6 +351,11 @@
       const cp = e.target.closest("[data-copy]");
       if (cp) { try { await navigator.clipboard.writeText(cp.dataset.copy); } catch (err) {} cp.innerHTML = icon("check") + esc(t("co.copied")); return; }
       if (e.target.closest("#co-wa")) E.track("Contact", { method: "whatsapp_checkout" });
+      if (e.target.closest("#co-fix")) {
+        // drop sold-out lines, lower quantities to what's left
+        E.Cart.items().forEach(i => { const st = E.stockOf(i.p, i.v); if (st.ok && st.qty != null && i.qty > st.qty) E.Cart.set(i.key, st.qty); });
+        E.Cart.removeProblems(); return;
+      }
     });
     root.addEventListener("submit", async e => {
       e.preventDefault();
@@ -314,28 +367,49 @@
       if (missing.length) { missing.forEach(i => i.classList.add("invalid")); msg.className = "form-msg err"; msg.textContent = t("co.required"); missing[0].focus(); return; }
       if (!/^\+?[0-9\s-]{10,15}$/.test(form.phone.trim())) { f.phone.classList.add("invalid"); msg.className = "form-msg err"; msg.textContent = t("co.badphone"); f.phone.focus(); return; }
 
-      const d = new Date();
-      const orderId = `ELF-${String(d.getFullYear()).slice(2)}${String(d.getMonth() + 1).padStart(2, "0")}${String(d.getDate()).padStart(2, "0")}-${Math.floor(1000 + Math.random() * 9000)}`;
+      if (E.Cart.problems().length) { msg.className = "form-msg err"; msg.textContent = t("co.unavailable"); render(); return; }
       const items = E.Cart.items();
-      const ship = E.Cart.shipping(form.gov);
-      const total = E.Cart.subtotal() + (ship || 0);
       const btn = $("#co-submit"); btn.disabled = true; btn.querySelector("span").textContent = t("co.sending");
+      const fail = text => { msg.className = "form-msg err"; msg.textContent = text; btn.disabled = false; btn.querySelector("span").textContent = t("co.place"); };
 
+      // 1) the store's order system: checks stock, saves the order, emails the shop
+      const res = await E.postJson("/api/orders", {
+        items: items.map(i => ({ id: i.id, v: i.v || "", qty: i.qty })),
+        customer: { name: form.name, phone: form.phone, whatsapp: form.whatsapp || "", email: form.email || "", gov: form.gov, city: form.city, address: form.address, notes: form.notes || "" },
+        pay, lang: E.lang, attribution: E.attribution()
+      });
+      let orderId, total, ship = E.Cart.shipping(form.gov);
+      if (res.ok && res.data.orderId) {
+        orderId = res.data.orderId; total = res.data.total; ship = res.data.shipping;
+      } else if (res.status === 409) {
+        await E.loadStock(); render();
+        const m = $(".form-msg", root); if (m) { m.className = "form-msg err"; m.textContent = t("co.unavailable"); }
+        window.scrollTo({ top: root.offsetTop - 80, behavior: "smooth" });
+        return;
+      } else if (res.status === 400 || res.status === 429) {
+        return fail(res.data.error || t("co.required"));
+      } else {
+        // 2) order system unreachable: keep the order by email + WhatsApp as before
+        const d = new Date();
+        orderId = `ELF-${String(d.getFullYear()).slice(2)}${String(d.getMonth() + 1).padStart(2, "0")}${String(d.getDate()).padStart(2, "0")}-${Math.floor(1000 + Math.random() * 9000)}`;
+        total = E.Cart.subtotal() + (ship || 0);
+        try {
+          await E.sendForm(`🛍️ New order ${orderId} — ${total} EGP (${pay === "cod" ? "COD" : "InstaPay"})`, {
+            type: "Order", order_id: orderId, name: form.name, phone: form.phone, whatsapp: form.whatsapp || "-", email: form.email || "-",
+            governorate: form.gov, city: form.city, address: form.address, notes: form.notes || "-",
+            payment: pay === "cod" ? "Cash on Delivery" : "InstaPay (awaiting screenshot)",
+            items: items.map(i => `${i.p.name.en}${i.variant ? " [" + (i.variant.name.en || i.variant.name.ar) + "]" : ""} (${i.p.id}) × ${i.qty} = ${i.p.price * i.qty} EGP`).join(" | "),
+            subtotal: E.Cart.subtotal() + " EGP", shipping: ship == null ? "To confirm" : ship === 0 ? "Free (0 EGP)" : ship + " EGP", total: total + " EGP"
+          });
+        } catch (err) { /* best effort — the WhatsApp step still completes the order */ }
+      }
       const waText = E.Cart.waText(orderLines(orderId));
-      try {
-        await E.sendForm(`🛍️ New order ${orderId} — ${total} EGP (${pay === "cod" ? "COD" : "InstaPay"})`, {
-          type: "Order", order_id: orderId, name: form.name, phone: form.phone, whatsapp: form.whatsapp || "-", email: form.email || "-",
-          governorate: form.gov, city: form.city, address: form.address, notes: form.notes || "-",
-          payment: pay === "cod" ? "Cash on Delivery" : "InstaPay (awaiting screenshot)",
-          items: items.map(i => `${i.p.name.en} (${i.p.id}) × ${i.qty} = ${i.p.price * i.qty} EGP`).join(" | "),
-          subtotal: E.Cart.subtotal() + " EGP", shipping: ship == null ? "To confirm" : ship === 0 ? "Free (0 EGP)" : ship + " EGP", total: total + " EGP"
-        });
-      } catch (err) { /* email is best-effort — WhatsApp step below still completes the order */ }
 
       E.track("Purchase", { value: total, currency: "EGP", content_ids: items.map(i => i.id), content_type: "product", num_items: E.Cart.count() });
       done = { orderId, total, pay, waText };
       E.store.set("elf_last_order", done);
       E.Cart.clear();
+      E.loadStock();
       window.scrollTo({ top: 0, behavior: "smooth" });
       render();
     });
@@ -360,6 +434,7 @@
     }
     on(render);
     document.addEventListener("elf:cart", () => { if (!done) { readForm(); render(); } });
+    document.addEventListener("elf:stock", () => { if (!done) { readForm(); render(); } });
   }
 
   /* =================== CONTACT =================== */
@@ -373,7 +448,11 @@
       if (!fd.name || !fd.message || (!fd.email && !fd.phone)) { msg.className = "form-msg err"; msg.textContent = t("co.required"); return; }
       const btn = f.querySelector("button[type=submit]"); btn.disabled = true;
       try {
-        await E.sendForm(`✉️ Website inquiry — ${fd.subject || fd.name}`, { type: "Contact form", name: fd.name, email: fd.email || "-", phone: fd.phone || "-", subject: fd.subject || "-", message: fd.message });
+        const r = await E.postJson("/api/contact", { name: fd.name, email: fd.email || "", phone: fd.phone || "", subject: fd.subject || "", message: fd.message });
+        if (!r.ok) {
+          if (r.status === 400 || r.status === 429) throw new Error(r.data.error || "");
+          await E.sendForm(`✉️ Website inquiry — ${fd.subject || fd.name}`, { type: "Contact form", name: fd.name, email: fd.email || "-", phone: fd.phone || "-", subject: fd.subject || "-", message: fd.message });
+        }
         E.track("Contact", { method: "form" });
         if (fd.email) E.track("Lead", { content_name: "contact_form" });
         msg.className = "form-msg ok"; msg.textContent = t("contact.ok"); f.reset();

@@ -45,12 +45,15 @@
     s.leadPopup = s.leadPopup || { enabled: true, delaySeconds: 25 };
     s.currency = s.currency || { ar: "ج.م", en: "EGP", ko: "EGP" };
     s.heroProducts = s.heroProducts || [];
+    s.inventory = Object.assign({ lowStock: 3, expiryDays: 30 }, s.inventory || {});
     d.theme = d.theme || {}; d.categories = d.categories || []; d.products = d.products || []; d.reviews = d.reviews || [];
     d.texts = d.texts || {}; LANGS.forEach(([l]) => (d.texts[l] = d.texts[l] || {}));
     const tri3 = o => Object.assign({ ar: "", en: "", ko: "" }, o || {});
     d.products.forEach(p => {
       p.images = p.images || []; p.tags = p.tags || []; p.art = p.art || { type: "bottle", c1: "#EEF0FF", c2: "#2B35D8", label: "" };
       p.name = tri3(p.name); p.desc = tri3(p.desc); p.usage = tri3(p.usage);
+      if (p.variants && !(Array.isArray(p.variants.options) && p.variants.options.length)) delete p.variants;
+      if (p.variants) { p.variants.name = tri3(p.variants.name); p.variants.type = p.variants.type || "color"; p.variants.options.forEach(o => { o.name = tri3(o.name); }); }
     });
     d.reviews.forEach(r => { r.city = tri3(r.city); r.text = tri3(r.text); });
     return d;
@@ -76,7 +79,7 @@
 
   /* ---------- small render helpers ---------- */
   const uploaded = {}; // just-published photo path → local copy, shown until the live site has the file
-  const show = src => uploaded[src] || src;
+  const show = src => uploaded[src] || (/^(data:|https?:|\/)/i.test(src || "") ? src : "/" + src); // absolute, so /admin/orders works too
   const thumb = p => (p.images && p.images.length ? `<img src="${esc(show(p.images[0]))}" alt="">` : window.elfArt(p.art, 0));
   const catName = id => { const c = data.categories.find(c => c.id === id); return c ? (c.name.en || c.id) : id; };
   const field = (label, path, o = {}) => {
@@ -84,7 +87,7 @@
     return `<label class="f"><span>${label}</span><input data-path="${path}" ${o.kind ? `data-kind="${o.kind}"` : ""} type="${o.type || "text"}" value="${esc(v == null ? "" : v)}" placeholder="${esc(o.ph || "")}" ${o.attrs || ""}>${o.hint ? `<small>${o.hint}</small>` : ""}</label>`;
   };
   // fields whose Arabic ↔ English text is translated automatically
-  const TR_PATHS = /^(products\.\d+\.(name|desc|usage)|categories\.\d+\.(name|desc)|reviews\.\d+\.(text|city))$/;
+  const TR_PATHS = /^(products\.\d+\.(name|desc|usage|variants\.name|variants\.options\.\d+\.name)|categories\.\d+\.(name|desc)|reviews\.\d+\.(text|city))$/;
   const autoTranslated = new Set(); // "path.lang" filled by the translator in this session (highlighted until edited)
   const tri = (label, path, rows) => {
     const tr = TR_PATHS.test(path);
@@ -153,6 +156,100 @@
   }
   const govCountText = () => { const n = Object.values(data.settings.shipping.rates).filter(v => v != null).length; return n ? `(${n} set)` : "(none — every governorate uses the standard fee)"; };
 
+  /* =======================================================
+     LIVE DATA — orders, stock & expiry, subscribers (store database, /admin/api/*)
+     ======================================================= */
+  const API = { inv: { loaded: false, items: {}, error: "Loading stock…" }, stats: null, statsErr: "", statsAt: 0, orders: null, ordersErr: "", ordersAt: 0, subs: null, subsErr: "", subsAt: 0 };
+  async function api(path, opts = {}) {
+    let res;
+    try {
+      res = await fetch("/admin/api/" + path, { method: opts.method || "GET", credentials: "same-origin",
+        headers: opts.body ? { "Content-Type": "application/json" } : {}, body: opts.body ? JSON.stringify(opts.body) : undefined });
+    } catch (e) { throw new Error("Couldn't reach the store's server. Your admin sign-in may have expired — reload the page."); }
+    const j = await res.json().catch(() => ({}));
+    if (!res.ok) {
+      if (!j.error && [404, 405, 501].includes(res.status)) throw new Error("Orders, stock and subscribers only work on the live site (elfshop.net/admin).");
+      throw Object.assign(new Error(j.error || `Error ${res.status}`), { status: res.status });
+    }
+    return j;
+  }
+  const invKey = (pid, vid) => (vid ? pid + "::" + vid : pid);
+  const invRow = (pid, vid) => API.inv.items[invKey(pid, vid)] || null;
+  async function loadInventory() {
+    try { const j = await api("inventory"); API.inv = { loaded: true, items: j.items || {}, error: "" }; }
+    catch (e) { API.inv = { loaded: false, items: {}, error: e.message }; }
+    if (["product", "products", "dashboard"].includes(route().name)) render();
+  }
+  let invTimer = null, invQueue = {};
+  function setInvStatus(t) { document.querySelectorAll("[data-inv-status]").forEach(el => { el.textContent = t; }); }
+  function queueInv(pid, vid, patch) {
+    const key = invKey(pid, vid);
+    const cur = Object.assign({ product: pid, variant: vid || "", qty: null, expiry: null }, API.inv.items[key] || {}, invQueue[key] || {}, patch);
+    invQueue[key] = cur;
+    if (cur.qty == null && !cur.expiry) delete API.inv.items[key]; else API.inv.items[key] = cur;
+    setInvStatus("Saving…"); clearTimeout(invTimer); invTimer = setTimeout(flushInv, 700);
+  }
+  async function flushInv() {
+    clearTimeout(invTimer);
+    const rows = Object.values(invQueue).map(r => ({ product: r.product, variant: r.variant || "", qty: r.qty, expiry: r.expiry || null })); invQueue = {};
+    if (!rows.length) return true;
+    try { await api("inventory", { method: "PUT", body: { rows } }); setInvStatus("✓ Saved"); API.statsAt = 0; return true; }
+    catch (e) { setInvStatus(""); toast("Stock wasn't saved: " + e.message, true); return false; }
+  }
+  window.addEventListener("beforeunload", () => { if (Object.keys(invQueue).length) flushInv(); });
+  const todayYmd = () => new Intl.DateTimeFormat("en-CA", { timeZone: "Africa/Cairo", year: "numeric", month: "2-digit", day: "2-digit" }).format(new Date());
+  const daysTo = ymd => Math.round((Date.parse(ymd + "T00:00:00Z") - Date.parse(todayYmd() + "T00:00:00Z")) / 86400000);
+  function expiryHint(ymd) {
+    if (!ymd) return "Optional. After this date the product shows “Sold out”.";
+    const d = daysTo(ymd);
+    return d < 0 ? `<b style="color:var(--bad)">Expired ${-d} day(s) ago — shown as sold out.</b>` : d <= data.settings.inventory.expiryDays ? `<b style="color:#8a6100">Expires in ${d} day(s).</b>` : `Expires in ${d} days.`;
+  }
+  // chips for the product list: stock, low, out, expiry
+  function stockChips(p) {
+    if (!API.inv.loaded) return "";
+    const low = Number(data.settings.inventory.lowStock); const out = [];
+    const base = invRow(p.id);
+    if (p.variants) {
+      const qs = p.variants.options.map(o => (invRow(p.id, o.id) || {}).qty).filter(q => q != null);
+      if (qs.length) {
+        const total = qs.reduce((a, b) => a + b, 0), none = qs.filter(q => q === 0).length;
+        out.push(`<span class="chip ${none === p.variants.options.length ? "red" : none ? "gold" : ""}">Stock ${total}${none ? ` · ${none} option(s) out` : ""}</span>`);
+      }
+    } else if (base && base.qty != null) out.push(`<span class="chip ${base.qty === 0 ? "red" : base.qty <= low ? "gold" : ""}">${base.qty === 0 ? "Out of stock" : "Stock " + base.qty}</span>`);
+    if (base && base.expiry) { const d = daysTo(base.expiry); if (d < 0) out.push('<span class="chip red">Expired</span>'); else if (d <= data.settings.inventory.expiryDays) out.push(`<span class="chip gold">Expires in ${d}d</span>`); }
+    return out.join("");
+  }
+  async function loadStats(force) {
+    if (!force && (API.statsLoading || Date.now() - API.statsAt < 30000)) return;
+    API.statsLoading = true;
+    try { API.stats = await api("stats"); API.statsErr = ""; } catch (e) { API.statsErr = e.message; }
+    API.statsLoading = false; API.statsAt = Date.now();
+    if (route().name === "dashboard") render(); else refreshChrome();
+  }
+  async function loadOrders(force) {
+    if (!force && (API.ordersLoading || Date.now() - API.ordersAt < 20000)) return;
+    API.ordersLoading = true;
+    try { const j = await api("orders?limit=1000"); API.orders = j; API.ordersErr = ""; } catch (e) { API.ordersErr = e.message; }
+    API.ordersLoading = false; API.ordersAt = Date.now();
+    if (route().name === "orders") render();
+  }
+  async function loadSubs(force) {
+    if (!force && (API.subsLoading || Date.now() - API.subsAt < 20000)) return;
+    API.subsLoading = true;
+    try { API.subs = (await api("subscribers")).subscribers; API.subsErr = ""; } catch (e) { API.subsErr = e.message; }
+    API.subsLoading = false; API.subsAt = Date.now();
+    if (route().name === "subscribers") render();
+  }
+  function downloadCsv(name, rows) {
+    const csv = "\uFEFF" + rows.map(r => r.map(c => { c = c == null ? "" : String(c); return /[",\n\r]/.test(c) ? `"${c.replace(/"/g, '""')}"` : c; }).join(",")).join("\r\n");
+    const a = document.createElement("a");
+    a.href = URL.createObjectURL(new Blob([csv], { type: "text/csv;charset=utf-8" }));
+    a.download = name; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 2000);
+  }
+  const fmtDate = iso => { try { return new Intl.DateTimeFormat("en-GB", { timeZone: "Africa/Cairo", dateStyle: "medium", timeStyle: "short" }).format(new Date(iso)); } catch (e) { return iso; } };
+  const egp = n => (n == null ? "—" : Number(n).toLocaleString("en-US") + " EGP");
+  const STATUS = { pending: "Pending", confirmed: "Confirmed", delivered: "Delivered", cancelled: "Cancelled" };
+
   /* ---------- navigation ---------- */
   const ICON = {
     dashboard: '<path d="M4 13h6V4H4zM14 20h6v-9h-6zM4 20h6v-4H4zM14 4v4h6V4z"/>',
@@ -162,15 +259,21 @@
     settings: '<circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M19 5l-2 2M7 17l-2 2"/>',
     texts: '<path d="M5 6h14M5 12h14M5 18h9"/>',
     appearance: '<circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 0 0 18z" fill="currentColor"/>',
-    publish: '<path d="M12 16V4M7 9l5-5 5 5M5 20h14"/>'
+    publish: '<path d="M12 16V4M7 9l5-5 5 5M5 20h14"/>',
+    orders: '<path d="M5 4h14v16H5z"/><path d="M9 9h6M9 13h6M9 17h3"/>',
+    subscribers: '<path d="M4 6h16v12H4z"/><path d="m4 7 8 6 8-6"/>'
   };
-  const NAV = [["dashboard", "Dashboard"], ["products", "Products"], ["categories", "Categories"], ["reviews", "Reviews"], ["settings", "Store settings"], ["texts", "Site texts"], ["appearance", "Colors"], ["publish", "Publish"]];
+  const NAV = [["dashboard", "Dashboard"], ["orders", "Orders"], ["products", "Products"], ["categories", "Categories"], ["reviews", "Reviews"], ["subscribers", "Subscribers"], ["settings", "Store settings"], ["texts", "Site texts"], ["appearance", "Colors"], ["publish", "Publish"]];
   const state = { q: "", cat: "", tgroup: "hero", tq: "", busy: "" };
-  const route = () => { const [name, arg] = (location.hash.slice(1) || "dashboard").split("/"); return { name, arg: arg ? decodeURIComponent(arg) : "" }; };
+  const route = () => {
+    let h = location.hash.slice(1);
+    if (!h) { const m = /^\/admin\/([a-z]+)/.exec(location.pathname); h = m ? m[1] : "dashboard"; }
+    const [name, arg] = h.split("/"); return { name, arg: arg ? decodeURIComponent(arg) : "" };
+  };
 
   function refreshChrome() {
     const r = route(); const active = r.name === "product" || r.name === "import" ? "products" : r.name;
-    const counts = { products: data.products.length, categories: data.categories.length, reviews: data.reviews.length };
+    const counts = { products: data.products.length, categories: data.categories.length, reviews: data.reviews.length, orders: API.stats && API.stats.orders.pending ? API.stats.orders.pending : null, subscribers: API.stats ? API.stats.subscribers : null };
     $("#nav").innerHTML = NAV.map(([id, label]) => `<a href="#${id}" class="${active === id ? "active" : ""}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">${ICON[id]}</svg>${label}${counts[id] != null ? `<span class="n">${counts[id]}</span>` : ""}</a>`).join("");
     const d = isDirty(); const st = $("#status");
     st.className = "status " + (d ? "dirty" : "clean");
@@ -184,6 +287,108 @@
   let live = null; // optional function a view sets to update itself after each edit (without re-rendering inputs)
 
   /* ---------- Dashboard ---------- */
+  function liveCards() {
+    onShow = () => loadStats();
+    if (!API.stats) return `<div class="card">${API.statsErr ? `<div class="note">${esc(API.statsErr)}</div>` : '<p class="sub">Loading orders…</p>'}</div>`;
+    const o = API.stats.orders; const w = API.stats.stock;
+    const card = (n, label, href, cls = "") => `<a class="stat link ${cls}" href="${href}"><b>${n}</b><span>${label}</span></a>`;
+    const list = (items, fmt) => items.slice(0, 8).map(i => `<li><a href="#product/${encodeURIComponent(i.id)}">${esc(i.name)}</a> <small>${fmt(i)}</small></li>`).join("") + (items.length > 8 ? `<li><small>…and ${items.length - 8} more</small></li>` : "");
+    const warn = [
+      [w.expired, "Expired — shown as sold out", i => esc(i.expiry)],
+      [w.out, "Out of stock", () => "0 left"],
+      [w.expiring, `Expiring within ${API.stats.settings.expiryDays} days`, i => `${esc(i.expiry)} · ${i.days === 0 ? "today" : "in " + i.days + " days"}`],
+      [w.low, `Low stock (${API.stats.settings.lowStock} or fewer)`, i => `${i.qty} left`]
+    ].filter(x => x[0].length);
+    return `
+      <div class="stats">
+        ${card(o.total, "Total orders", "#orders", "strong")}
+        ${card(o.pending, "Pending", "#orders/pending", o.pending ? "warn" : "")}
+        ${card(o.confirmed, "Confirmed", "#orders/confirmed")}
+        ${card(o.delivered, "Delivered", "#orders/delivered")}
+        ${card(o.cancelled, "Cancelled", "#orders/cancelled")}
+        ${card(egp(o.sales), "Sales (not cancelled)", "#orders")}
+        ${card(API.stats.subscribers, "Subscribers", "#subscribers")}
+      </div>
+      ${warn.length ? `<div class="card"><h2>Stock and expiry alerts</h2><p class="sub">These products also get an email alert. Expired and out-of-stock products show “Sold out” on the site automatically.</p>
+        <div class="warn-grid">${warn.map(([items, title, fmt]) => `<div><h3>${title} <span class="chip">${items.length}</span></h3><ul class="warn-list">${list(items, fmt)}</ul></div>`).join("")}</div></div>` : ""}`;
+  }
+
+  /* ---------- Orders (/admin/orders) ---------- */
+  function orderCard(o) {
+    const wa = (o.whatsapp || o.phone || "").replace(/\D/g, "").replace(/^0/, "20");
+    const line = (k, v, html) => v ? `<div class="kv"><span>${k}</span><b ${/[\u0600-\u06FF]/.test(v) ? 'dir="rtl"' : ""}>${html || esc(v).replace(/\n/g, "<br>")}</b></div>` : "";
+    return `<details class="order st-${o.status}" ${state.openOrder === o.id ? "open" : ""} data-order="${esc(o.id)}">
+      <summary>
+        <span class="oid">${esc(o.id)}</span><span class="odate">${esc(fmtDate(o.created_at))}</span>
+        <b class="oname" dir="auto">${esc(o.name)}</b><span class="ogov">${esc(o.gov)}</span>
+        <b class="ototal">${egp(o.total)}</b><span class="chip ost ${o.status}">${STATUS[o.status] || o.status}</span>
+      </summary>
+      <div class="obody">
+        <div class="ocols">
+          <div>
+            <h4>Items</h4>
+            <table class="tbl small"><thead><tr><th>Product</th><th>Option</th><th class="num">Qty</th><th class="num">Price</th><th class="num">Total</th></tr></thead><tbody>
+              ${o.items.map(i => `<tr><td><a href="#product/${encodeURIComponent(i.id)}">${esc(i.name.en || i.name.ar)}</a>${i.name.ar && i.name.en ? `<br><small dir="rtl">${esc(i.name.ar)}</small>` : ""}</td><td>${i.variant ? esc(i.variant.en || i.variant.ar) : "—"}</td><td class="num">${i.qty}</td><td class="num">${egp(i.price)}</td><td class="num"><b>${egp(i.price * i.qty)}</b></td></tr>`).join("")}
+            </tbody></table>
+            <div class="totals"><div><span>Subtotal</span><b>${egp(o.subtotal)}</b></div><div><span>Shipping (${esc(o.gov)})</span><b>${o.shipping == null ? "to confirm" : o.shipping === 0 ? "Free" : egp(o.shipping)}</b></div><div class="grand"><span>Grand total</span><b>${egp(o.total)}</b></div></div>
+          </div>
+          <div>
+            <h4>Customer</h4>
+            ${line("Name", o.name)}
+            ${line("Phone", o.phone, `<a href="tel:${esc(o.phone)}">${esc(o.phone)}</a>${wa ? ` · <a href="https://wa.me/${esc(wa)}" target="_blank" rel="noopener">WhatsApp</a>` : ""}`)}
+            ${line("WhatsApp", o.whatsapp)}${line("Email", o.email, o.email ? `<a href="mailto:${esc(o.email)}">${esc(o.email)}</a>` : "")}
+            ${line("Governorate", o.gov)}${line("City / area", o.city)}${line("Address", o.address)}${line("Notes", o.notes)}
+            ${line("Payment", o.payment === "instapay" ? "InstaPay" : "Cash on Delivery")}${line("Came from", o.attribution)}
+            <label class="f" style="margin-top:12px"><span>Status</span><select data-order-status="${esc(o.id)}">${Object.entries(STATUS).map(([k, v]) => `<option value="${k}" ${o.status === k ? "selected" : ""}>${v}</option>`).join("")}</select>
+              <small>Cancelling puts the items back in stock.</small></label>
+          </div>
+        </div>
+      </div>
+    </details>`;
+  }
+  function orderRows(status) {
+    const q = (state.oq || "").trim().toLowerCase();
+    const list = ((API.orders && API.orders.orders) || []).filter(o => (!status || o.status === status) &&
+      (!q || [o.id, o.name, o.phone, o.whatsapp, o.email, o.gov, o.city, o.address].join(" ").toLowerCase().includes(q)));
+    return list.length ? list.map(orderCard).join("") : `<div class="card empty">${API.orders ? "No orders here yet." : "Loading orders…"}</div>`;
+  }
+  views.orders = arg => {
+    onShow = () => loadOrders();
+    const status = STATUS[arg] ? arg : "";
+    const c = (API.orders && API.orders.counts) || {};
+    const total = Object.values(c).reduce((a, b) => a + b, 0);
+    return `
+      <div class="head"><div><h1>Orders</h1><p>Every order placed on the website. New orders are also emailed to you. Change the status as you confirm, ship and deliver them.</p></div>
+        <div class="links"><button class="btn" data-act="orders-refresh">↻ Refresh</button><button class="btn" data-act="orders-csv" ${API.orders ? "" : "disabled"}>Export CSV</button></div></div>
+      ${API.ordersErr ? `<div class="note">${esc(API.ordersErr)}</div>` : ""}
+      <div class="tabs-row">
+        <a href="#orders" class="${!status ? "on" : ""}">All <span>${total}</span></a>
+        ${Object.entries(STATUS).map(([k, v]) => `<a href="#orders/${k}" class="${status === k ? "on" : ""}">${v} <span>${c[k] || 0}</span></a>`).join("")}
+        <input type="search" placeholder="Search name, phone, order ID…" data-filter="oq" value="${esc(state.oq || "")}">
+      </div>
+      <div id="orows">${orderRows(status)}</div>`;
+  };
+
+  /* ---------- Subscribers (/admin/subscribers) ---------- */
+  function subRows() {
+    const q = (state.sq || "").trim().toLowerCase();
+    const list = (API.subs || []).filter(s => !q || [s.email, s.name, s.phone, s.source].join(" ").toLowerCase().includes(q));
+    if (!list.length) return `<tr><td colspan="6" class="empty">${API.subs ? "No subscribers yet." : "Loading…"}</td></tr>`;
+    return list.map(s => `<tr><td><a href="mailto:${esc(s.email)}">${esc(s.email)}</a></td><td dir="auto">${esc(s.name || "")}</td><td dir="ltr">${esc(s.phone || "")}</td><td>${esc(s.source || "")}</td><td>${esc(fmtDate(s.created_at))}</td>
+      <td class="acts"><button class="btn sm danger" data-act="sub-del" data-email="${esc(s.email)}">Remove</button></td></tr>`).join("");
+  }
+  views.subscribers = () => {
+    onShow = () => loadSubs();
+    return `
+      <div class="head"><div><h1>Subscribers</h1><p>Everyone who signed up through the newsletter forms and pop-up. Export the list to import it into Brevo, Mailchimp or Excel.</p></div>
+        <div class="links"><button class="btn" data-act="subs-refresh">↻ Refresh</button><button class="btn primary" data-act="subs-csv" ${API.subs && API.subs.length ? "" : "disabled"}>Export CSV (Excel)</button></div></div>
+      ${API.subsErr ? `<div class="note">${esc(API.subsErr)}</div>` : ""}
+      <div class="card">
+        <div class="bar"><input type="search" placeholder="Search…" data-filter="sq" value="${esc(state.sq || "")}"><span class="hint">${API.subs ? API.subs.length + " subscriber(s)" : ""}</span></div>
+        <div class="table-wrap"><table class="tbl"><thead><tr><th>Email</th><th>Name</th><th>Phone</th><th>Signed up via</th><th>Date</th><th></th></tr></thead><tbody id="srows">${subRows()}</tbody></table></div>
+      </div>`;
+  };
+
   views.dashboard = () => {
     const P = data.products; const visible = P.filter(p => !p.hidden);
     const noPhoto = visible.filter(p => !p.images.length).length;
@@ -191,7 +396,9 @@
     const s = data.settings; const connected = !!ghCfg().token;
     const chk = (ok, title, sub, link, linkText) => `<li class="${ok ? "done" : "todo"}"><span class="dot">${ok ? "✓" : "!"}</span><span><b>${title}</b><small>${sub}</small></span>${link ? `<a class="btn sm" href="${link}">${linkText}</a>` : ""}</li>`;
     return `
-      <div class="head"><div><h1>Dashboard</h1><p>An overview of your store. Changes you make here are saved as a draft in this browser until you publish.</p></div></div>
+      <div class="head"><div><h1>Dashboard</h1><p>An overview of your store. Changes you make here are saved as a draft in this browser until you publish.</p></div>
+        <button class="btn" data-act="stats-refresh">↻ Refresh</button></div>
+      ${liveCards()}
       <div class="stats">
         <div class="stat"><b>${visible.length}</b><span>Products on the site</span></div>
         <div class="stat"><b>${P.length - visible.length}</b><span>Hidden products</span></div>
@@ -232,7 +439,7 @@
         <td><a class="pname" href="#product/${encodeURIComponent(p.id)}"><span class="thumb">${thumb(p)}</span><span><b>${esc(p.name.en || p.name.ar || p.id)}</b><small dir="auto">${esc(p.name.ar || "")}</small></span></a></td>
         <td>${esc(catName(p.cat))}</td>
         <td class="num"><b>${Number(p.price || 0).toLocaleString("en-US")}</b> EGP${p.oldPrice ? `<br><small><s>${Number(p.oldPrice).toLocaleString("en-US")}</s></small>` : ""}</td>
-        <td>${p.hidden ? '<span class="chip grey">Hidden</span>' : ""}${p.soldOut ? '<span class="chip dark">Sold out</span>' : ""}${p.oldPrice ? '<span class="chip red">Sale</span>' : ""}${p.tags.includes("best") ? '<span class="chip gold">Best seller</span>' : ""}${p.tags.includes("new") ? '<span class="chip">New</span>' : ""}${p.images.length ? "" : '<span class="chip grey">No photo</span>'}</td>
+        <td>${p.hidden ? '<span class="chip grey">Hidden</span>' : ""}${p.soldOut ? '<span class="chip dark">Sold out</span>' : ""}${p.oldPrice ? '<span class="chip red">Sale</span>' : ""}${p.tags.includes("best") ? '<span class="chip gold">Best seller</span>' : ""}${p.tags.includes("new") ? '<span class="chip">New</span>' : ""}${p.images.length ? "" : '<span class="chip grey">No photo</span>'}${p.variants ? `<span class="chip">${p.variants.options.length} options</span>` : ""}${stockChips(p)}</td>
         <td class="acts">
           ${filtered ? "" : `<button class="btn sm icon" data-act="p-move" data-i="${i}" data-d="-1" title="Move up" ${i === 0 ? "disabled" : ""}>↑</button><button class="btn sm icon" data-act="p-move" data-i="${i}" data-d="1" title="Move down" ${i === data.products.length - 1 ? "disabled" : ""}>↓</button>`}
           <a class="btn sm" href="#product/${encodeURIComponent(p.id)}">Edit</a>
@@ -265,7 +472,7 @@
     };
     return `
       <div class="head"><div><a href="#products">← All products</a><h1 style="margin-top:6px">${esc(p.name.en || p.name.ar || "New product")}</h1></div>
-        <div class="links"><button class="btn" data-act="preview" data-url="product.html?id=${encodeURIComponent(p.id)}">👁 Preview on site</button><button class="btn danger" data-act="p-del" data-i="${i}">Delete</button></div></div>
+        <div class="links"><button class="btn" data-act="preview" data-url="/product.html?id=${encodeURIComponent(p.id)}">👁 Preview on site</button><button class="btn danger" data-act="p-del" data-i="${i}">Delete</button></div></div>
       ${p.hidden ? `<div class="note">This product is <b>hidden</b> — customers can't see it. Untick “Hidden” below when it's ready.</div>` : ""}
       <div class="cols">
         <div>
@@ -291,6 +498,8 @@
               <label class="check"><input type="checkbox" data-path="${P}.hidden" data-rerender ${p.hidden ? "checked" : ""}>Hidden</label>
             </div>
           </div>
+          ${stockCard(p)}
+          ${variantsCard(p, i)}
           <div class="card"><h2>Photos</h2><p class="sub">Square photos look best. They are resized automatically. The first photo is the main one.</p>
             <div class="imgs">
               ${p.images.map((src, n) => `<div class="img"><img src="${esc(show(src))}" alt="">${n === 0 ? '<span class="main-tag">MAIN</span>' : ""}<div class="img-acts">${n ? `<button data-act="img-main" data-i="${i}" data-n="${n}">Make main</button>` : ""}<button data-act="img-del" data-i="${i}" data-n="${n}">Remove</button></div></div>`).join("")}
@@ -304,11 +513,56 @@
       </div>`;
   };
 
+  /* ---------- Stock & expiry + options (variants) in the product editor ---------- */
+  // a product whose link name changed but isn't published yet keeps its stock under the old name
+  const renames = () => ls.get("elf_admin_renames") || {}; // { newId: oldIdOnTheLiveSite }
+  const invId = p => renames()[p.id] || p.id;
+  function stockCard(p) {
+    const off = !API.inv.loaded; const id = invId(p); const b = invRow(id) || {};
+    return `<div class="card"><h2>Stock and expiry</h2>
+      <p class="sub">Saved instantly — no need to Publish. Each order takes its pieces off the stock; at 0, or after the expiry date, the product shows “Sold out” and can't be added to the cart. Leave the stock empty to sell without counting.</p>
+      ${off ? `<div class="note">${esc(API.inv.error)}</div>` : ""}
+      <div class="grid3">
+        ${p.variants ? `<div class="f"><span>Stock</span><small style="margin-top:6px">Set per option in “Options” below.</small></div>`
+          : `<label class="f"><span>Stock quantity</span><input type="number" min="0" step="1" data-inv="${esc(id)}|" data-inv-field="qty" value="${b.qty == null ? "" : b.qty}" placeholder="not counted" ${off ? "disabled" : ""}></label>`}
+        <label class="f"><span>Expiry date</span><input type="date" data-inv="${esc(id)}|" data-inv-field="expiry" value="${esc(b.expiry || "")}" ${off ? "disabled" : ""}><small data-exp-hint>${expiryHint(b.expiry)}</small></label>
+        <div class="f"><span>&nbsp;</span><span class="hint" data-inv-status></span></div>
+      </div></div>`;
+  }
+  function variantsCard(p, i) {
+    const P = `products.${i}`;
+    const head = `<h2>Options — colors, shades, styles, sizes</h2>`;
+    if (!p.variants) return `<div class="card">${head}<p class="sub">Use this when one product comes in several versions (e.g. lip tint shades, pendant gold/silver, pot sizes). Customers must choose one before adding to cart, and each option can have its own photo and stock.</p>
+      <button class="btn" data-act="v-enable" data-i="${i}">+ Add options</button></div>`;
+    const V = p.variants; const type = V.type || "color"; const id = invId(p); const off = !API.inv.loaded;
+    return `<div class="card">${head}
+      <p class="sub">Customers must choose one before adding to cart. Stock is saved instantly; names, colors and photos go live when you Publish.</p>
+      <div class="grid2" style="grid-template-columns:2fr 1fr;align-items:start">
+        ${tri("What customers choose (e.g. Color, Shade, Style, Size)", P + ".variants.name")}
+        <label class="f"><span>Show options as</span><select data-path="${P}.variants.type" data-rerender>${[["color", "Color swatches"], ["text", "Text buttons"], ["image", "Photos"]].map(([v, l]) => `<option value="${v}" ${type === v ? "selected" : ""}>${l}</option>`).join("")}</select></label>
+      </div>
+      <div class="vhead"><span>${type === "color" ? "Color" : ""}</span><span>Photo</span><span>Name (Arabic)</span><span>Name (English)</span><span>Stock</span><span></span></div>
+      <div class="vlist">${V.options.map((o, j) => { const O = `${P}.variants.options.${j}`; const r = invRow(id, o.id) || {}; return `
+        <div class="vrow">
+          <span>${type === "color" ? `<input type="color" class="vsw" data-path="${O}.swatch" value="${esc(/^#[0-9a-f]{6}$/i.test(o.swatch || "") ? o.swatch : "#cccccc")}" title="Color">` : ""}</span>
+          <div class="vimg">${o.image ? `<img src="${esc(show(o.image))}" alt=""><button type="button" data-act="v-img-del" data-i="${i}" data-j="${j}" title="Remove photo">×</button>` : `<label title="Add a photo for this option">+ Photo<input type="file" accept="image/*" data-vupload="${i}|${j}" hidden></label>`}</div>
+          <input data-path="${O}.name.ar" value="${esc(o.name.ar)}" dir="rtl" placeholder="مثلاً: وردي">
+          <input data-path="${O}.name.en" value="${esc(o.name.en)}" placeholder="e.g. Pink">
+          <input type="number" min="0" step="1" class="vqty" data-inv="${esc(id)}|${esc(o.id)}" data-inv-field="qty" value="${r.qty == null ? "" : r.qty}" placeholder="—" title="Stock — leave empty to sell without counting" ${off ? "disabled" : ""}>
+          <span class="vacts"><button class="btn sm icon" data-act="v-move" data-i="${i}" data-j="${j}" data-d="-1" ${j === 0 ? "disabled" : ""} title="Move up">↑</button><button class="btn sm icon" data-act="v-move" data-i="${i}" data-j="${j}" data-d="1" ${j === V.options.length - 1 ? "disabled" : ""} title="Move down">↓</button><button class="btn sm danger" data-act="v-del" data-i="${i}" data-j="${j}">Delete</button></span>
+        </div>`; }).join("")}</div>
+      <div class="bar" style="margin-top:12px"><button class="btn" data-act="v-add" data-i="${i}">+ Add option</button><button class="btn danger" data-act="v-off" data-i="${i}">Remove all options</button><span class="hint" data-inv-status></span></div>
+    </div>`;
+  }
+  const newOption = () => ({ id: "o" + Math.random().toString(36).slice(2, 7), name: { ar: "", en: "", ko: "" }, swatch: "#e48aa6", image: "" });
+
   /* ---------- Bulk import (Excel / CSV) ---------- */
   const IMP_COLS = [
     // [key, label, header pattern] — first match wins, so specific columns come before general ones
     ["nameAr", "Name (Arabic)", /((name|title|product)\s*\(?\s*(ar|arabic)\b)|((arabic|عرب).*(name|اسم))|((اسم|الاسم).*(عرب|بالعربي))/i],
     ["nameEn", "Name (English)", /((name|title|product)\s*\(?\s*(en|english)\b)|((english|انجليز|إنجليز).*(name|اسم))|((اسم|الاسم).*(انجليز|إنجليز|english))/i],
+    ["stock", "Stock", /(stock|qty|quantity|inventory|الكمية|المخزون|كمية|العدد)/i],
+    ["expiry", "Expiry date", /(expir|best before|use by|صلاحية|الصلاحية|انتهاء)/i],
     ["oldPrice", "Old price", /((old|before|compare|original|regular).*price)|(price.*(before|old))|(السعر\s*(القديم|قبل))|(قبل\s*الخصم)/i],
     ["name", "Product name", /(name|product|item|title|اسم|المنتج|الصنف)/i],
     ["price", "Price", /(price|cost|سعر|ثمن)/i],
@@ -327,6 +581,18 @@
     return s && !isNaN(s) ? Math.round(Number(s) * 100) / 100 : NaN;
   };
   const norm = s => String(s == null ? "" : s).trim().toLowerCase().replace(/\s+/g, " ");
+  // expiry dates: Excel date cells, 2027-05-31, 31/05/2027 (day first), 05/2027 (end of that month)
+  function toDate(v) {
+    if (v === "" || v == null) return null;
+    const ok = (y, m, d) => { y = +y; m = +m; d = +d; if (!(m >= 1 && m <= 12 && d >= 1 && d <= 31 && y > 1990 && y < 2200)) return undefined; return `${y}-${String(m).padStart(2, "0")}-${String(d).padStart(2, "0")}`; };
+    if (typeof v === "number") return v > 20000 && v < 120000 ? new Date(Date.UTC(1899, 11, 30) + Math.round(v) * 86400000).toISOString().slice(0, 10) : undefined;
+    const s = String(v).trim().replace(/[٠-٩]/g, d => "٠١٢٣٤٥٦٧٨٩".indexOf(d)); let m;
+    if ((m = /^(\d{4})[-/.](\d{1,2})[-/.](\d{1,2})/.exec(s))) return ok(m[1], m[2], m[3]);
+    if ((m = /^(\d{1,2})[-/.](\d{1,2})[-/.](\d{4})$/.exec(s))) return ok(m[3], m[2], m[1]);
+    if ((m = /^(\d{1,2})[-/.](\d{4})$/.exec(s))) return ok(m[2], m[1], new Date(Date.UTC(+m[2], +m[1], 0)).getUTCDate());
+    if (/^\d{5}$/.test(s)) return toDate(Number(s));
+    return undefined;
+  }
   function findCategory(label) {
     const n = norm(label); if (!n) return null;
     return data.categories.find(c => [c.id, c.name.en, c.name.ar, c.name.ko].some(x => norm(x) === n) || slugify(c.name.en) === slugify(label)) || null;
@@ -372,7 +638,13 @@
       const catLabel = String(cell(r, "cat") || "").trim();
       const desc = String(cell(r, "desc") || "").trim(); const size = String(cell(r, "size") || "").trim();
       const images = String(cell(r, "image") || "").split(/[|;\s]+/).filter(u => /^https?:\/\//i.test(u));
-      const item = { row: r.n || n + 2, ar, en, price, oldPrice, catLabel, desc, size, images };
+      const stockRaw = cell(r, "stock"), expRaw = cell(r, "expiry");
+      let stock = String(stockRaw).trim() === "" ? null : toNumber(stockRaw);
+      const notes = [];
+      if (stock != null && !(Number.isInteger(stock) && stock >= 0)) { notes.push(`stock “${stockRaw}” ignored`); stock = null; }
+      let expiry = toDate(expRaw);
+      if (expiry === undefined) { notes.push(`expiry “${expRaw}” not understood`); expiry = null; }
+      const item = { row: r.n || n + 2, ar, en, price, oldPrice, catLabel, desc, size, images, stock, expiry, notes };
       if (!ar && !en) return Object.assign(item, { action: "skip", why: "No product name" });
       if (isNaN(price) || price < 0) return Object.assign(item, { action: "skip", why: `Price “${cell(r, "price")}” is not a number` });
       if (oldPrice != null && (isNaN(oldPrice) || oldPrice <= price)) item.oldPrice = null;
@@ -405,10 +677,11 @@
           <label class="check"><input type="checkbox" data-imp-opt="visible" ${imp.opts.visible ? "checked" : ""}>Show new products on the site right away</label>
           <label class="check"><input type="checkbox" data-imp-opt="translate" ${imp.opts.translate ? "checked" : ""}>Translate names and descriptions into the other language</label>
         </div>
-        <div class="table-wrap"><table class="tbl"><thead><tr><th>Row</th><th>Name</th><th>Price</th><th>Category</th><th>Result</th></tr></thead><tbody>
+        <div class="table-wrap"><table class="tbl"><thead><tr><th>Row</th><th>Name</th><th>Price</th><th>Category</th><th>Stock</th><th>Expiry</th><th>Result</th></tr></thead><tbody>
           ${plan.map(x => `<tr class="${x.action === "skip" ? "muted-row" : ""}"><td class="num">${x.row}</td><td><b>${esc(x.en || "")}</b><small dir="rtl" style="display:block">${esc(x.ar || "")}</small></td>
             <td class="num">${isNaN(x.price) ? "—" : x.price.toLocaleString("en-US") + " EGP"}${x.oldPrice ? `<br><small><s>${x.oldPrice.toLocaleString("en-US")}</s></small>` : ""}</td>
             <td>${x.cat ? esc(catName(x.cat)) : x.newCat ? `${esc(x.newCat)} <span class="chip">new</span>` : "—"}</td>
+            <td class="num">${x.stock == null ? "—" : x.stock}</td><td>${x.expiry ? esc(x.expiry) : "—"}${(x.notes || []).length ? `<br><small style="color:var(--bad)">${esc(x.notes.join("; "))}</small>` : ""}</td>
             <td>${x.action === "create" ? '<span class="chip">New product</span>' : x.action === "update" ? `<span class="chip gold">Update</span> <small>${esc(x.product.name.en || x.product.name.ar)}</small>` : `<span class="chip red">Skipped</span> <small>${esc(x.why)}</small>`}</td></tr>`).join("")}
         </tbody></table></div>
         <div class="bar" style="margin-top:16px"><button class="btn primary lg" data-act="imp-run" ${c("create") + c("update") ? "" : "disabled"}>Import ${c("create") + c("update")} product(s)</button><button class="btn" data-act="imp-clear">Cancel</button><span class="progress" id="imp-progress">${esc(state.busy)}</span></div>
@@ -419,7 +692,7 @@
       <div class="head"><div><a href="#products">← All products</a><h1 style="margin-top:6px">Import products from Excel or CSV</h1>
         <p>Create many products at once from a spreadsheet, then add photos and details to each one.</p></div></div>
       <div class="card"><h2>1. Choose your file</h2>
-        <p class="sub">One product per row. The first row holds the column titles: <b>Product Name</b>, <b>Price</b>, <b>Category</b>. Optional: <b>Description</b>, <b>Old Price</b>, <b>Size</b>, <b>Image URL</b>, or separate <b>Name (Arabic)</b> / <b>Name (English)</b> columns. Titles can be in Arabic too (اسم المنتج، السعر، القسم). Write names in Arabic or English — the other language is filled in automatically. Categories are matched by name; unknown ones are created.</p>
+        <p class="sub">One product per row. The first row holds the column titles: <b>Product Name</b>, <b>Price</b>, <b>Category</b>. Optional: <b>Stock Quantity</b>, <b>Expiry Date</b>, <b>Description</b>, <b>Old Price</b>, <b>Size</b>, <b>Image URL</b>, or separate <b>Name (Arabic)</b> / <b>Name (English)</b> columns. Titles can be in Arabic too (اسم المنتج، السعر، القسم). Write names in Arabic or English — the other language is filled in automatically. Categories are matched by name; unknown ones are created.</p>
         <div class="bar"><label class="btn primary">Choose an .xlsx or .csv file…<input type="file" accept=".xlsx,.csv,text/csv,application/vnd.openxmlformats-officedocument.spreadsheetml.sheet" data-sheet hidden></label>
           <button class="btn" data-act="imp-template">Download a template</button></div>
         ${state.impError ? `<div class="note" style="margin-top:14px">${esc(state.impError)}</div>` : ""}
@@ -496,17 +769,32 @@
       });
       save(true);
     }
+    // 4. stock and expiry dates from the sheet (saved straight to the store database)
+    let invNote = "";
+    const invRows = [];
+    plan.forEach(x => {
+      if (x.action === "skip" || (x.stock == null && !x.expiry)) return;
+      const p = x.product || touched.find(t => (x.ar && t.name.ar === x.ar) || (x.en && t.name.en === x.en)); if (!p) return;
+      if (p.variants) { if (x.expiry) invRows.push({ product: invId(p), variant: "", qty: null, expiry: x.expiry }); return; } // option stock is set per option
+      const cur = invRow(invId(p)) || {};
+      invRows.push({ product: invId(p), variant: "", qty: x.stock != null ? x.stock : (cur.qty ?? null), expiry: x.expiry || cur.expiry || null });
+    });
+    if (invRows.length) {
+      step(`Saving stock for ${invRows.length} product(s)…`);
+      try { await api("inventory", { method: "PUT", body: { rows: invRows } }); invNote = ` Stock/expiry saved for ${invRows.length} product(s).`; loadInventory(); }
+      catch (e) { invNote = ` <b>Stock and expiry weren't saved:</b> ${esc(e.message)}`; }
+    }
     step("");
     state.imp = null;
-    state.impResult = `<b>Import finished:</b> ${created} new product(s)${opts.visible || !created ? "" : " (hidden until you untick “Hidden”)"}, ${updated} updated${plan.newCats.length ? `, ${plan.newCats.length} new categor${plan.newCats.length === 1 ? "y" : "ies"}` : ""}. Add photos to each product, then <b>Publish</b>.${trNote}`;
+    state.impResult = `<b>Import finished:</b> ${created} new product(s)${opts.visible || !created ? "" : " (hidden until you untick “Hidden”)"}, ${updated} updated${plan.newCats.length ? `, ${plan.newCats.length} new categor${plan.newCats.length === 1 ? "y" : "ies"}` : ""}. Add photos to each product, then <b>Publish</b>.${invNote}${trNote}`;
     location.hash = "#products";
     if (route().name === "products") render();
   }
   function downloadTemplate() {
     const cats = data.categories.slice(0, 2);
-    const rows = [["Product Name", "Price", "Category", "Description", "Old Price", "Size"],
-      ["Snail Mucin Essence 100ml", "650", (cats[0] && cats[0].name.en) || "Skin Care", "Lightweight hydrating essence", "780", "100 ml"],
-      ["رامن كوري حار", "75", (cats[1] && cats[1].name.ar) || "المطبخ الكوري", "", "", ""]];
+    const rows = [["Product Name", "Price", "Category", "Stock Quantity", "Expiry Date", "Description", "Old Price", "Size"],
+      ["Snail Mucin Essence 100ml", "650", (cats[0] && cats[0].name.en) || "Skin Care", "12", "2027-06-30", "Lightweight hydrating essence", "780", "100 ml"],
+      ["رامن كوري حار", "75", (cats[1] && cats[1].name.ar) || "المطبخ الكوري", "40", "31/03/2027", "", "", ""]];
     const csv = "﻿" + rows.map(r => r.map(c => /[",\n]/.test(c) ? `"${c.replace(/"/g, '""')}"` : c).join(",")).join("\r\n");
     const a = document.createElement("a");
     a.href = URL.createObjectURL(new Blob([csv], { type: "text/csv;charset=utf-8" }));
@@ -671,6 +959,13 @@
       </div>
       ${check("Show the newsletter pop-up to new visitors", "settings.leadPopup.enabled")}
     </div>
+    <div class="card"><h2>Stock alerts</h2><p class="sub">You get an email when a product is sold out or at/below the low-stock level (right after the order), and a daily report at 8:00 for products close to their expiry date. Publish after changing these.</p>
+      <div class="grid3" style="margin-bottom:14px">
+        ${field("Low-stock level (pieces)", "settings.inventory.lowStock", { type: "number", kind: "num", attrs: 'min="0"', hint: "Alert when stock drops to this number or below." })}
+        ${field("Warn about expiry (days before)", "settings.inventory.expiryDays", { type: "number", kind: "num", attrs: 'min="1"', hint: "Products expiring within this many days are reported." })}
+      </div>
+      <button class="btn" data-act="inv-check">Email me a stock &amp; expiry report now</button>
+    </div>
     <div class="card"><h2>Homepage</h2><p class="sub">The three products floating in the big banner at the top of the homepage.</p>
       <div class="grid3" style="margin-bottom:14px">${heroSel(0)}${heroSel(1)}${heroSel(2)}</div>
       <div class="grid3">${field("Store opened in (year)", "settings.since", { type: "number", kind: "num" })}</div>
@@ -791,14 +1086,16 @@
   /* =======================================================
      RENDER + EVENTS
      ======================================================= */
+  let onShow = null; // optional function a view sets to fetch live data after it is drawn
   function render() {
-    const r = route(); live = null;
+    const r = route(); live = null; onShow = null;
     const fn = views[r.name] || views.dashboard;
     $("#view").innerHTML = fn(r.arg);
     refreshChrome();
     if (live) live();
+    if (onShow) onShow();
   }
-  window.addEventListener("hashchange", () => { render(); window.scrollTo(0, 0); });
+  window.addEventListener("hashchange", () => { flushInv(); render(); window.scrollTo(0, 0); });
 
   document.addEventListener("input", e => {
     const el = e.target;
@@ -818,8 +1115,17 @@
       const [i, tag] = el.dataset.tag.split("|"); const p = data.products[i];
       p.tags = p.tags.filter(t => t !== tag); if (el.checked) p.tags.push(tag);
       save();
+    } else if (el.dataset.inv !== undefined) {
+      const [pid, vid] = el.dataset.inv.split("|"); const f = el.dataset.invField;
+      let v = el.value;
+      if (f === "qty") { v = v === "" ? null : Math.max(0, Math.floor(Number(v))); if (Number.isNaN(v)) return; }
+      else v = /^\d{4}-\d{2}-\d{2}$/.test(v) ? v : null;
+      queueInv(pid, vid || "", { [f]: v });
+      if (f === "expiry") { const h = el.parentNode.querySelector("[data-exp-hint]"); if (h) h.innerHTML = expiryHint(v); }
     } else if (el.dataset.filter) {
       state[el.dataset.filter] = el.value;
+      if ($("#orows")) $("#orows").innerHTML = orderRows(STATUS[route().arg] ? route().arg : "");
+      if ($("#srows")) $("#srows").innerHTML = subRows();
       if ($("#rows")) $("#rows").innerHTML = productRows();
       if ($("#trows")) $("#trows").innerHTML = textRows();
     }
@@ -832,6 +1138,12 @@
     else if (el.dataset.upload !== undefined) { await addPhotos(Number(el.dataset.upload), el.files); }
     else if (el.dataset.import !== undefined) importFile(el.files[0]);
     else if (el.dataset.sheet !== undefined) { await loadSheet(el.files[0]); el.value = ""; }
+    else if (el.dataset.orderStatus) { await setOrderStatus(el); }
+    else if (el.dataset.vupload !== undefined) {
+      const [i, j] = el.dataset.vupload.split("|").map(Number);
+      try { data.products[i].variants.options[j].image = await resizeImage(el.files[0]); save(true); render(); }
+      catch (err) { toast("That file couldn't be read as an image.", true); }
+    }
     else if (el.dataset.impOpt && state.imp) { state.imp.opts[el.dataset.impOpt] = el.checked; render(); }
     else if (el.dataset.fbSel !== undefined && state.fb) { const i = Number(el.dataset.fbSel); if (el.checked) state.fb.sel.add(i); else state.fb.sel.delete(i); refreshFbButton(); }
     else if (el.dataset.path) {
@@ -844,6 +1156,24 @@
       nameProductFromEnglish(m ? m[1] : "");
     }
   });
+  // remember which order is open while the list re-renders
+  document.addEventListener("toggle", e => {
+    const d = e.target; if (!d.matches || !d.matches("details.order")) return;
+    if (d.open) state.openOrder = d.dataset.order; else if (state.openOrder === d.dataset.order) state.openOrder = "";
+  }, true);
+  async function setOrderStatus(el) {
+    const id = el.dataset.orderStatus, status = el.value;
+    const o = ((API.orders && API.orders.orders) || []).find(x => x.id === id); if (!o) return;
+    const prev = o.status;
+    if (status === "cancelled" && !confirm(`Cancel order ${id}? Its items go back into stock.`)) { el.value = prev; return; }
+    el.disabled = true;
+    try {
+      const j = await api("orders/" + encodeURIComponent(id), { method: "PATCH", body: { status } });
+      Object.assign(o, j.order);
+      const c = API.orders.counts; if (c) { c[prev] = Math.max(0, (c[prev] || 0) - 1); c[status] = (c[status] || 0) + 1; }
+      API.statsAt = 0; state.openOrder = id; toast(`Order ${id}: ${STATUS[status]}`); render(); loadInventory();
+    } catch (e) { el.value = prev; el.disabled = false; toast(e.message, true); }
+  }
   // give brand-new products a readable link name (ID) based on their English name
   function nameProductFromEnglish(path) {
     const m = /^products\.(\d+)\.name$/.exec(path || ""); if (!m) return;
@@ -854,6 +1184,13 @@
 
   const uniqueId = (wanted, list, self) => { let id = wanted, n = 2; while (list.some(x => x !== self && x.id === id)) id = `${wanted}-${n++}`; return id; };
   function changeProductId(p, id) {
+    const old = p.id; const map = renames(); const liveId = map[old] || old;
+    if (old !== id) {
+      if (base.products.some(x => x.id === liveId)) { delete map[old]; if (liveId !== id) map[id] = liveId; ls.set("elf_admin_renames", map); }
+      else if (API.inv.loaded && Object.values(API.inv.items).some(r => r.product === old)) {
+        api("inventory", { method: "POST", body: { action: "rename", from: old, to: id } }).then(loadInventory).catch(e => toast("Stock couldn't follow the new link name: " + e.message, true));
+      }
+    }
     data.settings.heroProducts = data.settings.heroProducts.map(h => (h === p.id ? id : h));
     p.id = id;
   }
@@ -869,7 +1206,7 @@
   }
 
   const actions = {
-    preview(el) { save(true); ls.set(LS.preview, true); window.open(el.dataset.url || "index.html", "_blank"); },
+    preview(el) { save(true); ls.set(LS.preview, true); window.open(el.dataset.url || "/", "_blank"); },
     "p-add"() {
       const id = uniqueId("new-product", data.products);
       data.products.unshift({ id, cat: state.cat || (data.categories[0] || {}).id || "", price: 0, oldPrice: null, tags: ["new"], size: "", hidden: true, images: [],
@@ -915,10 +1252,47 @@
     async "fb-fetch"(el) { el.disabled = true; await fetchFacebookReviews(); },
     async "fb-import"(el) { el.disabled = true; await importFacebookReviews(); },
     "r-del"(el) { if (confirm("Delete this review?")) { data.reviews.splice(el.dataset.i, 1); save(true); render(); } },
+    "stats-refresh"() { loadStats(true); },
+    "orders-refresh"() { loadOrders(true); },
+    "subs-refresh"() { loadSubs(true); },
+    "orders-csv"() {
+      const rows = [["Order ID", "Date (Cairo)", "Status", "Name", "Phone", "WhatsApp", "Email", "Governorate", "City / area", "Address", "Notes", "Payment", "Items", "Subtotal", "Shipping", "Total"]];
+      (API.orders.orders || []).forEach(o => rows.push([o.id, fmtDate(o.created_at), STATUS[o.status] || o.status, o.name, o.phone, o.whatsapp, o.email, o.gov, o.city, o.address, o.notes,
+        o.payment === "instapay" ? "InstaPay" : "Cash on Delivery", o.items.map(i => `${i.name.en || i.name.ar}${i.variant ? " (" + (i.variant.en || i.variant.ar) + ")" : ""} x${i.qty}`).join("; "), o.subtotal, o.shipping == null ? "" : o.shipping, o.total]));
+      downloadCsv(`elf-shop-orders-${todayYmd()}.csv`, rows);
+    },
+    "subs-csv"() {
+      const rows = [["Email", "Name", "Phone", "Signed up via", "Language", "Date"]];
+      (API.subs || []).forEach(s => rows.push([s.email, s.name, s.phone, s.source, s.lang, fmtDate(s.created_at)]));
+      downloadCsv(`elf-shop-subscribers-${todayYmd()}.csv`, rows);
+    },
+    async "sub-del"(el) {
+      const email = el.dataset.email;
+      if (!confirm(`Remove ${email} from the subscribers?`)) return;
+      try { await api("subscribers?email=" + encodeURIComponent(email), { method: "DELETE" }); API.subs = API.subs.filter(s => s.email !== email); render(); }
+      catch (e) { toast(e.message, true); }
+    },
+    async "inv-check"(el) {
+      el.disabled = true;
+      try { const r = await api("inventory", { method: "POST", body: { action: "check" } }); const c = r.counts || {};
+        toast(r.sent ? `Report emailed: ${c.expired || 0} expired, ${c.expiring || 0} expiring, ${c.out || 0} sold out, ${c.low || 0} low.` : "Nothing to report — no product is low, sold out or close to expiry."); }
+      catch (e) { toast(e.message, true); }
+      el.disabled = false;
+    },
+    "v-enable"(el) { data.products[el.dataset.i].variants = { name: { ar: "اللون", en: "Color", ko: "색상" }, type: "color", options: [newOption(), newOption()] }; save(true); render(); },
+    "v-add"(el) { data.products[el.dataset.i].variants.options.push(newOption()); save(true); render(); },
+    "v-del"(el) {
+      const V = data.products[el.dataset.i].variants; const o = V.options[el.dataset.j];
+      if (!confirm(`Delete the option “${o.name.en || o.name.ar || "(no name)"}”?`)) return;
+      V.options.splice(el.dataset.j, 1); if (!V.options.length) delete data.products[el.dataset.i].variants; save(true); render();
+    },
+    "v-move"(el) { const opts = data.products[el.dataset.i].variants.options; const j = Number(el.dataset.j), k = j + Number(el.dataset.d); if (k < 0 || k >= opts.length) return; [opts[j], opts[k]] = [opts[k], opts[j]]; save(true); render(); },
+    "v-off"(el) { if (!confirm("Remove all options from this product? Customers will buy it without choosing.")) return; delete data.products[el.dataset.i].variants; save(true); render(); },
+    "v-img-del"(el) { data.products[el.dataset.i].variants.options[el.dataset.j].image = ""; save(true); render(); },
     "theme-reset"() { data.theme = {}; save(true); render(); },
     discard() {
       if (!confirm("Discard all unpublished changes and go back to the live version?")) return;
-      data = normalize(clone(base)); clearTimeout(saveTimer); ls.del(LS.draft); ls.del(LS.dbase); ls.set(LS.preview, false); render(); toast("Changes discarded.");
+      data = normalize(clone(base)); clearTimeout(saveTimer); ls.del(LS.draft); ls.del(LS.dbase); ls.del("elf_admin_renames"); ls.set(LS.preview, false); render(); toast("Changes discarded.");
     },
     download() {
       const a = document.createElement("a");
@@ -1038,6 +1412,11 @@
         const path = `assets/products/${p.id}-${stamp}${n}.${d[1] === "jpeg" ? "jpg" : d[1]}`;
         files.push({ path, b64: d[2] }); uploaded[path] = src; return path;
       });
+      ((p.variants && p.variants.options) || []).forEach(o => {
+        const d = /^data:image\/(\w+);base64,(.+)$/.exec(o.image || ""); if (!d) return;
+        const path = `assets/products/${p.id}-${o.id}-${stamp}.${d[1] === "jpeg" ? "jpg" : d[1]}`;
+        files.push({ path, b64: d[2] }); uploaded[path] = o.image; o.image = path;
+      });
     });
     out.updatedAt = new Date().toISOString();
     files.push({ path: "assets/js/data.js", b64: utf8ToB64(serialize(out)) });
@@ -1055,6 +1434,13 @@
     await gh(`/git/refs/heads/${g.branch}`, { method: "PATCH", body: { sha: newCommit.sha } });
 
     data = normalize(out); base = clone(data);
+    // stock follows products whose link name changed, now that the new name is live
+    const rn = renames(); ls.del("elf_admin_renames");
+    for (const [to, from] of Object.entries(rn)) {
+      try { await api("inventory", { method: "POST", body: { action: "rename", from, to } }); }
+      catch (e) { toast(`Stock for “${to}” couldn't be moved: ${e.message}`, true); }
+    }
+    if (Object.keys(rn).length) loadInventory();
     ls.set(LS.base, base); ls.del(LS.draft); ls.del(LS.dbase); ls.set(LS.preview, false);
     step("");
   }
@@ -1062,4 +1448,6 @@
   /* ---------- boot ---------- */
   window.addEventListener("beforeunload", () => { clearTimeout(saveTimer); try { if (isDirty()) ls.set(LS.draft, data); } catch (e) {} });
   render();
+  loadInventory();
+  loadStats();
 })();

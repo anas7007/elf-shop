@@ -1,0 +1,26 @@
+# elf-shop-jobs — emails + daily stock/expiry check for The Elf Shop
+# Deployed by Cloudflare Workers Builds from this folder (root directory: worker).
+name = "elf-shop-jobs"
+main = "src/index.js"
+compatibility_date = "2026-11-20"
+
+# No public address: only the elf-shop Pages project reaches it (service binding JOBS).
+workers_dev = false
+preview_urls = false
+
+[triggers]
+crons = ["0 6 * * *"] # every day at 06:00 UTC = 08:00 Cairo
+
+[vars]
+SITE_URL = "https://elfshop.net"
+ADMIN_EMAIL = "tes.korea2013@gmail.com"
+FROM_ADDRESS = "orders@elfshop.net"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "elf-shop"
+database_id = "REPLACE_WITH_D1_DATABASE_ID"
+
+[[send_email]]
+name = "EMAIL"
+destination_address = "tes.korea2013@gmail.com"

@@ -1,0 +1,5 @@
+# Admin pages with their own address (the admin panel handles them)
+/admin/orders       /admin   200
+/admin/subscribers  /admin   200
+/admin/products     /admin   200
+/admin/dashboard    /admin   200

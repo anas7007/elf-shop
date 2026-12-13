@@ -77,11 +77,12 @@
     return lang === "ar" ? `${v} ${CFG.currency.ar}` : `${CFG.currency[lang] || "EGP"} ${v}`;
   };
   const getProduct = id => PRODUCTS.find(p => p.id === id);
-  const productUrl = p => `product.html?id=${encodeURIComponent(p.id)}`;
+  const productUrl = (p, v) => `product.html?id=${encodeURIComponent(p.id)}${v ? "&v=" + encodeURIComponent(v) : ""}`;
   const absUrl = rel => new URL(rel, location.href).href;
   const waLink = (num, text) => `https://wa.me/${num}?text=${encodeURIComponent(text)}`;
-  const media = (p, i = 0) => {
-    const imgs = p.images || [];
+  const media = (p, i = 0, v) => {
+    const opt = v ? variantOf(p, v) : null;
+    const imgs = opt && opt.image ? [opt.image].concat((p.images || []).filter(x => x !== opt.image)) : (p.images || []);
     if (imgs.length) {
       const src = imgs[i % imgs.length];
       return `<img src="${esc(src)}" alt="${esc(L(p.name))}" loading="lazy">`;
@@ -158,6 +159,15 @@
     return res.json().catch(() => ({}));
   }
 
+  /* ---------- JSON API helper: { ok, status, data } — status 0 = network error / no server ---------- */
+  async function postJson(url, body) {
+    try {
+      const r = await fetch(url, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body) });
+      const data = await r.json().catch(() => ({}));
+      return { ok: r.ok, status: r.status, data };
+    } catch (e) { return { ok: false, status: 0, data: {} }; }
+  }
+
   /* ---------- toast ---------- */
   function toast(msg) {
     let el = document.querySelector(".toast");
@@ -167,23 +177,72 @@
     clearTimeout(el._t); el._t = setTimeout(() => el.classList.remove("show"), 2400);
   }
 
+  /* ---------- product options (variants) ---------- */
+  function hasVariants(p) { return !!(p && p.variants && Array.isArray(p.variants.options) && p.variants.options.length); }
+  function variantOf(p, v) { return hasVariants(p) && v ? p.variants.options.find(o => o.id === v) || null : null; }
+
+  /* ---------- live stock & expiry (from /api/stock; untracked products are always available) ---------- */
+  const STOCK = { ready: false, items: {}, today: "" };
+  const todayStr = () => STOCK.today || new Date().toISOString().slice(0, 10);
+  const expiredRow = r => !!(r && r.expiry && r.expiry < todayStr());
+  function stockOf(p, v) {
+    if (!p) return { ok: false };
+    if (p.soldOut) return { ok: false };
+    if (expiredRow(STOCK.items[p.id])) return { ok: false };
+    if (hasVariants(p)) {
+      if (!v) { const any = p.variants.options.some(o => stockOf(p, o.id).ok); return { ok: any, qty: null }; }
+      if (!variantOf(p, v)) return { ok: false };
+      const row = STOCK.items[p.id + "::" + v];
+      if (expiredRow(row)) return { ok: false };
+      return row && row.qty != null ? { ok: row.qty > 0, qty: row.qty } : { ok: true, qty: null };
+    }
+    const row = STOCK.items[p.id];
+    return row && row.qty != null ? { ok: row.qty > 0, qty: row.qty } : { ok: true, qty: null };
+  }
+  const isSoldOut = (p, v) => !stockOf(p, v).ok;
+  async function loadStock() {
+    try {
+      const r = await fetch("/api/stock", { cache: "no-cache" });
+      if (!r.ok) return;
+      const j = await r.json();
+      STOCK.items = j.items || {}; STOCK.today = j.today || ""; STOCK.ready = true;
+      renderCart(); document.dispatchEvent(new CustomEvent("elf:stock"));
+    } catch (e) { /* offline / local copy: everything stays available */ }
+  }
+
   /* ---------- cart ---------- */
-  let cart = store.get("elf_cart", []).filter(i => getProduct(i.id));
+  const lineKey = i => i.id + "::" + (i.v || "");
+  let cart = store.get("elf_cart", []).filter(i => { const p = getProduct(i.id); return p && (!hasVariants(p) || variantOf(p, i.v)); });
   const saveCart = () => { store.set("elf_cart", cart); renderCart(); document.dispatchEvent(new CustomEvent("elf:cart")); };
   const Cart = {
-    items: () => cart.map(i => ({ ...i, p: getProduct(i.id) })).filter(i => i.p),
+    items: () => cart.map(i => { const p = getProduct(i.id); return { ...i, key: lineKey(i), p, variant: variantOf(p, i.v) }; }).filter(i => i.p),
     count: () => cart.reduce((s, i) => s + i.qty, 0),
     subtotal: () => Cart.items().reduce((s, i) => s + i.p.price * i.qty, 0),
-    add(id, qty = 1, silent) {
-      const p = getProduct(id); if (!p || p.soldOut) return;
-      const it = cart.find(i => i.id === id);
-      if (it) it.qty = Math.min(99, it.qty + qty); else cart.push({ id, qty });
+    /* returns false when the product needs an option or isn't available */
+    add(id, qty = 1, silent, v) {
+      const p = getProduct(id); if (!p) return false;
+      if (hasVariants(p) && !variantOf(p, v)) return false;
+      const st = stockOf(p, v); if (!st.ok) return false;
+      const max = st.qty != null ? Math.min(99, st.qty) : 99;
+      const it = cart.find(i => i.id === id && (i.v || "") === (v || ""));
+      const before = it ? it.qty : 0;
+      if (before >= max) { toast(t("p.onlyLeft").replace("{n}", max)); return false; }
+      if (it) it.qty = Math.min(max, it.qty + qty); else cart.push(Object.assign({ id, qty: Math.min(max, qty) }, v ? { v } : {}));
       saveCart();
       track("AddToCart", { content_ids: [id], content_type: "product", value: p.price * qty, currency: "EGP" });
-      if (!silent) { toast(`${L(p.name)} — ${t("p.added")}`); bumpCart(); }
+      if (!silent) { const o = variantOf(p, v); toast(`${L(p.name)}${o ? " (" + L(o.name) + ")" : ""} — ${t("p.added")}`); bumpCart(); }
+      return true;
     },
-    set(id, qty) { const it = cart.find(i => i.id === id); if (!it) return; it.qty = Math.max(1, Math.min(99, qty)); saveCart(); },
-    remove(id) { cart = cart.filter(i => i.id !== id); saveCart(); },
+    set(key, qty) {
+      const it = cart.find(i => lineKey(i) === key); if (!it) return;
+      const st = stockOf(getProduct(it.id), it.v); const max = st.qty != null ? Math.max(1, Math.min(99, st.qty)) : 99;
+      if (qty > max) toast(t("p.onlyLeft").replace("{n}", max));
+      it.qty = Math.max(1, Math.min(max, qty)); saveCart();
+    },
+    remove(key) { cart = cart.filter(i => lineKey(i) !== key); saveCart(); },
+    /* lines that can't be ordered as they are (sold out / expired / more than the stock left) */
+    problems: () => Cart.items().filter(i => { const st = stockOf(i.p, i.v); return !st.ok || (st.qty != null && i.qty > st.qty); }),
+    removeProblems() { const bad = new Set(Cart.problems().map(i => i.key)); cart = cart.filter(i => !bad.has(lineKey(i))); saveCart(); },
     clear() { cart = []; saveCart(); },
     /* Shipping fee for a governorate (English name from geo.js).
        0 = free, null = governorate not chosen yet / fee not configured. */
@@ -202,7 +261,7 @@
     },
     waText(extraLines) {
       const lines = [t("cart.wa.msg"), ""];
-      Cart.items().forEach(i => lines.push(`• ${L(i.p.name)} × ${i.qty} — ${money(i.p.price * i.qty)}`));
+      Cart.items().forEach(i => lines.push(`• ${L(i.p.name)}${i.variant ? ` (${L(i.p.variants.name) || ""}${L(i.p.variants.name) ? ": " : ""}${L(i.variant.name)})` : ""} × ${i.qty} — ${money(i.p.price * i.qty)}`));
       lines.push("", `${t("cart.subtotal")}: ${money(Cart.subtotal())}`);
       if (extraLines) lines.push("", ...extraLines);
       return lines.join("\n");
@@ -247,17 +306,19 @@
     foot.hidden = false;
     body.innerHTML = items.map(i => `
       <div class="cart-item">
-        <a class="ci-media" href="${productUrl(i.p)}">${media(i.p)}</a>
+        <a class="ci-media" href="${productUrl(i.p, i.v)}">${media(i.p, 0, i.v)}</a>
         <div class="ci-info">
-          <a class="ci-name" href="${productUrl(i.p)}">${esc(L(i.p.name))}</a>
+          <a class="ci-name" href="${productUrl(i.p, i.v)}">${esc(L(i.p.name))}</a>
+          ${i.variant ? `<small class="ci-var">${esc(L(i.p.variants.name) ? L(i.p.variants.name) + ": " : "")}${esc(L(i.variant.name))}</small>` : ""}
+          ${isSoldOut(i.p, i.v) ? `<small class="ci-out">${esc(t("badge.soldout"))}</small>` : ""}
           <div class="ci-price">${money(i.p.price)}</div>
           <div class="ci-row">
-            <div class="qty sm" data-id="${i.id}">
+            <div class="qty sm" data-id="${esc(i.key)}">
               <button type="button" data-q="-1" aria-label="-">${icon("minus")}</button>
               <span>${i.qty}</span>
               <button type="button" data-q="1" aria-label="+">${icon("plus")}</button>
             </div>
-            <button class="ci-remove" type="button" data-remove="${i.id}" aria-label="${esc(t("cart.remove"))}">${icon("trash")}</button>
+            <button class="ci-remove" type="button" data-remove="${esc(i.key)}" aria-label="${esc(t("cart.remove"))}">${icon("trash")}</button>
           </div>
         </div>
       </div>`).join("");
@@ -269,7 +330,7 @@
   /* ---------- product card ---------- */
   function badges(p) {
     const b = [];
-    if (p.soldOut) b.push(`<span class="badge badge-out">${esc(t("badge.soldout"))}</span>`);
+    if (isSoldOut(p)) b.push(`<span class="badge badge-out">${esc(t("badge.soldout"))}</span>`);
     if (p.oldPrice) b.push(`<span class="badge badge-sale" dir="ltr">-${Math.round((1 - p.price / p.oldPrice) * 100)}%</span>`);
     if ((p.tags || []).includes("new")) b.push(`<span class="badge badge-new">${esc(t("badge.new"))}</span>`);
     if ((p.tags || []).includes("best")) b.push(`<span class="badge badge-best">${icon("star")}${esc(t("badge.best"))}</span>`);
@@ -289,7 +350,9 @@
           <div class="price">${money(p.price)}${p.oldPrice ? `<s>${money(p.oldPrice)}</s>` : ""}</div>
           <div class="card-actions">
             <a class="icon-btn wa" href="${waLink(CFG.whatsappOrders, `${t("p.wa.msg")}\n• ${L(p.name)} — ${money(p.price)}\n${absUrl(productUrl(p))}`)}" target="_blank" rel="noopener" aria-label="${esc(t("p.wa"))}" title="${esc(t("p.wa"))}" data-wa="${p.id}">${icon("whatsapp")}</a>
-            <button class="icon-btn add" type="button" ${p.soldOut ? "disabled" : ""} data-add="${p.id}" aria-label="${esc(t("p.add"))}" title="${esc(t("p.add"))}">${icon("bag")}</button>
+            ${hasVariants(p) && !isSoldOut(p)
+              ? `<a class="icon-btn add" href="${productUrl(p)}" aria-label="${esc(t("p.choose"))}" title="${esc(t("p.choose"))}">${icon("bag")}</a>`
+              : `<button class="icon-btn add" type="button" ${isSoldOut(p) ? "disabled" : ""} data-add="${p.id}" aria-label="${esc(t("p.add"))}" title="${esc(t("p.add"))}">${icon("bag")}</button>`}
           </div>
         </div>
       </div>
@@ -456,7 +519,11 @@
     if (!fd.name || !/^\S+@\S+\.\S+$/.test(fd.email || "")) { msg.className = "form-msg err"; msg.textContent = t("co.required"); return; }
     const btn = form.querySelector("button[type=submit]"); btn.disabled = true;
     try {
-      await sendForm(`💙 New subscriber — ${fd.name}`, { type: "Newsletter / Lead", source: form.dataset.lead, name: fd.name, email: fd.email, phone: fd.phone || "-" });
+      const saved = await postJson("/api/subscribe", { email: fd.email, name: fd.name, phone: fd.phone || "", source: form.dataset.lead, lang });
+      if (!saved.ok) {
+        if (saved.status === 400 || saved.status === 429) throw new Error(saved.data.error || "");
+        await sendForm(`💙 New subscriber — ${fd.name}`, { type: "Newsletter / Lead", source: form.dataset.lead, name: fd.name, email: fd.email, phone: fd.phone || "-" });
+      }
       track("Lead", { content_name: "newsletter_" + form.dataset.lead });
       store.set("elf_subscribed", true);
       msg.className = "form-msg ok"; msg.textContent = t("news.ok"); form.reset();
@@ -503,7 +570,7 @@
       else if (el.dataset.add) { e.preventDefault(); Cart.add(el.dataset.add); }
       else if (el.dataset.remove) { Cart.remove(el.dataset.remove); }
       else if (el.dataset.lang) { setLang(el.dataset.lang); }
-      else if (el.dataset.q) { const id = el.closest(".qty").dataset.id; const it = cart.find(i => i.id === id); if (it) Cart.set(id, it.qty + Number(el.dataset.q)); }
+      else if (el.dataset.q) { const key = el.closest(".qty").dataset.id; const it = cart.find(i => lineKey(i) === key); if (it) Cart.set(key, it.qty + Number(el.dataset.q)); }
       else if (el.dataset.wa) { track("Contact", { content_ids: [el.dataset.wa], method: "whatsapp" }); }
     });
     document.addEventListener("keydown", e => { if (e.key === "Escape") closePanels(); });
@@ -516,6 +583,7 @@
 
   /* ---------- public API ---------- */
   window.ELF = {
+    hasVariants, variantOf, stockOf, isSoldOut, loadStock, postJson, attribution, get stockReady() { return STOCK.ready; },
     CFG, t, L, esc, money, icon, media, mediaCount, getProduct, productUrl, absUrl, waLink, productCard, badges,
     Cart, track, sendForm, toast, leadForm, observeReveals, applyLang, store, shipBar, shippingRules, govName, reviewCard,
     get lang() { return lang; },
@@ -544,6 +612,7 @@
   renderCart();
   bindGlobal();
   captureAttribution();
+  loadStock();
   initPixel();
   leadPopup();
   if (PREVIEW) {
