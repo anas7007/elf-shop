@@ -7,7 +7,7 @@
    ========================================================= */
 window.ELF_DATA = {
   "version": 1,
-  "updatedAt": "2026-12-04T17:54:05.316Z",
+  "updatedAt": "2026-12-13T12:36:12.288Z",
   "settings": {
     "storeName": "The Elf Shop",
     "since": 2013,
@@ -34,7 +34,7 @@ window.ELF_DATA = {
         "Cairo": 75,
         "Alexandria": 75
       },
-      "freeAbove": 2000
+      "freeAbove": 2500
     },
     "metaPixelId": "",
     "formEndpoint": "https://formsubmit.co/ajax/tes.korea2013@gmail.com",
@@ -46,7 +46,11 @@ window.ELF_DATA = {
       "",
       "",
       ""
-    ]
+    ],
+    "inventory": {
+      "lowStock": 3,
+      "expiryDays": 30
+    }
   },
   "theme": {},
   "categories": [
