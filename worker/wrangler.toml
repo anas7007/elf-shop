@@ -19,7 +19,7 @@ FROM_ADDRESS = "orders@elfshop.net"
 [[d1_databases]]
 binding = "DB"
 database_name = "elf-shop"
-database_id = "REPLACE_WITH_D1_DATABASE_ID"
+database_id = "320e019a-8d9c-473f-992f-98fa2bc5905a"
 
 [[send_email]]
 name = "EMAIL"
