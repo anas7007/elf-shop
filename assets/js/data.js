@@ -7,7 +7,7 @@
    ========================================================= */
 window.ELF_DATA = {
   "version": 1,
-  "updatedAt": "2026-12-17T12:34:20.102Z",
+  "updatedAt": "2026-12-17T12:35:21.530Z",
   "settings": {
     "storeName": "The Elf Shop",
     "since": 2013,
@@ -3488,8 +3488,8 @@ window.ELF_DATA = {
     {
       "id": "gensing-liqued",
       "cat": "kitchen",
-      "price": 35,
-      "oldPrice": null,
+      "price": 40,
+      "oldPrice": 60,
       "tags": [
         "best"
       ],
