@@ -7,7 +7,7 @@
    ========================================================= */
 window.ELF_DATA = {
   "version": 1,
-  "updatedAt": "2026-12-17T10:47:41.440Z",
+  "updatedAt": "2026-12-17T10:49:36.741Z",
   "settings": {
     "storeName": "The Elf Shop",
     "since": 2013,
@@ -1406,13 +1406,13 @@ window.ELF_DATA = {
         "ko": ""
       },
       "desc": {
-        "ar": "",
-        "en": "",
+        "ar": "سيروم شفاه كوري بقوام زبدي ناعم يذوب بلطف على الشفاه ليمنحها ترطيباً مكثفاً ولمعاناً صحياً مشرقاً مع درجة 02 Rosy Peach (لمسة لون خوخية وردية مرجانية شفافة). صُمم لتنعيم مظهر القشور والخطوط الجافة ومنح الشفاه حيوية ونعومة دون لزوجة مزعجة.  \n​أبرز المميزات والفوائد:\n​درجة 02 Rosy Peach الطبيعية: تضفي لوناً خوخياً وردياً ناعماً يبرز جمال الشفاه الطبيعي، ويمكن وضعها بمفردها لإطلالة يومية مشرقة أو فوق التنت والروج لإضافة ترطيب ولمعان.  \n​قوام زبدي مريح وغير لزج: ينساب بسلاسة على الشفاه ويترك لمسة لامعة ندية مريحة دون إحساس ثقيل أو لزج.  \n​عناية وترطيب للشفاه: يساعد على تهدئة الشفاه الجافة وتنعيم ملمسها ودعم ترطيبها على مدار اليوم أو كطبقة غنية قبل النوم.  \n​حجم عملي (8 جم): أنبوب عصار سهل الحمل في الحقيبة لتجديد الترطيب واللمعان في أي وقت.  \n​أبرز المكونات الفعالة:\n​فيتوبدرن (Phyto PDRN / Panax PDRN): مشتق نباتي من الجينسنغ لدعم ترطيب الشفاه وحيويتها.  \n​زبدة الشيا (Shea Butter - 8%) ومجموعة الببتيدات (Peptides): لترطيب الشفاه وحبس الرطوبة وتنعيم ملمسها.  \n​مكونات داعمة للنعومة والانتعاش: مثل PHA لتنعيم الملمس، ومستخلص النعناع (Apple Mint) لإحساس بالانتعاش، مع مكونات مرطبة أخرى حسب قائمة العبوة",
+        "en": "Korean lip serum with a smooth, creamy texture that melts gently on the lips to provide intense hydration and a healthy, radiant glow with shade 02 Rosy Peach (a transparent peachy pink coral tint). Designed to smooth the appearance of dry flakes and lines, giving the lips vitality and softness without an annoying sticky feeling.  \nKey features and benefits:\nShade 02 Rosy Peach: Provides a soft peachy pink color that enhances the natural beauty of the lips, and can be worn alone for a bright daily look or over tint and rouge for added hydration and glow.  \nComfortable, non-sticky creamy texture: Glides smoothly on the lips leaving a comfortable, non-sticky, shiny finish without a heavy or sticky feeling.  \nLip care and hydration: Helps soothe dry lips, smooth their texture, and support hydration throughout the day or as a rich layer before bed.  \nPractical size (8 g): Easy-to-carry tube for refreshing hydration and glow anytime.  \nKey active ingredients:\nPhyto PDRN (Panax PDRN): A plant-derived ginseng extract to support lip hydration and vitality.  \nShea Butter (8%) and Peptides: For lip hydration, moisture retention, and smoothing the texture.  \nSmoothness and revitalization supporting ingredients: Such as PHA for smoothing the texture, Apple Mint extract for a refreshing feeling, along with other hydrating ingredients as per the packaging list.",
         "ko": ""
       },
       "usage": {
-        "ar": "",
-        "en": "",
+        "ar": "​طريقة الاستخدام:\n​1. ضعي كمية مناسبة من السيروم على شفاه نظيفة وجافة.\n​2. وزعيه بلطف من المنتصف نحو الأطراف للحصول على لمعان خوخي وردي ناعم.\n​3. أعيدي وضعه عند الحاجة خلال اليوم، أو ضعي طبقة أوفر قبل النوم كعناية ليلية مرطبة. (قد يظهر القليل من الزيت الخفيف عند فوهة الأنبوب أحياناً كطبيعة للتركيبة الزبدية، ويُنصح بتخزينه بعيداً عن الحرارة المباشرة). ",
+        "en": "​How to use:\n​1. Apply an appropriate amount of serum to clean, dry lips.\n​2. Gently spread it from the center towards the edges for a smooth, pinkish plum glow.\n​3. Reapply as needed throughout the day, or apply a thicker layer before bed as an overnight moisturizing treatment. (A small amount of light oil may appear at the tube opening sometimes due to the creamy formula's nature, it is recommended to store it away from direct heat).",
         "ko": ""
       }
     },
