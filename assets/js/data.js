@@ -7,7 +7,7 @@
    ========================================================= */
 window.ELF_DATA = {
   "version": 1,
-  "updatedAt": "2026-12-17T10:19:26.499Z",
+  "updatedAt": "2026-12-17T10:20:54.792Z",
   "settings": {
     "storeName": "The Elf Shop",
     "since": 2013,
@@ -1182,13 +1182,13 @@ window.ELF_DATA = {
         "ko": ""
       },
       "desc": {
-        "ar": "",
-        "en": "",
+        "ar": "تنت شفاه كوري خفيف بقوام مائي مرطب يغلف الشفاه بطبقة شفافة وندية أشبه بحجاب الماء (Water Veil)، ليمنحها لوناً وردياً/فراولة منعشاً وحيوياً ولمعاناً طبيعياً دون ملمس لزج أو ثقيل. درجة 06 Strawberry Water تضفي إشراقة أنثوية ناعمة وحيوية تناسب الإطلالات اليومية والمشرقة.\n​أبرز المميزات والفوائد:\n​قوام مائي خفيف ولمسة ندية: يجمع بين انتعاش القوام المائي والترطيب اللطيف ليترك الشفاه ناعمة ومرنة ومشرقة دون تكتل أو لزوجة مزعجة.\n​درجة 06 Strawberry Water: لون فراولة ناعم ومشرق يمنح الشفاه مظهراً حيوياً وصحياً من أول لمسة، ويمكن وضعه بمفرده أو كطبقة لامعة فوق لون آخر.\n​قابلية البناء: يمكن تطبيق طبقة رقيقة لمظهر شفاف طبيعي، أو زيادة الطبقات للحصول على وضوح لون ولمعان أعلى.\n​مناسب للاستخدام اليومي: مثالي للجامعة، العمل، والإطلالات الصباحية أو الطبيعية الخفيفة.\n​أبرز المكونات الفعالة (ملاحظة للتحقق من العبوة):\n​يعتمد على قاعدة مائية مرطبة مع مكونات مرطبة ومهدئة للشفاه (مثل الجلسرين ومكونات ترطيب أو مستخلصات مرطبة حسب التركيبة).",
+        "en": "Korean lip tint with a light, watery texture that wraps the lips in a transparent, moist veil like a water veil (Water Veil), giving them a refreshing and vibrant pink/strawberry color and natural shine without a sticky or heavy feel. 06 Strawberry Water shade adds a soft, vibrant feminine glow suitable for daily and bright looks.\n​Key features and benefits:\n​Light, watery texture and smooth feel: Combines the refreshing watery texture and gentle moisturization to leave lips soft, supple, and radiant without clumping or annoying stickiness.\n​06 Strawberry Water shade: A soft, vibrant strawberry color that gives lips a healthy and vibrant appearance from the first application, and can be worn alone or as a glossy layer over another color.\n​Buildable: Can be applied in a thin layer for a natural, sheer look, or layered for more intense color and shine.\n​Suitable for daily use: Ideal for school, work, and morning or natural light looks.\n​Key active ingredients (note: check the packaging):\n​Based on a moisturizing water base with moisturizing and soothing ingredients for the lips (such as glycerin and moisturizing components or moisturizing extracts according to the formula).",
         "ko": ""
       },
       "usage": {
-        "ar": "",
-        "en": "",
+        "ar": "​طريقة الاستخدام:\n​1. ضعي كمية مناسبة من التنت على منتصف الشفاه باستخدام أداة التطبيق المرفقة.\n​2. وزعيه بلطف نحو الأطراف قبل أن يجف لتحصلي على توزيع متجانس ولمعان ندي ناعم.\n​3. أضيفي طبقة أخرى إذا رغبتِ في كثافة لون أعلى.",
+        "en": "Usage method:\n1. Apply an appropriate amount of tint to the center of your lips using the attached applicator.\n2. Gently spread it towards the edges before it dries to achieve even distribution and a soft, dewy glow.\n3. Add another layer if you want a more intense color.",
         "ko": ""
       }
     },
