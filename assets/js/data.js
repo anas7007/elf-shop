@@ -7,7 +7,7 @@
    ========================================================= */
 window.ELF_DATA = {
   "version": 1,
-  "updatedAt": "2026-12-17T10:44:46.478Z",
+  "updatedAt": "2026-12-17T10:46:19.523Z",
   "settings": {
     "storeName": "The Elf Shop",
     "since": 2013,
@@ -1331,13 +1331,13 @@ window.ELF_DATA = {
         "ko": ""
       },
       "desc": {
-        "ar": "",
-        "en": "",
+        "ar": "تنت شفاه كوري خفيف بقوام مائي لامع (Water Glow) يمنح الشفاه درجة وردية هادئة وطبيعية (#02 Pink Mongle Tok) مع لمعان زجاجي مشرق يظهر تدريجياً بعد التطبيق دون ملمس لزج أو ثقيل. يأتي بأداة توزيع عملية ثنائية الوجهين لتطبيق طبقة خفيفة شفافة أو طبقة أغنى وأكثر لمعاناً.  \n​أبرز المميزات والفوائد:\n​درجة #02 Pink Mongle Tok الهادئة: لون وردي ناعم وطبيعي يضفي حيوية لطيفة على الشفاه، ويظهر أهدأ وأرق مقارنة بالدرجات الأغمق، مما يجعله مثالياً للإطلالات اليومية الطبيعية.  \n​لمعان مائي وثبات لطيف: قوام خفيف يترك لمسة لامعة تتطور بلطف بعد التوزيع مع بقاء أثر لون لطيف وراحة دون إحساس باللزوجة عند ضم الشفاه.  \n​أداة تطبيق ثنائية الوجهين: تجمع بين جانب سيليكون لتوزيع طبقة خفيفة وناعمة وجانب مكسو بالألياف (Flocked) لطبقة أغنى ولمعان أوضح.  \n​حجم عملي (4 جم): عبوة مدمجة وسهلة الحمل في الحقيبة للاستخدام اليومي وتجديد الإطلالة في أي وقت.",
+        "en": "Korean lip tint with a light, watery texture that gives lips a soft pink hue (#02 Pink Mongle Tok) with a shiny glass-like glow that appears gradually after application without a sticky or heavy feel. Comes with a dual-sided applicator for a light, transparent layer or a richer, more luminous layer.  \n​Key Features and Benefits:\n​Soft #02 Pink Mongle Tok shade: A soft, natural pink color that adds a gentle vitality to the lips, appearing softer and more delicate compared to darker shades, making it ideal for natural daily looks.  \n​Light watery glow and gentle staying power: A light texture that leaves a luminous touch that develops gently after application with a lasting soft color and comfort without a sticky feeling when closing the lips.  \n​Dual-sided applicator: Combines a silicone side for a light, smooth layer and a flocked side for a richer, more noticeable glow.  \n​Practical size (4g): A compact and easy-to-carry tube for daily use and touch-ups anytime.",
         "ko": ""
       },
       "usage": {
-        "ar": "",
-        "en": "",
+        "ar": "​طريقة الاستخدام:\n​1. أزيلي الفائض من التنت على حافة العبوة، ثم وزعيه بالتساوي من منتصف الشفاه نحو الأطراف.  \n​2. استخدمي الجانب السيليكوني للحصول على طبقة رقيقة طبيعية، أو الجانب المكسو بالألياف للحصول على تغطية ولمعان أغنى.  \n​3. اتركي اللون واللمعان ليستقرا قليلاً دون فرك أو ضم الشفاه معاً حتى يكتمل ظهور اللمعة. (يُفضل ترطيب الشفاه إذا كانت بها قشور واضحة لتجنب عدم التجانس في التوزيع).",
+        "en": "Usage method:\n1. Remove the excess tint from the edge of the tube, then distribute it evenly from the center of the lips towards the edges.\n2. Use the silicone side for a natural thin layer, or the fiber-covered side for richer coverage and shine.\n3. Let the color and shine settle a bit without rubbing or pressing the lips together until the shine fully appears. (It is preferable to moisturize the lips if they have visible flakes to avoid uneven distribution.)",
         "ko": ""
       }
     },
