@@ -7,7 +7,7 @@
    ========================================================= */
 window.ELF_DATA = {
   "version": 1,
-  "updatedAt": "2026-12-17T09:21:25.639Z",
+  "updatedAt": "2026-12-17T09:24:51.623Z",
   "settings": {
     "storeName": "The Elf Shop",
     "since": 2013,
@@ -170,6 +170,45 @@ window.ELF_DATA = {
     }
   ],
   "products": [
+    {
+      "id": "new-product",
+      "cat": "skincare",
+      "price": 850,
+      "oldPrice": 1200,
+      "tags": [
+        "new"
+      ],
+      "size": "40",
+      "hidden": false,
+      "images": [
+        "assets/products/new-product-mxrcsc9y0.jpg",
+        "assets/products/new-product-mxrcsc9y1.jpg",
+        "assets/products/new-product-mxrcsc9y2.jpg",
+        "assets/products/new-product-mxrcsc9y3.jpg",
+        "assets/products/new-product-mxrcsc9y4.jpg"
+      ],
+      "art": {
+        "type": "bottle",
+        "c1": "#EEF0FF",
+        "c2": "#2B35D8",
+        "label": ""
+      },
+      "name": {
+        "ar": "Atomy snow dark spot corrector ",
+        "en": "",
+        "ko": ""
+      },
+      "desc": {
+        "ar": "أمبول كريمي مركز وموجه للمناطق التي تعاني من التصبغات، يعمل على تقليل البقع الداكنة والفاتحة (عناية مزدوجة بالميلانين) بفضل 10 مكونات تفتيح فعالة و7 أعشاب من جبال الألب. يتميز برأس كرة معدنية (Surgical Steel Ball) لتدليك لطيف وتعزيز الامتصاص وتقليل تهيج البشرة.\n​أبرز المميزات والفوائد:\n​عناية مركزة ومثبتة سريرياً: أظهرت الاختبارات السريرية (من المعهد الكوري لعلوم الأمراض الجلدية) انخفاض البقع الداكنة بنسبة 15.83% والبقع الفاتحة بنسبة 14.49% خلال 4 أسابيع من الاستخدام.\n​رأس معدنية (كرة ستانلس ستيل طبي): تنساب بنعومة على الجلد لتوفير تدليك لطيف يساعد على توزيع المستحضر بدقة وتعزيز امتصاصه دون التسبب في تهيج البشرة.\n​ثبات وامتصاص عالٍ: يعتمد على تقنية الطبقات (LBL - Layer By Layer) لفصل وحفظ المكونات المائية والزيتية بشكل مستقر، وبنية صفائحية (Lamellar) تملأ فراغات الجلد وتدعم مرونته وترطيبه.\n​عناية مزدوجة (صباحية ومسائية): مناسب للاستخدام اليومي، حيث يساهم نهاراً في حماية البشرة وتقليل ترسب الميلانين، وليلاً في ترميم البشرة ومقاومة الإجهاد التأكسدي، مع عطر زهري ناعم ومنعش.\n​أبرز المكونات الفعالة:\n​مركب الـ 10 مكونات النشطة للتفتيح: يضم النياسيناميد (Niacinamide)، ومشتق فيتامين سي المستقر (Ethyl Ascorbyl Ether)، وخلاصة عرق السوس (Glabridin)، وألفا بيسابولول (Alpha-Bisabolol)، وخلاصة أوراق الوينترجرين (لتقشير لطيف)، بالإضافة إلى مكونات حاصلة على براءات اختراع مثل (Illumiscin) و(Phytoene & Phytofluene) و(Peonia Luminar) وتقنية (CellActive™ Brightening Code).\n​7 أعشاب تفتيح من جبال الألب النقية: مختارة من بين 100 عشبة لتصفية البشرة ومنحها إشراقة نقية (منها النعناع، المليسة، الخبازة، عباءة السيدة، وزهرة الربيع).",
+        "en": "Concentrated and targeted ampoule for areas with pigmentation, works to reduce dark and light spots (dual melanin care) thanks to 10 effective brightening ingredients and 7 herbs from the Alps. It features a metal ball head (Surgical Steel Ball) for gentle massage, enhanced absorption, and reduced skin irritation.\n​Key features and benefits:\n​Concentrated and clinically proven care: Clinical tests (from the Korean Institute of Skin Pathology) showed a decrease in dark spots by 15.83% and light spots by 14.49% after 4 weeks of use.\n​Metal head (Stainless Steel Ball): Glides smoothly over the skin to provide a gentle massage that helps distribute the product accurately and enhance its absorption without causing skin irritation.\n​High stability and absorption: Based on Layer By Layer (LBL) technology to separate and preserve water-based and oil-based ingredients in a stable manner, and a lamellar structure that fills in skin gaps, supporting its elasticity and moisturizing.\n​Dual care (day and night): Suitable for daily use, where it helps protect the skin and reduce melanin deposits during the day, and repairs the skin and resists oxidative stress at night, with a soft, floral scent.\n​Key active ingredients:\n​10 active brightening compound: Includes Niacinamide, stable vitamin C derivative (Ethyl Ascorbyl Ether), licorice extract (Glabridin), Alpha-Bisabolol, Wintergreen leaf extract (for gentle exfoliation), in addition to patented ingredients such as (Illumiscin), (Phytoene & Phytofluene), (Peonia Luminar), and (CellActive™ Brightening Code) technology.\n​7 pure brightening herbs from the Alps: Selected from 100 herbs to purify the skin and give it a pure glow (including peppermint, lemon balm, marshmallow, lady's mantle, and spring flower).",
+        "ko": ""
+      },
+      "usage": {
+        "ar": "​طريقة الاستخدام:\n​1. بعد خطوة التونر، اضغطي بلطف لإخراج كمية مناسبة من المنتج.\n​2. مرري رأس الكرة المعدنية برفق على مناطق التصبغات والبقع الداكنة أو الكلف والنمش.\n​3. دلكي بلطف حتى تمتصه البشرة تماماً.\n​يُستخدم صباحاً ومساءً (يُنصح بتطبيق واقي شمس خلال النهار).",
+        "en": "​How to use:\n​1. After the toner step, gently press to dispense an appropriate amount of the product.\n​2. Gently roll the metal ball over areas with pigmentation, dark spots, freckles, or acne marks.\n​3. Gently massage until fully absorbed by the skin.\n​Use morning and evening (it is recommended to apply sunscreen during the day).",
+        "ko": ""
+      }
+    },
     {
       "id": "hanji-fan",
       "cat": "culture-product",
