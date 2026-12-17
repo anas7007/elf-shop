@@ -7,7 +7,7 @@
    ========================================================= */
 window.ELF_DATA = {
   "version": 1,
-  "updatedAt": "2026-12-17T11:49:28.346Z",
+  "updatedAt": "2026-12-17T11:51:23.595Z",
   "settings": {
     "storeName": "The Elf Shop",
     "since": 2013,
@@ -2670,8 +2670,8 @@ window.ELF_DATA = {
     {
       "id": "biodance-hydro-cera-nol-real-deep-mask",
       "cat": "sheetmask",
-      "price": 350,
-      "oldPrice": null,
+      "price": 200,
+      "oldPrice": 350,
       "tags": [
         "new"
       ],
@@ -2695,13 +2695,13 @@ window.ELF_DATA = {
         "ko": ""
       },
       "desc": {
-        "ar": "",
-        "en": "",
+        "ar": "قناع هيدروجيل كوري غني يعتمد على مركب Hydro Cera-nol و50,000 جزء في المليون من ماء الأنهار الجليدية (Glacial Water) لتهدئة البشرة الجافة أو الحساسة أو المحمرة، ودعم حاجز الرطوبة، ومنحها ترطيباً عميقاً يدوم طويلاً. يتحول لون الهيدروجيل تدريجياً إلى شفاف مع امتصاص البشرة للمكونات الفعالة أثناء الاستخدام النهاري أو الليلي.  \n​أبرز المميزات والفوائد:\n​تهدئة سريعة ودعم حاجز البشرة: يساعد على تلطيف الاحمرار والشعور بالانزعاج وتقوية حاجز الرطوبة للبشرة الحساسة أو المجهدة.  \n​ترطيب عميق وتأثير تبريد لطيف: يجمع بين ماء الأنهار الجليدية الغني بالمعادن ومكونات الترطيب لمنح إحساس مريح ومنعش دون الاعتماد على المنثول المسبب للتهيج.  \n​تحول مرئي للشفافية مع الامتصاص: يبدأ بقوام هيدروجيلي ثم يصبح شفافاً تدريجياً مع امتصاص البشرة للمكونات النشطة.  \n​مرونة في الاستخدام (نهاري أو ليلي): يمكن ارتداؤه لمدة 3 إلى 4 ساعات أو حتى يصبح شفافاً خلال النهار، أو تركه طوال الليل كعناية مكثفة للترطيب والتهدئة.  \n​تركيبة لطيفة ومختبرة: خالٍ من PEG والعطور والألوان الصناعية، ومختبر جلدياً ومناسب للبشرة الحساسة.  \n​أبرز المكونات الفعالة:\n​مركب Hydro Cera-nol: يجمع بين D-Panthenol، و5 أنواع من السيراميد (NP, NS, AS, AP, EOP)، و10 أنواع من حمض الهيالورونيك القليل الجزيئات (Oligo-Hyaluronic Acid) لدعم الترطيب وحاجز البشرة وتهدئتها.  \n​ماء الأنهار الجليدية (Glacial Water – 50,000 ppm): غني بالمعادن للمساعدة في الترطيب والانتعاش ودعم توازن الرطوبة.  \n​مكونات داعمة للترطيب والمرونة: مثل النياسيناميد، مستخلص الجالاكتوميسيس، وببتيدات الكولاجين منخفضة الوزن الجزيئي.",
+        "en": "Korean Hydrogel Mask rich in Hydro Cera-nol compound and 50,000 ppm of Glacial Water to soothe dry, sensitive or reddened skin, support the moisture barrier, and provide long-lasting deep hydration. The hydrogel color gradually turns transparent as the skin absorbs the active ingredients during daytime or nighttime use. \n​Key Features and Benefits:\n​Quick soothing and barrier support: Helps to calm redness and irritation, and strengthen the moisture barrier for sensitive or tired skin. \n​Deep hydration and gentle cooling effect: Combines mineral-rich glacial water and hydrating ingredients for a refreshing, soothing feel without using irritating menthol. \n​Visible transparency transformation with absorption: Starts with a hydrogel texture and gradually becomes transparent as the skin absorbs the active components. \n​Versatile use (day or night): Can be worn for 3 to 4 hours or until transparent during the day, or left on overnight for intensive hydration and soothing care. \n​Gentle and dermatologically tested formula: Free from PEG, synthetic fragrances and dyes, and suitable for sensitive skin. \n​Key Active Ingredients:\n​Hydro Cera-nol compound: Combines D-Panthenol, 5 types of ceramides (NP, NS, AS, AP, EOP), and 10 types of low-molecular-weight hyaluronic acid (Oligo-Hyaluronic Acid) to support hydration, skin barrier and soothing. \n​Glacial Water (50,000 ppm): Mineral-rich to aid in hydration, revitalization and moisture balance support. \n​Hydration and elasticity supporting ingredients: Such as niacinamide, Galactomyces ferment filtrate, and low-molecular-weight collagen peptides.",
         "ko": ""
       },
       "usage": {
-        "ar": "",
-        "en": "",
+        "ar": "​طريقة الاستخدام:\n​1. بعد تنظيف البشرة، ضعي تونراً أو سيروماً خفيفاً (ويُفضل تجنب الكريمات أو الزيوت الثقيلة التي قد تعيق التصاق القناع).  \n​2. افتحي القناع المقسّم إلى جزأين وثبّتي الجزء العلوي حول منطقة العينين والجبهة والجزء السفلي على الفم والذقن مع الضغط برفق ليلتصق جيداً.  \n​3. اتركيه لمدة 3 إلى 4 ساعات حتى يصبح شفافاً أثناء النهار، أو اتركيه طوال الليل وأزيليه في الصباح ثم ربّتي ما تبقى من الإيسنس بلطف.  \n​(نصيحة عملية: يمكن الاستفادة من قطع العين والفم لوضعها على جانبي الأنف أو تحت العين أو على الرقبة لترطيب إضافي)",
+        "en": "​How to use:\n​1. After cleansing, apply a light toner or serum (avoid heavy creams or oils that may hinder adhesion).  \n​2. Open the mask divided into two parts and place the upper part around the eye area and forehead, and the lower part on the mouth and chin with gentle pressure to adhere well.  \n​3. Leave it on for 3 to 4 hours until it becomes transparent during the day, or leave it on overnight and remove it in the morning, then gently pat in the remaining essence.  \n​(Tip: You can use the eye and mouth pieces to place on the sides of the nose or under the eyes or on the neck for extra hydration)",
         "ko": ""
       }
     },
