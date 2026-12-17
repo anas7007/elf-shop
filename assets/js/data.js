@@ -7,7 +7,7 @@
    ========================================================= */
 window.ELF_DATA = {
   "version": 1,
-  "updatedAt": "2026-12-17T09:43:24.456Z",
+  "updatedAt": "2026-12-17T09:45:01.889Z",
   "settings": {
     "storeName": "The Elf Shop",
     "since": 2013,
@@ -615,13 +615,13 @@ window.ELF_DATA = {
         "ko": ""
       },
       "desc": {
-        "ar": "",
-        "en": "",
+        "ar": "محلول كوري فعال ولطيف صُمم لإذابة الرؤوس السوداء والبيضاء وتنقية المسام من الدهون والشوائب المتراكمة دون الحاجة للعصر أو استخدام اللصقات القاسية التي تضر بالبشرة، مع تهدئة وترطيب الجلد ليتركه ناعماً وصافياً.\n​أبرز المميزات والفوائد:\n​إذابة الرؤوس السوداء والدهون بلطف: يفكك الزهم المتراكم والخلايا الميتة داخل المسام بسهولة دون شد أو تهيج للبشرة.\n​تهدئة وترطيب البشرة: يحتوي على 5 أنواع من المكونات المرطبة ومستخلصات نباتية مهدئة للحفاظ على توازن البشرة ونعومتها بعد التنظيف.\n​تنظيم إفراز الدهون وتنقية المسام: يساعد مركب Super 9 Complex على التحكم في الإفرازات الدهنية وتحسين ملمس الجلد ومظهر المسام الواسعة.\n​مناسب لجميع أنواع البشرة (وخاصة الدهنية والمختلطة): بديل عملي وآمن للصقات الأنف التقليدية التي قد تسبب توسع المسام أو جفافها.\n​أبرز المكونات الفعالة:\n​مركب Super 9 Complex و5 مكونات مرطبة: لإذابة الدهون والتحكم فيها وتنعيم البشرة.\n​مستخلصات نباتية مهدئة: السنتيلا أسياتيكا (Centella Asiatica)، مستخلص أوراق الشاي الأخضر (Green Tea)، وخلاصة الرجلة (Portulaca Oleracea) لتهدئة البشرة وتقليل الاحمرار.\n​ببتيدات (مثل Acetyl Hexapeptide-8): لدعم مرونة البشرة وصحة المسام.",
+        "en": "An effective and gentle Korean solution designed to dissolve blackheads and whiteheads, and cleanse pores of accumulated oil and impurities without the need for squeezing or using harsh patches that damage the skin, while soothing and moisturizing the skin to leave it smooth and clear.\n​Key features and benefits:\n​Gentle dissolution of blackheads and oil: Easily breaks down accumulated sebum and dead skin cells within pores without pulling or irritating the skin.\n​Soothing and moisturizing: Contains 5 types of moisturizing ingredients and soothing plant extracts to maintain skin balance and smoothness after cleansing.\n​Regulating sebum production and cleansing pores: Super 9 Complex helps control sebum secretion and improve skin texture and the appearance of enlarged pores.\n​Suitable for all skin types (especially oily and combination): A practical and safe alternative to traditional nose strips that may cause pore enlargement or dryness.\n​Key active ingredients:\n​Super 9 Complex and 5 moisturizing components: To dissolve oil, control it, and smooth the skin.\n​Soothing plant extracts: Centella Asiatica, green tea leaf extract, and purslane extract to soothe the skin and reduce redness.\n​Peptides (such as Acetyl Hexapeptide-8): To support skin elasticity and pore health.",
         "ko": ""
       },
       "usage": {
-        "ar": "",
-        "en": "",
+        "ar": "​طريقة الاستخدام:\n​1. بعد غسل الوجه بالغسول، بلّلي قطعة قطن بكمية مناسبة من المحلول.\n​2. ضعي قطعة القطن على المناطق التي تكثر فيها الرؤوس السوداء والدهون (مثل الأنف والذقن) واتركيها لمدة 5 دقائق تقريباً.\n​3. أزيلي القطنة وامسحي المنطقة بلطف (أو استخدمي عوداً قطنياً ناعماً لإزالة الشوائب الذائبة)، ثم اشطفي الوجه بالماء الفاتر وتابعي روتينك المعتاد بالمرطب.",
+        "en": "​How to use:\n​1. After cleansing your face, soak a cotton pad with an adequate amount of the solution.\n​2. Apply the cotton pad to areas with blackheads and excess oil (such as the nose and chin) and leave it on for about 5 minutes.\n​3. Remove the cotton pad and gently wipe the area (or use a soft cotton swab to remove dissolved impurities), then rinse your face with lukewarm water and continue with your usual moisturizing routine.",
         "ko": ""
       }
     },
