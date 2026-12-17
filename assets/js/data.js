@@ -7,7 +7,7 @@
    ========================================================= */
 window.ELF_DATA = {
   "version": 1,
-  "updatedAt": "2026-12-17T09:12:23.660Z",
+  "updatedAt": "2026-12-17T09:15:15.180Z",
   "settings": {
     "storeName": "The Elf Shop",
     "since": 2013,
@@ -2181,14 +2181,17 @@ window.ELF_DATA = {
     {
       "id": "peeling-gel",
       "cat": "skincare",
-      "price": 1000,
-      "oldPrice": null,
+      "price": 850,
+      "oldPrice": 1400,
       "tags": [
-        "new"
+        "best"
       ],
       "size": "400",
       "hidden": false,
-      "images": [],
+      "images": [
+        "assets/products/peeling-gel-mxrcfzhn0.jpg",
+        "assets/products/peeling-gel-mxrcfzhn1.jpg"
+      ],
       "art": {
         "type": "bottle",
         "c1": "#E8ECFF",
@@ -2201,13 +2204,13 @@ window.ELF_DATA = {
         "ko": ""
       },
       "desc": {
-        "ar": "",
-        "en": "",
+        "ar": "جل تقشير لطيف يزيل خلايا الجلد الميتة والشوائب المتراكمة دون أن يسبب تهيجاً أو جفافاً، مما يمنح البشرة ملمساً ناعماً وإشراقة صافية، ويهيئها لامتصاص منتجات العناية التالية بشكل أفضل.\n​أبرز المميزات والفوائد:\n​تقشير لطيف وفعال: يعمل بقوام الجل الخفيف على التخلص من الجلد الميت بلطف دون حبيبات قاسية تخدش البشرة.\n​تنعيم الملمس وتفتيح الإشراقة: يساعد في تنقية المسام السطحية وتوحيد ملمس الجلد ليبدو أكثر نعومة وحيوية.\n​تعزيز امتصاص الروتين: بعد إزالة الطبقة الميتة، تصبح البشرة أكثر استعداداً لاستقبال السيروم والمرطبات والماسك.\n​الترتيب في الروتين: يُعد الخطوة الثالثة في مجموعة Atomy Evening Care (بعد المنظف العميق، والغسول الرغوي، وقبل ماسك التقشير).",
+        "en": "Gentle peel-off gel that removes dead skin cells and accumulated impurities without causing irritation or dryness, giving the skin a smooth texture and a clear glow, and preparing it for better absorption of subsequent skincare products.\n​Key features and benefits:\n​Gentle and effective exfoliation: The light gel texture removes dead skin cells gently without harsh granules that scratch the skin.\n​Smooth texture and brighten glow: Helps cleanse surface pores and unify skin texture to appear smoother and more vibrant.\n​Enhance routine absorption: After removing the dead layer, the skin is more ready to receive serums, moisturizers, and masks.\n​Order in routine: The third step in Atomy Evening Care set (after deep cleanser, cleansing foam, and before peel-off mask).",
         "ko": ""
       },
       "usage": {
-        "ar": "",
-        "en": "",
+        "ar": "​طريقة الاستخدام:\n​1. بعد غسل الوجه بالغسول وتجفيفه تماماً بمنشفة ناعمة، ضعي كمية مناسبة من الجل على بشرة جافة.\n​2. دلكي الوجه برفق بحركات دائرية لمدة دقيقة إلى دقيقتين (مع تجنب منطقة العينين والفم) حتى تلاحظي تكتل الجلد الميت.\n​3. اشطفي الوجه جيداً بالماء الفاتر.\n​يُنصح باستخدامه 1 إلى 2 مرة أسبوعياً حسب نوع البشرة وحاجتها.\n​ملاحظة للبشرة شديدة الجفاف أو الحساسة: يُفضل عدم استخدام جل التقشير (Peeling Gel) وماسك التقشير (Peel-Off Mask) في نفس الجلسة.",
+        "en": "​How to use:\n​1. After washing your face with cleanser and drying it completely with a soft towel, apply an appropriate amount of the gel to dry skin.\n​2. Gently massage your face in circular motions for one to two minutes (avoiding the eye and mouth areas) until you notice the dead skin cells clumping.\n​3. Rinse your face thoroughly with lukewarm water.\n​It is recommended to use it 1 to 2 times a week depending on your skin type and needs.\n​Note for very dry or sensitive skin: It is preferable not to use Peeling Gel and Peel-Off Mask in the same session.",
         "ko": ""
       }
     },
