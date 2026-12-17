@@ -7,7 +7,7 @@
    ========================================================= */
 window.ELF_DATA = {
   "version": 1,
-  "updatedAt": "2026-12-17T11:30:28.467Z",
+  "updatedAt": "2026-12-17T11:32:18.246Z",
   "settings": {
     "storeName": "The Elf Shop",
     "since": 2013,
@@ -1705,13 +1705,13 @@ window.ELF_DATA = {
         "ko": ""
       },
       "desc": {
-        "ar": "",
-        "en": "",
+        "ar": "ماسك ليلي كوري يجمع بين تهدئة وترطيب البشرة ودعم نضارتها وإشراقتها أثناء النوم في عبوات فردية عملية (4 مل × 6 قطع). يتميز بقوام كريم جيلي ناعم يُمتص بلطف دون لزوجة أو ثقل مزعج، لتستيقظي ببشرة أكثر نعومة وحيوية وترطيباً.  \n​أبرز المميزات والفوائد:\n​تهدئة وترطيب ليلي متوازن: يساعد على تلطيف البشرة وتزويدها بالترطيب طوال الليل لتقليل مظهر الجفاف أو الإجهاد.  \n​دعم النضارة والإشراقة: يجمع بين النياسيناميد ومكونات داعمة للحيوية والإشراق لتحسين مظهر البشرة الباهتة ومنحها نضارة صباحية صحية.  \n​قوام كريم جيلي مريح: ينساب بسلاسة على البشرة ويُمتص بلطف دون إحساس باللزوجة أو الشد.  \n​أكياس فردية صحية وعملية: تحافظ على ثبات المكونات وسهولة الاستخدام في المنزل أو أثناء السفر.\n​أبرز المكونات الفعالة:\n​مستخلص سنتيلا أسياتيكا / سيكا (Centella Asiatica Extract & Cica derivatives): لتهدئة البشرة وتلطيفها ودعم راحتها.  \n​النياسيناميد (Niacinamide) ومكونات الإشراقة (مثل فيتامين C ومستخلص اليوزو / ثمار البحر النبق Hippophae Rhamnoides): لدعم إشراقة البشرة وحيويتها.  \n​الجلسرين، البانثينول، وثلاثة أنواع من حمض الهيالورونيك: لحبس الرطوبة وتنعيم ملمس البشرة.",
+        "en": "Korean night sheet mask that combines soothing, moisturizing, and supporting skin radiance and glow while sleeping in convenient individual packets (4 ml × 6 pcs). It features a soft jelly cream texture that absorbs gently without sticky or heavy feeling, so you wake up with smoother, more vibrant and moisturized skin.  \n​Key features and benefits:\n​Balanced night soothing and moisturizing: helps to soothe the skin and provide moisture throughout the night to reduce the appearance of dryness or fatigue.  \n​Support radiance and glow: combines niacinamide and glow-supporting components to improve the appearance of dull skin and give it a healthy morning glow.  \n​Comfortable jelly cream texture: glides smoothly on the skin and absorbs gently without a sticky or tight feeling.  \n​Healthy and convenient individual packets: maintain the stability of the ingredients and ease of use at home or while traveling.\n​Key active ingredients:\n​Centella Asiatica extract & cica derivatives: to soothe, soften, and support skin comfort.  \n​Niacinamide and glow components (such as vitamin C and sea buckthorn extract): to support skin glow and vitality.  \n​Glycerin, panthenol, and three types of hyaluronic acid: to lock in moisture and smooth skin texture.",
         "ko": ""
       },
       "usage": {
-        "ar": "",
-        "en": "",
+        "ar": "​طريقة الاستخدام:\n​1. في الخطوة الأخيرة من روتين العناية المسائي (بعد التنظيف وخطوات العناية الأساسية)، افتحي كيساً واحداً وضعي كمية مناسبة على كامل الوجه مع تجنب منطقة العينين والفم.  \n​2. وزعيه بلطف ودلكيه بخفة حتى يستقر على البشرة، ثم اتركيه طوال الليل.  \n​3. في الصباح، اشطفي وجهكِ بالماء الفاتر وأكملي روتينكِ الصباحي مع واقي الشمس.\n(ملاحظة: يُستخدم الكيس فور فتحه، ويُفضل إجراء اختبار حساسية قبل الاستخدام الأول، خاصة للبشرة الحساسة).",
+        "en": "​How to use:\n​1. In the last step of your nighttime skincare routine (after cleansing and basic skincare steps), open one packet and apply an appropriate amount all over the face, avoiding the eye and mouth areas.  \n​2. Gently spread and pat it lightly until it settles on the skin, then leave it on overnight.  \n​3. In the morning, rinse your face with lukewarm water and continue with your morning routine including sunscreen.\n(Note: Use the packet immediately after opening, and it is recommended to perform an allergy test before first use, especially for sensitive skin).",
         "ko": ""
       }
     },
