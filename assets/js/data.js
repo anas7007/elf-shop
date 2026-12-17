@@ -7,7 +7,7 @@
    ========================================================= */
 window.ELF_DATA = {
   "version": 1,
-  "updatedAt": "2026-12-17T09:58:08.062Z",
+  "updatedAt": "2026-12-17T09:59:55.905Z",
   "settings": {
     "storeName": "The Elf Shop",
     "since": 2013,
@@ -919,13 +919,13 @@ window.ELF_DATA = {
         "ko": ""
       },
       "desc": {
-        "ar": "",
-        "en": "",
+        "ar": "أمبول كوري معزز (Booster) عالي الترطيب، صُمم لإمداد البشرة الجافة والمجهدة برطوبة عميقة ومكثفة تدوم طويلاً دون لزوجة. يعتمد على قوام مائي خفيف سريع الامتصاص يساعد على ملء الخطوط الدقيقة الناتجة عن الجفاف، وتقوية حاجز الرطوبة، وتهيئة البشرة لامتصاص باقي منتجات الروتين بفعالية أعلى.\n​أبرز المميزات والفوائد:\n​ترطيب عميق وفوري: يعوض البشرة عن فقدان الرطوبة ويمنحها امتلاءً ونعومة ومظهراً صحياً ندياً (Dewy Glow).\n​تأثير معزز (Booster Effect): يهيئ البشرة ويساعد السيرومات والمرطبات التالية على التغلغل والعمل بكفاءة أفضل.\n​قوام خفيف وغير لزج: ينساب بسهولة ويُمتص بسرعة دون ترك طبقة دهنية ثقيلة، مما يجعله مثالياً للاستخدام اليومي وتحت المكياج.\n​تصميم صحي ومبتكر (Syringe Applicator): يأتي بأداة سحب دقيقة تشبه السرنجة (بدون إبرة) تضمن سحب الجرعة المناسبة بدقة وتحافظ على نظافة المنتج وجودته.\n​مناسب لمعظم أنواع البشرة: مثالي للبشرة الجافة، المختلطة، الباهتة، أو التي تعاني من الشد والجفاف.\n​أبرز المكونات الفعالة (ملاحظة للتحقق من العبوة):\n​يعتمد في أساسه على مركبات الترطيب العميق (مثل حمض الهيالورونيك / Hyaluronic Acid، الجلسرين، البانثينول أو مكونات مهدئة وداعمة لحاجز البشرة).",
+        "en": "Korean Deep Hydrating Ampoule (Booster) for Dry and Tired Skin, designed to provide deep and intense hydration that lasts long without stickiness. It has a light and fast-absorbing texture that helps to fill in fine lines caused by dryness, strengthen the moisture barrier, and prepare the skin for better absorption of subsequent products in the routine.\n\nKey Features and Benefits:\n\nDeep and Instant Hydration: Replenishes the skin's lost moisture, giving it a healthy, natural, and dewy glow.\n\nBoosting Effect: Prepares the skin and helps subsequent serums and moisturizers to penetrate and work more efficiently.\n\nLight and Non-Greasy Texture: Glides smoothly and is quickly absorbed without leaving a heavy, oily residue, making it ideal for daily use and under makeup.\n\nHealthy and Innovative Design (Syringe Applicator): Comes with a fine-tip applicator that resembles a syringe (without a needle) ensuring the right dose is drawn accurately and keeping the product clean and fresh.\n\nSuitable for Most Skin Types: Perfect for dry, combination, dull, or dehydrated skin that suffers from tightness and dryness.\n\nKey Active Ingredients (Please Check the Packaging):\n\nBased on deep hydrating compounds (such as Hyaluronic Acid, Glycerin, Panthenol, or soothing and supportive ingredients for the skin barrier).",
         "ko": ""
       },
       "usage": {
-        "ar": "",
-        "en": "",
+        "ar": "​طريقة الاستخدام:\n​1. أزيلي الغطاء وأدخلي أداة السحب (السرنجة) المرفقة داخل فوهة العبوة.\n​2. أميلي العبوة قليلاً واسحبي الكمية المناسبة (2–3 قطرات) من الأمبول.\n​3. بعد غسل الوجه وتهيئته بالتونر، وزعي المنتج بالتساوي على الوجه والرقبة وربّتي بلطف بأطراف الأصابع حتى يتم الامتصاص بالكامل، ثم تابعي بالمرطب المعتاد.\n​يُستخدم صباحاً ومساءً (مع واقي شمس خلال النهار).",
+        "en": "​How to use:\n​1. Remove the cap and insert the syringe tool provided into the bottle opening.\n​2. Tilt the bottle slightly and draw the appropriate amount (2–3 drops) of the ampoule.\n​3. After cleansing and toning your face, apply the product evenly on the face and neck, gently pat with fingertips until fully absorbed, then continue with your usual moisturizer.\n​Use morning and evening (with sunscreen during the day).",
         "ko": ""
       }
     },
