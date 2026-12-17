@@ -7,7 +7,7 @@
    ========================================================= */
 window.ELF_DATA = {
   "version": 1,
-  "updatedAt": "2026-12-17T09:17:50.347Z",
+  "updatedAt": "2026-12-17T09:21:25.639Z",
   "settings": {
     "storeName": "The Elf Shop",
     "since": 2013,
@@ -2255,14 +2255,18 @@ window.ELF_DATA = {
     {
       "id": "derma-calming-sunstick",
       "cat": "skincare",
-      "price": 600,
-      "oldPrice": null,
+      "price": 580,
+      "oldPrice": 650,
       "tags": [
         "new"
       ],
       "size": "55",
       "hidden": false,
-      "images": [],
+      "images": [
+        "assets/products/derma-calming-sunstick-mxrcnxc50.jpg",
+        "assets/products/derma-calming-sunstick-mxrcnxc51.jpg",
+        "assets/products/derma-calming-sunstick-mxrcnxc52.jpg"
+      ],
       "art": {
         "type": "bottle",
         "c1": "#E8ECFF",
@@ -2275,13 +2279,13 @@ window.ELF_DATA = {
         "ko": ""
       },
       "desc": {
-        "ar": "",
-        "en": "",
+        "ar": "واقي شمس فيزيائي (معدني) في صورة ستيك صلب، صُمم خصيصاً للبشرة الحساسة والرقيقة ليوفر حماية عالية وواسعة الطيف (SPF 50+) من أشعة الشمس، مع تهدئة فورية للبشرة بفضل الكالامين وملمس غير لزج ومطفي (Matte) سهل الاستخدام وإعادة التطبيق في أي وقت دون الحاجة لاستخدام اليدين.\n​أبرز المميزات والفوائد:\n​حماية معدنية لطيفة وآمنة: يحتوي على ثاني أكسيد التيتانيوم (Titanium Dioxide 8.86%) الذي يعكس الأشعة فوق البنفسجية بعيداً عن سطح البشرة، مما يجعله مناسباً جداً للبشرة الحساسة.\n​تهدئة وتوحيد لطيف للون البشرة: غني بـ البودرة الوردية (الكالامين - Calamine) التي تهدئ الاحمرار وتمنح البشرة إشراقة ناعمة ومظهرًا موحداً (Tone-Up) دون تكتل.\n​ملمس خفيف ومطفي وغير لزج: يحتوي على بودرة مسامية تساعد على امتصاص الدهون والزيوت الزائدة، ليترك البشرة بلمسة بودرية ناعمة وخفيفة بدون لمعان أو لزوجة.\n​عملي وصحي (Hands-Free): يأتي بتصميم ستيك مدمج يسهل وضعه في الحقيبة وإعادة تطبيقه أثناء الخروج أو السفر دون لمس الوجه باليدين.\n​أبرز المكونات الفعالة:\n​ثاني أكسيد التيتانيوم (Titanium Dioxide 8.86%): المكون النشط للحماية المعدنية من الشمس.\n​الكالامين (Calamine): لتهدئة البشرة الحساسة وتخفيف التهيج.\n​مركب تهدئة البشرة الحاصل على براءة اختراع: يضم مستخلص أوراق الصبار (Aloe Vera Leaf Extract) ومستخلص زهرة الخطمي/الهيبسكاس (Althaea Rosea Flower Extract) للترطيب والتهدئة.",
+        "en": "Physical sunscreen (mineral) in a solid stick form, specially designed for sensitive and delicate skin to provide high and broad-spectrum protection (SPF 50+) from the sun's rays, with instant soothing for the skin thanks to Calamine and a non-greasy, matte texture that's easy to use and reapply at any time without needing to use your hands.\n​Key features and benefits:\n​Gentle and safe mineral protection: contains Titanium Dioxide (8.86%) that reflects UV rays away from the skin's surface, making it very suitable for sensitive skin.\n​Soothing and tone-up effect: rich in pink powder (Calamine) that soothes redness and gives the skin a soft glow and even tone (Tone-Up) without clumping.\n​Lightweight, matte, and non-greasy texture: contains porous powder that helps absorb excess oil and sebum, leaving the skin with a soft, lightweight powder touch without shine or greasiness.\n​Practical and hygienic (Hands-Free): comes with an integrated stick design that's easy to place in your bag and reapply on-the-go or while traveling without touching your face with your hands.\n​Key active ingredients:\n​Titanium Dioxide (8.86%): the active ingredient for mineral sun protection.\n​Calamine: to soothe sensitive skin and alleviate irritation.\n​Patented skin soothing complex: featuring Aloe Vera Leaf Extract and Althaea Rosea Flower Extract for moisturizing and soothing.",
         "ko": ""
       },
       "usage": {
-        "ar": "",
-        "en": "",
+        "ar": "​طريقة الاستخدام:\n​1. بعد روتين العناية الأساسي بالبشرة، لفي القرص السفلي لرفع الستيك بمقدار بسيط (حوالي 5 مم).\n​2. مرريه بلطف وبشكل متساوٍ على الوجه والرقبة والمناطق المعرضة للشمس قبل التعرض لها بـ 15 دقيقة.\n​3. أعيدي تطبيقه كل ساعتين عند التعرض المستمر للشمس.\n​4. يُنصح بعدم تركه في أماكن شديدة الحرارة (أعلى من 30 درجة مئوية) أو تحت أشعة الشمس المباشرة (مثل داخل السيارة).",
+        "en": "​How to use:\n​1. After your basic skincare routine, gently lift the lower disc of the stick by about 5 mm.\n​2. Apply it evenly on the face, neck, and sun-exposed areas 15 minutes before sun exposure.\n​3. Reapply every two hours during continuous sun exposure.\n​4. Avoid leaving it in very hot places (above 30 degrees Celsius) or under direct sunlight (such as inside a car).",
         "ko": ""
       }
     },
