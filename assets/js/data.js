@@ -7,7 +7,7 @@
    ========================================================= */
 window.ELF_DATA = {
   "version": 1,
-  "updatedAt": "2026-12-17T08:58:07.046Z",
+  "updatedAt": "2026-12-17T09:00:45.471Z",
   "settings": {
     "storeName": "The Elf Shop",
     "since": 2013,
@@ -1966,14 +1966,17 @@ window.ELF_DATA = {
     {
       "id": "absoult-lotion",
       "cat": "skincare",
-      "price": 2000,
-      "oldPrice": null,
+      "price": 1000,
+      "oldPrice": 2000,
       "tags": [
         "new"
       ],
       "size": "270",
       "hidden": false,
-      "images": [],
+      "images": [
+        "assets/products/absoult-lotion-mxrbxcf10.jpg",
+        "assets/products/absoult-lotion-mxrbxcf11.jpg"
+      ],
       "art": {
         "type": "bottle",
         "c1": "#E8ECFF",
@@ -1986,13 +1989,13 @@ window.ELF_DATA = {
         "ko": ""
       },
       "desc": {
-        "ar": "",
-        "en": "",
+        "ar": "لوشن مرطب ومغذٍ بخفة فائقة يمنح البشرة إشراقة صحية وملمساً ناعماً، ويعمل على توازن الزيوت والرطوبة وتقوية حاجز البشرة بفضل تركيبته المشابهة لدهون الجلد الطبيعية، ليترك بشرتك مرنة ومشدودة دون أي ملمس لزج.\n​أبرز المميزات والفوائد:\n​تعزيز المرونة والشد: يحتوي على CellActive™ Lifting Code بنسبة 10% لدعم مرونة البشرة الخارجية وشدها.\n​تقوية حاجز البشرة والترطيب طويل الأمد: يتميز ببنية صفائحية (Lamellar structure) تحاكي الطبقة الخارجية للجلد، مما يمنع تبخر الرطوبة ويحمي الدهون الأساسية مثل السيراميد والكوليسترول.\n​توازن مثالي وملمس منعش: يحقق توازناً دقيقاً بين الماء والزيوت بفضل تقنية المستحلب الدقيق (Micro-emulsion)، مما يمنحك ترطيباً يدوم طويلاً بلمسة نهائية خفيفة وغير لزجة.\n​آمن ومختبر جلدياً: حاصل على شهادة Dermatest® الألمانية بتقييم \"ممتاز\" (Excellent) كمنتج لا يسبب الحساسية أو التهيج، ومعطر برائحة زهرة التوبروز (Tuberosa) الفرنسية الفاخرة.\n​أبرز المكونات والتقنيات:\n​CellActive™ Lifting Code (10%): تركيبة مركزة تحمي البشرة وتعزز تماسكها ومرونتها.\n​السيراميد والكوليسترول (Ceramide & Cholesterol): لدعم وتقوية حاجز البشرة الطبيعي.\n​مستخلصات نباتية عالية النقاء: ماء الشاي الأخضر الأساسي، عامل النمو النباتي (Plant-Based EGF)، بروتين الترمس (Lupine Protein)، وخلاصة الدورمين (Dormin).\n​الترتيب في الروتين: يُعد الخطوة الرابعة في مجموعة Absolute (بعد التونر، الأمبول، والسيروم، وقبل كريم العين وكريم التغذية).",
+        "en": "A super lightweight moisturizing lotion that gives the skin a healthy glow and a soft texture, and works to balance oils and moisture and strengthen the skin barrier thanks to its composition similar to natural skin lipids, leaving your skin elastic and firm without any greasy feel.\n​Key features and benefits:\n​Enhancing elasticity and firmness: Contains 10% CellActive™ Lifting Code to support the elasticity and firmness of the outer skin.\n​Strengthening the skin barrier and long-lasting moisturizing: Features a lamellar structure (Lamellar structure) that mimics the outer layer of the skin, preventing moisture evaporation and protecting essential lipids like ceramide and cholesterol.\n​Perfect balance and refreshing texture: Achieves a precise balance between water and oils thanks to micro-emulsion technology, providing long-lasting moisturization with a light, non-greasy finish.\n​Dermatologically tested and safe: Holds the German Dermatest® certificate with an \"Excellent\" rating as a non-irritating and non-allergenic product, and is fragranced with the luxurious French Tuberosa flower scent.\n​Key ingredients and technologies:\n​CellActive™ Lifting Code (10%): A concentrated complex that protects the skin, enhances its density, and boosts its elasticity.\n​Ceramide & Cholesterol: To support and strengthen the natural skin barrier.\n​High-purity botanical extracts: Green tea water, Plant-Based EGF, Lupine Protein, and Dormin extract.\n​Step in routine: It is the fourth step in the Absolute range (after toner, ampoule, and serum, and before eye cream and nourishing cream).",
         "ko": ""
       },
       "usage": {
-        "ar": "",
-        "en": "",
+        "ar": "​طريقة الاستخدام:\n​ضعي كمية مناسبة من اللوشن بعد السيروم، ووزعيها بلطف على كامل الوجه والرقبة حتى تمتصه البشرة تماماً. يُستخدم يومياً صباحاً ومساءً.",
+        "en": "How to use:\nApply an adequate amount of lotion after serum, and gently spread it over the entire face and neck until the skin fully absorbs it. Use daily, morning and night.",
         "ko": ""
       }
     },
