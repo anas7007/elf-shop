@@ -7,7 +7,7 @@
    ========================================================= */
 window.ELF_DATA = {
   "version": 1,
-  "updatedAt": "2026-12-17T09:33:13.007Z",
+  "updatedAt": "2026-12-17T09:35:07.192Z",
   "settings": {
     "storeName": "The Elf Shop",
     "since": 2013,
@@ -385,13 +385,13 @@ window.ELF_DATA = {
         "ko": ""
       },
       "desc": {
-        "ar": "",
-        "en": "",
+        "ar": "أمبول كوري عالي التركيز ومخصص للتجاعيد الواضحة وخطوط الضحك (حول الفم)، يعتمد على كولاجين منخفض الوزن الجزيئي (300 دالتون) لسرعة وعمق الامتصاص، مع تركيبة تدعم مرونة البشرة وترطيبها وتقليل مظهر الخطوط الدقيقة دون لزوجة.\n​أبرز المميزات والفوائد:\n​عناية مركزة بالتجاعيد وخطوط الضحك: يساعد في تقليل مظهر التجاعيد العميقة وخطوط التعبير، مع نتائج تشير إلى انخفاض خطوط الابتسامة بنسبة 30.1% بعد أسبوعين من الاستخدام.\n​امتصاص فائق بفضل الجزيئات الدقيقة: يحتوي على 10,000 ppm من الكولاجين منخفض الوزن الجزيئي (300Da) ليخترق البشرة بكفاءة أعلى من الكولاجين التقليدي.\n​وظيفة مزدوجة (تفتيح ومقاومة التجاعيد): منتج تجميلي وظيفي معتمد للمساعدة في توحيد اللون وإصلاح مظهر التجاعيد.\n​قوام خفيف وسريع الامتصاص: يمنح البشرة ترطيباً ومرونة بملمس مريح وغير لزج يناسب جميع أنواع البشرة (بما في ذلك البشرة الحساسة والناضجة).\n​أبرز المكونات الفعالة:\n​كولاجين منخفض الوزن الجزيئي (300Da – 10,000 ppm): لتعزيز المرونة والامتلاء.\n​باكوتشيول (Bakuchiol) وببتيدات وفولوفيلين (Volufiline): لدعم شد البشرة ومقاومة التجاعيد بلطف.\n​النياسيناميد (Niacinamide) وحمض الهيالورونيك (Sodium Hyaluronate) والبانثينول والأدينوزين: للترطيب العميق وتقوية حاجز البشرة وتوحيد اللون",
+        "en": "Korean high-concentration ampoule, specialized for noticeable wrinkles and laugh lines (around the mouth), based on low molecular weight collagen (300 Dalton) for fast and deep absorption, with a formula that supports skin elasticity and hydration, and reduces the appearance of fine lines without stickiness.\n​Key features and benefits:\n​Concentrated wrinkle and laugh line care: Helps reduce the appearance of deep wrinkles and expression lines, with results showing a 30.1% decrease in smile lines after two weeks of use.\n​Superior absorption thanks to micro-particles: Contains 10,000 ppm of low molecular weight collagen (300Da) to penetrate the skin more efficiently than traditional collagen.\n​Dual function (brightening and anti-wrinkle): A functional cosmetic product certified to help unify tone and repair the appearance of wrinkles.\n​Lightweight and quickly absorbed texture: Provides the skin with hydration and elasticity with a comfortable, non-sticky feel suitable for all skin types (including sensitive and mature skin).\n​Key active ingredients:\n​Low molecular weight collagen (300Da – 10,000 ppm): To enhance elasticity and plumpness.\n​Bakuchiol, peptides, and Volufiline: To gently support skin firming and anti-wrinkle resistance.\n​Niacinamide, Sodium Hyaluronate, Panthenol, and Adenosine: For deep hydration, skin barrier strengthening, and tone unification",
         "ko": ""
       },
       "usage": {
-        "ar": "",
-        "en": "",
+        "ar": "​طريقة الاستخدام:\n​1. بعد غسل الوجه وتهيئته بالتونر، ضعي كمية مناسبة (2 إلى 3 قطرات) على مناطق التجاعيد مثل خطوط الضحك حول الفم أو الجبهة.\n​2. دلكي وربّتي بلطف بأطراف الأصابع حتى يتم الامتصاص بالكامل، ثم تابعي بالمرطب المعتاد.\n​يُستخدم صباحاً ومساءً (مع استخدام واقي شمس نهاراً).",
+        "en": "​How to use:\n​1. After cleansing and preparing the face with toner, apply an appropriate amount (2 to 3 drops) to areas with wrinkles such as smile lines around the mouth or the forehead.\n​2. Gently pat and massage with fingertips until fully absorbed, then continue with your usual moisturizer.\n​Use morning and evening (with sunscreen during the day).",
         "ko": ""
       }
     },
