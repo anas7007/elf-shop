@@ -7,7 +7,7 @@
    ========================================================= */
 window.ELF_DATA = {
   "version": 1,
-  "updatedAt": "2026-12-17T09:31:24.798Z",
+  "updatedAt": "2026-12-17T09:33:13.007Z",
   "settings": {
     "storeName": "The Elf Shop",
     "since": 2013,
@@ -347,13 +347,13 @@ window.ELF_DATA = {
         "ko": ""
       },
       "desc": {
-        "ar": "",
-        "en": "",
+        "ar": "أمبول علاجي كوري مركز بتركيبة مزدوجة (2X) يجمع بين PDRN-4D™ وتقنية إكسوسوم الشاي الأسود (Black Tea Exosome) وماء الكولاجين بنسبة 70.3%، صُمم خصيصاً للبشرة الباهتة أو الجافة أو التي تفتقر إلى الامتلاء، ليمنحها ترطيباً عميقاً، ومرونة ومظهراً ممتلئاً ومشدوداً، وإشراقة صحية ندية.\n​أبرز المميزات والفوائد:\n​امتلاء وشد (Volume & Plumping): يساعد البشرة المرهقة والجافة على الظهور بمظهر أكثر امتلاءً وتماسكاً وحيوية.\n​إشراقة زجاجية ونضارة (Glow Care): ينعم ملمس البشرة السطحي ويعيد إليها إشراقتها الطبيعية المتألقة.\n​ترطيب عميق وتغذية: يعوض الرطوبة المفقودة ويحمي البشرة من الجفاف والشد.\n​قوام كريمي ناعم وسريع الامتصاص: يتميز بقوام كريمي أبيض غني وناعم يمتص بشكل مريح دون ترك أثر مزعج.\n​مناسب لجميع أنواع البشرة: مثالي للبشرة الباهتة، الجافة، أو التي تعاني من فقدان المرونة وعلامات التقدم في السن.\n​أبرز المكونات الفعالة:\n​ماء الكولاجين (70.3% Collagen Water): لدعم ترطيب البشرة وتعزيز مرونتها ومظهرها الشبابي.\n​PDRN-4D™: تقنية متطورة من الـ PDRN لدعم تجديد البشرة وتعزيز امتلائها وإشراقتها.\n​إكسوسوم الشاي الأسود (Black Tea Exosome): لنقل المكونات الفعالة بكفاءة ودعم نضارة ومرونة الجلد.\n​Acetyl Hexapeptide-8: ببتيد فعال يساعد في تحسين مظهر الخطوط الدقيقة ودعم شد البشرة.",
+        "en": "Korean ampoule with a double formula (2X) that combines PDRN-4D™ and black tea exosome technology with 70.3% collagen water, specially designed for dull, dry or lackluster skin, to provide deep hydration, elasticity, a plump and tightened appearance, and a healthy, radiant glow.\n​Key features and benefits:\n​Plumping and firming (Volume & Plumping): Helps tired and dry skin appear more plump, cohesive and lively.\n​Glowing radiance (Glow Care): Softens the surface texture of the skin and restores its natural, radiant glow.\n​Deep hydration and nourishment: Replenishes lost moisture and protects the skin from dryness and tightness.\n​Rich and smooth creamy texture, fast absorbing: Features a rich, smooth white creamy texture that absorbs comfortably without leaving an unpleasant residue.\n​Suitable for all skin types: Ideal for dull, dry skin, or skin that suffers from loss of elasticity and signs of aging.\n​Key active ingredients:\n​Collagen water (70.3% Collagen Water): To support skin hydration and enhance its elasticity and youthful appearance.\n​PDRN-4D™: An advanced PDRN technology to support skin renewal and enhance its plumpness and radiance.\n​Black tea exosome: For efficient delivery of active ingredients and supporting skin vitality and elasticity.\n​Acetyl Hexapeptide-8: An effective peptide that helps improve the appearance of fine lines and supports skin firmness.",
         "ko": ""
       },
       "usage": {
-        "ar": "",
-        "en": "",
+        "ar": "​طريقة الاستخدام:\n​1. قبل الاستخدام لأول مرة، أدر رأس المضخة في أعلى العبوة عكس اتجاه عقارب الساعة لمحاذاته وفتحه في التجويف المخصص.\n​2. بعد الغسول وتهيئة البشرة بالتونر، اضغط ببطء لإخراج كمية مناسبة (في حال عدم الاستخدام لفترة طويلة، قد يحدث انفصال مؤقت بسيط في طرف الفوهة وهذا أمر طبيعي؛ اضغط برفق مرة أو مرتين قبل الاستخدام).\n​3. وزع المنتج بالتساوي على الوجه والرقبة مع التركيز على المناطق الجافة أو الباهتة، وتجنب منطقتي العينين والفم.\n​4. ربت برفق بأطراف الأصابع حتى يتم امتصاصه بالكامل، ثم تابع بالمرطب.\n​يُستخدم صباحاً ومساءً (مع ضرورة استخدام واقي شمس خلال النهار).",
+        "en": "​How to use:\n​1. Before first use, turn the pump head at the top of the bottle counterclockwise to align and open it in the designated groove.\n​2. After cleansing and preparing the skin with toner, press slowly to dispense an appropriate amount (if not used for a long period, there may be a temporary simple separation at the tip of the nozzle; press gently once or twice before use).\n​3. Distribute the product evenly on the face and neck, focusing on dry or dull areas, and avoid the eye and mouth areas.\n​4. Gently pat with fingertips until fully absorbed, then follow with a moisturizer.\n​Use morning and evening (with the necessity of using sunscreen during the day).",
         "ko": ""
       }
     },
