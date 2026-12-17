@@ -7,7 +7,7 @@
    ========================================================= */
 window.ELF_DATA = {
   "version": 1,
-  "updatedAt": "2026-12-17T10:04:21.248Z",
+  "updatedAt": "2026-12-17T10:12:59.010Z",
   "settings": {
     "storeName": "The Elf Shop",
     "since": 2013,
@@ -1031,17 +1031,17 @@ window.ELF_DATA = {
       },
       "name": {
         "ar": "حقيبة حمرة خفيفة للوجه رقم 21 ipkn",
-        "en": "personal wearing pocket foun cushion no 21 ipkn",
+        "en": "personal wearing pocket foun cushion no 21 ipkn ",
         "ko": ""
       },
       "desc": {
-        "ar": "",
-        "en": "",
+        "ar": "كوشن فاونديشن كوري عملي بحجم الجيب (5 جم)، مصمم لتوحيد لون البشرة ومنحها تغطية طبيعية ناعمة ومشرقة في أي وقت ومكان. يتميز بتركيبة خفيفة ومرطبة قابلة للبناء مع حماية عالية جداً من أشعة الشمس (SPF50+ PA++++)، مما يجعله الخيار المثالي للاستخدام اليومي، والسفر، وتجديد المكياج السريع خارج المنزل.  \n​أبرز المميزات والفوائد:\n​درجة #21 (Light Beige / Ivory): درجة فاتحة وحيوية تناسب البشرة الفاتحة إلى المتوسطة الفاتحة، وتندمج بسلاسة لتمنحك مظهراً موحداً ومشرقاً دون بهتان.  \n​حماية عالية من الشمس (SPF50+ PA++++): يوفر حماية يومية واسعة الطيف من أشعة UVA وUVB، ليجمع بين المكياج والعناية والحماية في خطوة واحدة.  \n​تغطية طبيعية قابلة للبناء: يخفي العيوب البسيطة والتفاوت في لون البشرة بملمس خفيف وغير متكتل، مع إمكانية زيادة الطبقات للحصول على تغطية أعلى حسب رغبتك.  \n​ملمس مرطب وناعم: لا يتجمع في الخطوط الدقيقة ويمنح البشرة لمسة صحية ومريحة طوال اليوم.  \n​حجم ميني مثالي للتنقل (Pocket Size): عبوة صغيرة وأنيقة بحجم 5 جم مزودة بإسفنجة (Puff) مدمجة، يسهل وضعها في أصغر حقائب اليد أو الجيب لتجديد المكياج بسرعة.  \n​أبرز المكونات الفعالة:\n​النياسيناميد (Niacinamide): لتفتيح البشرة وتوحيد لونها ودعم الحاجز الواقي.\n​مستخلص الشاي الأخضر (Green Tea Extract) وجذر العرقسوس (Licorice Root Extract): لتهدئة البشرة ومضادة للأكسدة والمساعدة في نقاء البشرة.  \n​فلاتر حماية من الشمس: مزيج من الفلاتر الفيزيائية والكيميائية (مثل Titanium Dioxide وZinc Oxide) لضمان حماية موثوقة.",
+        "en": "Practical Korean pocket cushion foundation (5g), designed to unify skin tone and provide a natural, smooth, and radiant coverage anytime, anywhere. It features a lightweight, moisturizing, and buildable formula with extremely high sun protection (SPF50+ PA++++), making it the ideal choice for daily use, travel, and quick makeup touch-ups on the go.  \nKey features and benefits:\nLight Beige / Ivory (#21): A light and lively shade suitable for fair to light-medium skin tones, blending seamlessly for a unified and radiant appearance without cakiness.  \nHigh sun protection (SPF50+ PA++++): Provides daily broad-spectrum protection against UVA and UVB rays, combining makeup, care, and protection in one step.  \nNatural, buildable coverage: Conceals minor imperfections and skin tone unevenness with a light, non-cakey texture, allowing for increased layers for higher coverage as desired.  \nMoisturizing and smooth texture: Does not settle into fine lines and provides a healthy, comfortable feel all day.  \nMini size perfect for travel (Pocket Size): A small, elegant 5g bottle with an integrated puff, easily fitting into the smallest handbags or pockets for quick makeup touch-ups.  \nKey active ingredients:\nNiacinamide: For brightening, evening skin tone, and supporting the skin barrier.\nGreen Tea Extract and Licorice Root Extract: To soothe, provide antioxidant benefits, and assist in skin clarity.  \nSun protection filters: A blend of physical and chemical filters (such as Titanium Dioxide and Zinc Oxide) for reliable protection.",
         "ko": ""
       },
       "usage": {
-        "ar": "",
-        "en": "",
+        "ar": "​طريقة الاستخدام:\n​1. اضغطي بلطف بالإسفنجة المرفقة (Puff) على الكوشن لأخذ كمية مناسبة من الفاونديشن.  \n​2. وزعي المنتج بالتربيت اللطيف على الوجه بدءاً من المنتصف باتجاه الخارج.  \n​3. أضيفي طبقة رقيقة إضافية على الأماكن التي تحتاج لتغطية أكبر أو عند تجديد المكياج خلال اليوم.",
+        "en": "Usage Instructions:\n1. Gently press the included puff (Puff) onto the cushion to pick up an appropriate amount of foundation. \n2. Pat the product lightly onto the face starting from the center and moving outward. \n3. Apply an additional thin layer to areas that need more coverage or when refreshing makeup during the day.",
         "ko": ""
       }
     },
