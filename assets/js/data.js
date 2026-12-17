@@ -7,7 +7,7 @@
    ========================================================= */
 window.ELF_DATA = {
   "version": 1,
-  "updatedAt": "2026-12-17T12:37:15.361Z",
+  "updatedAt": "2026-12-17T12:38:35.376Z",
   "settings": {
     "storeName": "The Elf Shop",
     "since": 2013,
@@ -3567,7 +3567,7 @@ window.ELF_DATA = {
       "id": "barley-biscuits",
       "cat": "kitchen",
       "price": 65,
-      "oldPrice": null,
+      "oldPrice": 85,
       "tags": [
         "new"
       ],
