@@ -7,7 +7,7 @@
    ========================================================= */
 window.ELF_DATA = {
   "version": 1,
-  "updatedAt": "2026-12-17T12:43:15.485Z",
+  "updatedAt": "2026-12-17T12:44:22.595Z",
   "settings": {
     "storeName": "The Elf Shop",
     "since": 2013,
@@ -3717,10 +3717,8 @@ window.ELF_DATA = {
       "id": "korean-style-pot-size-22",
       "cat": "kitchen",
       "price": 450,
-      "oldPrice": null,
-      "tags": [
-        "new"
-      ],
+      "oldPrice": 550,
+      "tags": [],
       "size": "150",
       "hidden": false,
       "images": [
