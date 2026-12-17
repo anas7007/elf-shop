@@ -7,7 +7,7 @@
    ========================================================= */
 window.ELF_DATA = {
   "version": 1,
-  "updatedAt": "2026-12-17T08:55:30.104Z",
+  "updatedAt": "2026-12-17T08:58:07.046Z",
   "settings": {
     "storeName": "The Elf Shop",
     "since": 2013,
@@ -1930,14 +1930,17 @@ window.ELF_DATA = {
     {
       "id": "absoult-serum",
       "cat": "skincare",
-      "price": 2000,
-      "oldPrice": null,
+      "price": 1000,
+      "oldPrice": 2000,
       "tags": [
         "new"
       ],
       "size": "200",
       "hidden": false,
-      "images": [],
+      "images": [
+        "assets/products/absoult-serum-mxrbty6d0.jpg",
+        "assets/products/absoult-serum-mxrbty6d1.jpg"
+      ],
       "art": {
         "type": "bottle",
         "c1": "#E8ECFF",
@@ -1950,13 +1953,13 @@ window.ELF_DATA = {
         "ko": ""
       },
       "desc": {
-        "ar": "",
-        "en": "",
+        "ar": "سيروم مركز وعالي التغذية صُمم خصيصاً لتعزيز مرونة البشرة وشدها من الداخل، ومقاومة الخطوط الدقيقة والتجاعيد. يجمع بين تقنية CellActive™ الذكية وكبسولات الاستحلاب الدقيق لمنح البشرة ملمساً ناعماً ومظهراً أكثر تماسكاً وحيوية.\n​أبرز المميزات والفوائد:\n​تقوية كثافة ومرونة البشرة: يحتوي على CellActive Almight Code بنسبة 20%، وهي تركيبة متطورة تدعم كثافة الجلد وتعزز مرونته لمظهر مشدود وأكثر شباباً.\n​مقاومة التجاعيد: منتج وظيفي متخصص في تحسين مظهر الخطوط الدقيقة والتجاعيد بفضل مكوناته المركزة مثل الببتيدات والأدينوزين.\n​امتصاص عميق وقوام غير لزج: يعتمد على تقنية الكبسولات الدقيقة (Micro-emulsion) التي تدمج المكونات القابلة للذوبان في الماء والزيت معاً، فتنزلق بسلاسة على البشرة وتمتصها بسرعة دون ترك أثر دهني أو لزج.\n​آمن ومختبر جلدياً: حاصل على تقييم \"ممتاز\" (Excellent) من معهد Dermatest® الألماني لاختبارات الحساسية، مع عطر زهرة التوبروز (Tuberosa) الفرنسية الفاخرة.\n​أبرز المكونات والتقنيات:\n​CellActive™ Almight Code (20%): يضم الببتيدات، السيراميد (Ceramide)، البيسابولول (Bisabolol)، والكارنوزين (Carnosine).\n​مكونات نباتية عالية النقاء: ماء الشاي الأخضر الأساسي، عامل النمو النباتي (Plant-Based EGF)، بروتين الترمس (Lupine Protein)، وخلاصة الدورمين (Dormin).\n​الترتيب في الروتين: يُعد الخطوة الثالثة في مجموعة Absolute (بعد التونر والأمبول، وقبل اللوشن).",
+        "en": "Highly nourishing and concentrated serum designed to enhance skin elasticity and firmness from within, and resist fine lines and wrinkles. Combines smart CellActive™ technology and micro-encapsulation to give skin a smooth feel and a more cohesive, vibrant appearance.\nKey features and benefits:\nStrengthen skin density and elasticity: Contains 20% CellActive Almight Code, an advanced formula that supports skin density and enhances elasticity for a firmer, more youthful appearance.\nWrinkle resistance: A functional product specialized in improving the appearance of fine lines and wrinkles thanks to concentrated ingredients such as peptides and adenosine.\nDeep absorption and non-greasy texture: Relies on micro-encapsulation technology (Micro-emulsion) that integrates water-soluble and oil-soluble components together, so it glides smoothly on the skin and absorbs quickly without leaving a greasy or sticky residue.\nSafe and dermatologically tested: Received an \"Excellent\" rating (Excellent) from the German Dermatest® Institute for sensitivity tests, with a luxurious French tuberose fragrance.\nKey ingredients and technologies:\nCellActive™ Almight Code (20%): Includes peptides, ceramide (Ceramide), bisabolol (Bisabolol), and carnosine (Carnosine).\nHigh-purity plant ingredients: Green tea base water, plant-based EGF growth factor, lupine protein (Lupine Protein), and dormin extract (Dormin).\nRoutine order: Is the third step in the Absolute set (after toner and ampoule, before lotion).",
         "ko": ""
       },
       "usage": {
-        "ar": "",
-        "en": "",
+        "ar": "​طريقة الاستخدام:\n​ضعي كمية مناسبة من السيروم بعد خطوة التونر والأمبول، ووزعيها بالتساوي على كامل الوجه والرقبة مع تجنب منطقة العين، ثم ربتي بلطف حتى تمتصه البشرة تماماً.",
+        "en": "How to use:\nApply an appropriate amount of serum after toner and ampoule, spread it evenly over the entire face and neck while avoiding the eye area, then gently pat until the skin absorbs it completely.",
         "ko": ""
       }
     },
