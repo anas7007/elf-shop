@@ -7,7 +7,7 @@
    ========================================================= */
 window.ELF_DATA = {
   "version": 1,
-  "updatedAt": "2026-12-17T12:07:24.377Z",
+  "updatedAt": "2026-12-17T12:08:28.954Z",
   "settings": {
     "storeName": "The Elf Shop",
     "since": 2013,
@@ -2483,8 +2483,8 @@ window.ELF_DATA = {
     {
       "id": "tony-moly-coconut",
       "cat": "sheetmask",
-      "price": 60,
-      "oldPrice": null,
+      "price": 30,
+      "oldPrice": 60,
       "tags": [
         "best"
       ],
