@@ -7,7 +7,7 @@
    ========================================================= */
 window.ELF_DATA = {
   "version": 1,
-  "updatedAt": "2026-12-17T10:01:34.482Z",
+  "updatedAt": "2026-12-17T10:04:21.248Z",
   "settings": {
     "storeName": "The Elf Shop",
     "since": 2013,
@@ -994,15 +994,16 @@ window.ELF_DATA = {
         "ko": ""
       },
       "desc": {
-        "ar": "",
-        "en": "",
+        "ar": "بلاشر كوري مبتكر بتصميم الكوشن (Cushion) وبحجم عملي يسهل حمله في الحقيبة، يمنح الخدود توهجاً مرجانياً دافئاً ومظهراً ندياً شفافاً (Dewy Glow). يتميز بتركيبة خفيفة ومرطبة تندمج بسلاسة على البشرة لتعطيكِ إطلالة طبيعية ومشرقة كالألوان المائية دون تكتل أو ثقل.  \n​أبرز المميزات والفوائد:\n​درجة #03 Dear Coral الجذابة: لون مرجاني دافئ وحيوي (Warm Ginger Coral) يضفي إشراقة وصحة فورية للوجه، ومثالي للبشرة ذات الأندرتون الدافئ والمحايد.  \n​لمسة ندية طبيعية (Dewy Glow Finish): تركيبة مرطبة تمنح الخدود لمعاناً صحياً شفافاً يبدو طبيعياً جداً ومناسباً للاستخدام اليومي.  \n​سهولة الدمج والتحكم في الكثافة: قوام خفيف قابل للبناء (Buildable)، يمكنكِ استخدام طبقة واحدة لمظهر ناعم وشفاف، أو زيادة الطبقات للحصول على لون أوضح وأكثر حيوية دون أن يفسد المكياج تحته.  \n​عبوة عملية مع مرآة وإسفنجة مدمجة: تصميم كوشن مدمج بحجم 5 جم يحتوي على مرآة وإسفنجة (Puff) صغيرة، مما يجعله مثالياً للتنقل وتجديد المكياج في أي وقت.",
+        "en": "Innovative Korean blush with cushion design and a practical size that fits easily in your bag. It gives your cheeks a warm coral glow and a dewy, transparent appearance. It features a light, moisturizing formula that blends seamlessly into the skin, giving you a natural, radiant look like watercolors without clumping or heaviness.\n\nKey Features and Benefits:\n\nAttractive shade #03 Dear Coral: A warm, vibrant coral color that instantly brightens and revitalizes the face, perfect for warm and neutral undertones.\n\nNatural dewy finish: A moisturizing formula that gives your cheeks a healthy, transparent glow that looks very natural and is suitable for daily use.\n\nEasy blending and control of density: Lightweight, buildable texture. You can use one layer for a soft, transparent look, or build up layers for a more vibrant color without ruining your makeup underneath.\n\nPractical packaging with a mirror and sponge: A compact cushion design weighing 5g, includes a small mirror and sponge, making it ideal for travel and touch-ups anytime.",
         "ko": ""
       },
       "usage": {
-        "ar": "",
-        "en": "",
+        "ar": "​طريقة الاستخدام:\n​1. اضغطي بلطف بالإسفنجة المرفقة (أو بإسفنجة أصابع / أطراف الأصابع) على الكوشن لأخذ كمية مناسبة من المنتج.  \n​2. ربّتي بلطف على تفاحة الخدين وادمجيه للأعلى باتجاه الصدغين للحصول على توزيع متجانس وطبيعي.  \n​3. أضيفي طبقة أخرى إذا كنتِ ترغبين في لون مرجاني أكثر وضوحاً.\n​نصيحة إضافية: للحصول على أفضل نتيجة ندية، يُستخدم قبل وضع البودرة المثبتة (Loose/Compact Powder).",
+        "en": "​How to use:\n​1. Gently press the sponge provided (or a finger sponge / fingertips) onto the cushion to get an appropriate amount of product.  \n​2. Gently pat on the apples of your cheeks and blend upwards towards the temples for an even and natural distribution.  \n​3. Add another layer if you want a more pronounced pink color.\n​Extra tip: For the best results, use before applying setting powder (Loose/Compact Powder).",
         "ko": ""
-      }
+      },
+      "soldOut": false
     },
     {
       "id": "personal-wearing-pocket-foun-cushion-no-21-ipkn",
