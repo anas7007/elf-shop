@@ -7,7 +7,7 @@
    ========================================================= */
 window.ELF_DATA = {
   "version": 1,
-  "updatedAt": "2026-12-17T09:28:46.149Z",
+  "updatedAt": "2026-12-17T09:31:24.798Z",
   "settings": {
     "storeName": "The Elf Shop",
     "since": 2013,
@@ -309,13 +309,13 @@ window.ELF_DATA = {
         "ko": ""
       },
       "desc": {
-        "ar": "",
-        "en": "",
+        "ar": "أمبول كوري مركز بتركيبة مزدوجة (2X) يجمع بين الريتينويد المتطور (HPR) وتقنية الإكسوسوم (Exosome) لشد المسام الواسعة، ورفع وشد البشرة، وتنعيم الملمس الخشن وغير المتجانس دون التسبب في تهيج للبشرة الحساسة.\n​أبرز المميزات والفوائد:\n​عناية مركزة بالمسام (Pore Tightening): يحتوي على ماء البندق الساحر بنسبة عالية تساعد على قبض المسام الواسعة وتنقية مظهر البشرة.\n​شد وتحسين المرونة: يدعم تماسك البشرة ويقاوم ترهل الجلد والخطوط الدقيقة حول المسام بفضل الببتيدات والريتينويد.\n​لطيف على البشرة الحساسة: يحتوي على جيل جديد من الريتينويد أقل تهيجاً من الريتينول التقليدي، ومختبر ضد التهيج على البشرة الحساسة بنتيجة (0.00).\n​قوام كريمي خفيف: يتميز بقوام مستحلب كريمي باللون الأصفر الفاتح يمنح البشرة ترطيباً وإشراقة صحية وندية.\n​أبرز المكونات الفعالة:\n​Hydroxypinacolone Retinoate (HPR – 400 ppm): جيل متطور من الريتينويد لتجديد البشرة وشد المسام بتهيج أقل بكثير من الريتينول العادي.\n​Hamamelis Virginiana (Witch Hazel) Water (58.8%): ماء البندق الساحر بنسبة عالية لشد المسام وتنعيم الملمس.\n​إكسوسومات التانين (Tannin Exosomes): لتوصيل المكونات الفعالة بعمق ودعم ترطيب ومرونة الجلد.\n​Palmitoyl Pentapeptide-4 و Adenosine: لدعم الكولاجين والمرونة ومقاومة التجاعيد.\n​Squalane و Beta-Glucan: للترطيب العميق ودعم حاجز البشرة.",
+        "en": "Korean ampoule with a double formula (2X) that combines advanced retinol (HPR) and exosome technology to tighten enlarged pores, lift and firm the skin, and smooth uneven and rough texture without irritating sensitive skin.\n\nKey features and benefits:\n\nConcentrated pore care (Pore Tightening): Contains a high percentage of witch hazel water that helps tighten enlarged pores and purify the skin's appearance.\n\nFirming and improving elasticity: Supports skin cohesion and resists sagging and fine lines around pores thanks to peptides and retinol.\n\nGentle on sensitive skin: Contains a new generation of retinol that is less irritating than traditional retinol, and has been tested for irritation on sensitive skin with a result of (0.00).\n\nLight creamy texture: Features a creamy emulsion with a light yellow color that provides the skin with hydration and a healthy, dewy glow.\n\nKey active ingredients:\n\nHydroxypinacolone Retinoate (HPR – 400 ppm): An advanced generation of retinol for skin renewal and pore tightening with much less irritation than regular retinol.\n\nHamamelis Virginiana (Witch Hazel) Water (58.8%): A high percentage of witch hazel water for pore tightening and smoothing texture.\n\nTannin Exosomes: For deep delivery of active ingredients and supporting skin hydration and elasticity.\n\nPalmitoyl Pentapeptide-4 and Adenosine: To support collagen and elasticity and resist wrinkles.\n\nSqualane and Beta-Glucan: For deep hydration and supporting the skin barrier.",
         "ko": ""
       },
       "usage": {
-        "ar": "",
-        "en": "",
+        "ar": "​طريقة الاستخدام:\n​1. قبل الاستخدام لأول مرة، أدر رأس المضخة عكس اتجاه عقارب الساعة لفتحه ومحاذاته مع التجويف المخصص في العبوة.\n​2. اضغط ببطء لإخراج كمية مناسبة (في حال عدم الاستخدام لفترة طويلة، قد يحدث انفصال مؤقت بسيط في طرف الفوهة وهذا طبيعي؛ اضغط مرة أو مرتين قبل الاستخدام).\n​3. بعد الغسول والتونر، وزع المنتج بلطف على الوجه (مع تجنب منطقتي العين والفم) وركز على مناطق المسام الواسعة أو الملمس غير المتجانس، ثم ربت برفق حتى يمتص، وتابع بالمرطب.\n​نصيحة مهمة: يُفضل إدخاله تدريجياً في الروتين المسائي إذا كانت بشرتك جديدة على الريتينويد، مع ضرورة استخدام واقي شمس صباحاً.",
+        "en": "Usage method:\n1. Before first use, turn the pump head counterclockwise to open it and align it with the designated groove in the package.\n2. Press slowly to dispense an appropriate amount (if not used for a long period, a simple temporary separation may occur at the tip of the nozzle; press once or twice before use).\n3. After cleansing and toner, gently apply the product to the face (avoiding the eye and mouth areas) and focus on areas with large pores or uneven texture, then pat gently until absorbed, and follow with a moisturizer.\nImportant tip: It is preferable to gradually introduce it into the evening routine if your skin is new to retinol, with the necessity of using sunscreen in the morning.",
         "ko": ""
       }
     },
