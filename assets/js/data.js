@@ -7,7 +7,7 @@
    ========================================================= */
 window.ELF_DATA = {
   "version": 1,
-  "updatedAt": "2026-12-17T08:52:32.321Z",
+  "updatedAt": "2026-12-17T08:55:30.104Z",
   "settings": {
     "storeName": "The Elf Shop",
     "since": 2013,
@@ -1894,14 +1894,17 @@ window.ELF_DATA = {
     {
       "id": "absolut-toner",
       "cat": "skincare",
-      "price": 2000,
-      "oldPrice": null,
+      "price": 1000,
+      "oldPrice": 2000,
       "tags": [
         "new"
       ],
-      "size": "35",
+      "size": "350",
       "hidden": false,
-      "images": [],
+      "images": [
+        "assets/products/absolut-toner-mxrbql2v0.jpg",
+        "assets/products/absolut-toner-mxrbql2v1.jpg"
+      ],
       "art": {
         "type": "bottle",
         "c1": "#E8ECFF",
@@ -1914,12 +1917,12 @@ window.ELF_DATA = {
         "ko": ""
       },
       "desc": {
-        "ar": "",
-        "en": "",
+        "ar": "تونر علاجي ومهدئ غني بتقنية CellActive™ المتطورة، يعمل على ترطيب البشرة بعمق وتهدئتها بعد الغسول، كما ينعم ملمسها ويوحد لونها ويمنحها إشراقة صحية، ويهيئها لامتصاص أفضل لخطوات العناية التالية (كالسيروم والأمبول).\n​أبرز المميزات والفوائد:\n​تفتيح وتوحيد لون البشرة: يحتوي على تركيبة CellActive Brightening Code بنسبة 15%، التي تساعد على تنعيم خلايا الجلد الميتة وتعزيز نضارة وإشراقة البشرة.\n​ترطيب وتهدئة فورية: يعتمد على تقنية الاستحلاب الدقيق (Micro-emulsion) لتفتيت الجزيئات وضمان امتصاص سريع وعميق للرطوبة والعناصر الغذائية، مما يجعله مثالياً للبشرة الجافة والحساسة.\n​قوام جِل منعش وغير لزج: يتميز بقوام جِل مرطب وخفيف تمتصه البشرة بسرعة ليتركها ممتلئة وندية بشكل طبيعي.\n​آمن ومختبر جلدياً: حاصل على شهادة Dermatest® الألمانية بتقييم \"ممتاز\" كمنتج لا يسبب الحساسية أو التهيج، بالإضافة إلى رائحة زهرة التوبروز (Tuberosa) الفرنسية الفاخرة.\n​أبرز المكونات والتقنيات:\n​ماء الشاي الأخضر الأساسي: غني بمضادات الأكسدة وفيتامين E لحماية وتغذية البشرة.\n​مخمّر البيفيدا (Bifida Ferment Lysate): مرطب ومغذي عالي الفعالية يدعم صحة حاجز البشرة.\n​تقنية CellActive™ الذكية: كبسولات دقيقة تستهدف المناطق التي تحتاج إلى عناية في البشرة بدقة، مدعمة بمستخلصات نباتية (مثل EGF النباتي، وبروتين الترمس).",
+        "en": "Toner therapeutic and soothing rich in advanced CellActive™ technology, works to deeply moisturize the skin and calm it after cleansing, also smoothes its texture and unifies its color and gives it a healthy glow, and prepares it to absorb the next care steps better (such as serum and ampoule).\n​The most prominent features and benefits:\n​Brightening and unifying skin tone: contains a CellActive Brightening Code formula with a percentage of 15%, which helps to smooth dead skin cells and enhance the freshness and glow of the skin.\n​Immediate moisturizing and soothing: relies on micro-emulsion technology to break down particles and ensure rapid and deep absorption of moisture and nutrients, making it ideal for dry and sensitive skin.\n​Refreshing and non-sticky gel texture: characterized by a moisturizing and light gel texture that is quickly absorbed by the skin, leaving it naturally full and dewy.\n​Dermatologically tested and safe: has a Dermatest® German certificate with a rating of \"excellent\" as a product that does not cause allergies or irritation, in addition to the luxurious French Tuberosa flower scent.\n​The most prominent ingredients and technologies:\n​Green tea water: rich in antioxidants and vitamin E to protect and nourish the skin.\n​Bifida Ferment Lysate: highly effective moisturizing and nourishing ingredient that supports skin barrier health.\n​CellActive™ smart technology: tiny capsules that target areas of the skin that need care with precision, supported by plant extracts (such as plant-based EGF and soy protein).",
         "ko": ""
       },
       "usage": {
-        "ar": "",
+        "ar": "​طريقة الاستخدام:\n​1. باليد (لترطيب مكثف): ضعي كمية مناسبة في راحة يدك، ووزعيها بلطف من منتصف الوجه نحو الخارج، ثم ربتي برفق بأطراف الأصابع لتعزيز الامتصاص.\n​2. بالقطنة (للتنقية اللطيفة): ضعي كمية مناسبة على قطعة قطن وامسحي بها الوجه والرقبة وخط الفك بلطف مع تجنب منطقة العين.\n​يُستخدم صباحاً ومساءً كأول خطوة بعد غسول الوجه.",
         "en": "",
         "ko": ""
       }
