@@ -7,7 +7,7 @@
    ========================================================= */
 window.ELF_DATA = {
   "version": 1,
-  "updatedAt": "2026-12-17T10:30:01.178Z",
+  "updatedAt": "2026-12-17T10:44:46.478Z",
   "settings": {
     "storeName": "The Elf Shop",
     "since": 2013,
@@ -1294,13 +1294,13 @@ window.ELF_DATA = {
         "ko": ""
       },
       "desc": {
-        "ar": "",
-        "en": "",
+        "ar": "تنت شفاه كوري خفيف بقوام مائي ينساب بسلاسة على الشفاه ليمنحها لوناً خوخياً نود ناعماً ومشرقاً ولمسة ندية مريحة (01 Dewed Peach). يتميز بملمس خفيف دون ثقل أو لزوجة مزعجة، مما يجعله مثالياً للإطلالات اليومية الطبيعية والحيوية.  \n​أبرز المميزات والفوائد:\n​درجة 01 Dewed Peach المشرقة: لون خوخي ناعم وطبيعي يضفي دفئاً وحيوية على الشفاه ويتناغم بشكل رائع مع الإطلالات اليومية والربيعية الخفيفة.  \n​قوام مائي خفيف ولمسة ندية: ينساب بسهولة على الشفاه ويترك مظهراً ناعماً ومريحاً دون ملمس ثقيل أو لزج مزعج.  \n​قابلية البناء والتحكم بالدرجة: يمكن وضع طبقة خفيفة لإطلالة طبيعية شفافة، أو إضافة طبقات إضافية لزيادة وضوح اللون.  \n​مثالي للوك المتدرج (Gradient) أو الكامل: يتيح مزج اللون بسهولة من منتصف الشفاه نحو الأطراف أو توزيعه بالتساوي.  \n​حجم عملي (4 مل): عبوة صغيرة يسهل حملها في الحقيبة للاستخدام اليومي والتنقل.  \n​أبرز المكونات الفعالة:\n​الجلسرين (Glycerin) والبيوتيلين جليكول (Butylene Glycol): للمساعدة في الحفاظ على ترطيب الشفاه وراحتها.  \n​البنتيلين جليكول (Pentylene Glycol) ومستخلصات الفواكه الحمضية: لدعم نعومة الشفاه ومنحها إحساساً لطيفاً أثناء الاستخدام",
+        "en": "Korean lip tint with a light, watery texture that glides smoothly on the lips to give a soft, radiant peachy color and a comfortable, hydrating feel (01 Dewed Peach). It has a light texture without any heavy or sticky feeling, making it perfect for natural, everyday looks.  \n​Key features and benefits:\n​Radiant 01 Dewed Peach shade: A soft, natural peachy color that adds warmth and vitality to the lips and harmonizes beautifully with light, everyday and spring looks.  \n​Light, watery texture and hydrating feel: Glides easily on the lips and leaves a smooth, comfortable finish without a heavy or sticky feeling.  \n​Buildable and blendable: Can be applied in a thin layer for a natural, sheer look, or built up for more intense color.  \n​Ideal for gradient or full lip looks: Allows for easy blending from the center of the lips outward or even distribution.  \n​Practical size (4 ml): A small, portable tube for daily use and on-the-go.  \n​Key active ingredients:\n​Glycerin and Butylene Glycol: To help maintain lip moisture and comfort.  \n​Pentylene Glycol and citrus fruit extracts: To support lip smoothness and a pleasant feeling during use.",
         "ko": ""
       },
       "usage": {
-        "ar": "",
-        "en": "",
+        "ar": "​طريقة الاستخدام:\n​1. ضعي كمية مناسبة على منتصف الشفاه باستخدام أداة التطبيق المرفقة.  \n​2. ادمجي اللون بلطف نحو الأطراف لتحصلي على مظهر متدرج ناعم، أو وزعيه على كامل الشفاه للون أوضح.  \n​3. أضيفي طبقة أخرى إذا رغبتِ في لون أغنى وأكثر وضوحاً، وأغلقي الغطاء بإحكام بعد الاستخدام. (يُفضل ترطيب الشفاه مسبقاً إذا كانت جافة أو بها قشور). ",
+        "en": "Usage method:\n1. Apply an appropriate amount to the center of the lips using the provided applicator. \n2. Blend the color gently towards the edges for a smooth gradient look, or apply it all over the lips for a more intense color. \n3. Add another layer if you want a richer, more vibrant color, and close the cap tightly after use. (It is recommended to moisturize the lips beforehand if they are dry or have flakes).",
         "ko": ""
       }
     },
