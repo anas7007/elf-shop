@@ -7,7 +7,7 @@
    ========================================================= */
 window.ELF_DATA = {
   "version": 1,
-  "updatedAt": "2026-12-17T12:35:21.530Z",
+  "updatedAt": "2026-12-17T12:37:15.361Z",
   "settings": {
     "storeName": "The Elf Shop",
     "since": 2013,
@@ -3527,7 +3527,7 @@ window.ELF_DATA = {
       "id": "orio-biscuts",
       "cat": "kitchen",
       "price": 65,
-      "oldPrice": null,
+      "oldPrice": 100,
       "tags": [
         "new"
       ],
