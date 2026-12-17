@@ -7,7 +7,7 @@
    ========================================================= */
 window.ELF_DATA = {
   "version": 1,
-  "updatedAt": "2026-12-17T09:24:51.623Z",
+  "updatedAt": "2026-12-17T09:28:46.149Z",
   "settings": {
     "storeName": "The Elf Shop",
     "since": 2013,
@@ -170,6 +170,44 @@ window.ELF_DATA = {
     }
   ],
   "products": [
+    {
+      "id": "new-product-2",
+      "cat": "skincare",
+      "price": 1000,
+      "oldPrice": 2500,
+      "tags": [
+        "best"
+      ],
+      "size": "150",
+      "hidden": false,
+      "images": [
+        "assets/products/new-product-2-mxrcxd8k0.jpg",
+        "assets/products/new-product-2-mxrcxd8k1.jpg",
+        "assets/products/new-product-2-mxrcxd8k2.jpg",
+        "assets/products/new-product-2-mxrcxd8k3.jpg"
+      ],
+      "art": {
+        "type": "bottle",
+        "c1": "#EEF0FF",
+        "c2": "#2B35D8",
+        "label": ""
+      },
+      "name": {
+        "ar": "Atomy absolute ampoule",
+        "en": "",
+        "ko": ""
+      },
+      "desc": {
+        "ar": "أمبول علاجي فائق التركيز ووظيفة مزدوجة (تفتيح ومقاومة للتجاعيد)، يُعد القلب النابض لمجموعة Absolute. يعتمد على تقنية CellActive™ الذكية بنسبة تركيز عالية (30%) للوصول مباشرة إلى مناطق البشرة التي تحتاج إلى عناية، مما يمنحها ترطيباً عميقاً وشداً ملحوظاً وإشراقة متجددة.\n​أبرز المميزات والفوائد:\n​تركيز فائق (30% CellActive™ Almight Code): يحتوي على أعلى تركيز في المجموعة لدعم كثافة البشرة وزيادة مرونتها وشدها ومقاومة علامات التقدم في السن.\n​وظيفة مزدوجة (تفتيح وشد): يعمل على توحيد لون البشرة وإضفاء إشراقة صحية، مع تقليل مظهر الخطوط الدقيقة والتجاعيد في الوقت نفسه.\n​قوام شفاف سريع الامتصاص: تركيبة سائلة خفيفة غير دهنية وغير لزجة، تمتصها البشرة بسرعة لتمنحها تغذية مكثفة وترطيباً يدوم طويلاً.\n​آمن ومختبر جلدياً: حاصل على شهادة Dermatest® الألمانية بتقييم \"ممتاز\" (Excellent)، وموافق عليه من المعهد الكوري لأبحاث الأمراض الجلدية كمنتج لا يسبب تهيجاً للبشرة.\n​الترتيب في الروتين: يُعد الخطوة الثانية في مجموعة Atomy Absolute (بعد التونر وقبل السيروم).\n​نتائج مثبتة سريرياً (خلال 4 أسابيع من استخدام المجموعة):\n​زيادة ترطيب البشرة بنسبة 21.88%\n​تحسن كثافة البشرة بنسبة 17.01%\n​تحسن التجاعيد حول العين بنسبة 14.14%\n​زيادة مرونة البشرة بنسبة 11.81%\n​تحسن شد الوجه بنسبة 5.73%\n​تحسن لون البشرة بنسبة 2.74%\n​أبرز المكونات والتقنيات:\n​CellActive™ Code: يضم عامل النمو النباتي عالي النقاء (Plant-Based EGF)، ومادة الدورمين (Dormin) لتوازن البشرة، وخلاصة يوسيميتي المخمرة (Yosemite Fermentation Extract)، وبروتين الترمس (Lupine Protein) لتقوية بنية الجلد.\n​المكونات الأساسية: ماء أوراق الشاي الأخضر الأساسي، النياسيناميد (لتفتيح البشرة)، الأدينوزين (لمقاومة التجاعيد)، وتقنية الكبسولات الدقيقة (Micro Complex Capsule) لتعزيز الامتصاص.",
+        "en": "Highly concentrated dual-function ampoule (brightening and anti-wrinkle), the heart of the Absolute collection. It relies on the smart CellActive™ technology with a high concentration (30%) to reach the areas of the skin that need care directly, providing deep hydration, noticeable firming, and renewed radiance.\n​Key features and benefits:\n​High concentration (30% CellActive™ Almight Code): Contains the highest concentration in the collection to support skin density, increase elasticity, firmness, and resistance to signs of aging.\n​Dual function (brightening and firming): Works to unify skin tone and add healthy radiance, while reducing the appearance of fine lines and wrinkles at the same time.\n​Lightweight, fast-absorbing texture: A light, non-greasy, non-sticky liquid formula that absorbs quickly into the skin to provide intense nourishment and long-lasting hydration.\n​Safe and dermatologically tested: Certified by German Dermatest® with an \"Excellent\" rating, and approved by the Korean Institute of Dermatological Research as a non-irritating product.\n​Order in routine: The second step in the Atomy Absolute collection (after toner and before serum).\n​Clinically proven results (after 4 weeks of using the collection):\n​Increase in skin hydration by 21.88%\n​Improvement in skin density by 17.01%\n​Improvement in eye wrinkles by 14.14%\n​Increase in skin elasticity by 11.81%\n​Improvement in facial firmness by 5.73%\n​Improvement in skin tone by 2.74%\n​Key ingredients and technologies:\n​CellActive™ Code: Contains high-purity plant-based EGF growth factor, dormin substance for skin balance, fermented Yosemite extract, and lupine protein to strengthen skin structure.\n​Main ingredients: Green tea leaf water base, niacinamide (for brightening), adenosine (for anti-wrinkle), and micro complex capsule technology to enhance absorption.",
+        "ko": ""
+      },
+      "usage": {
+        "ar": "​طريقة الاستخدام:\n​1. بعد خطوة التونر، خذي كمية مناسبة باستخدام القطارة وضعيها على ظهر يدك أو راحتها.\n​2. وزعيها بالتساوي على كامل الوجه والرقبة مع تجنب منطقة العينين.\n​3. احتضني وجهك براحة يديك برفق لتعزيز الامتصاص.  \n​يُستخدم صباحاً ومساءً. ",
+        "en": "​How to use:\n​1. After the toner step, take an appropriate amount using the dropper and place it on the back or palm of your hand.\n​2. Spread it evenly over the entire face and neck, avoiding the eye area.\n​3. Gently cup your face with your palms to enhance absorption.\n​Use morning and evening.",
+        "ko": ""
+      }
+    },
     {
       "id": "new-product",
       "cat": "skincare",
