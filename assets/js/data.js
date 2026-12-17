@@ -7,7 +7,7 @@
    ========================================================= */
 window.ELF_DATA = {
   "version": 1,
-  "updatedAt": "2026-12-17T09:59:55.905Z",
+  "updatedAt": "2026-12-17T10:01:34.482Z",
   "settings": {
     "storeName": "The Elf Shop",
     "since": 2013,
@@ -958,13 +958,13 @@ window.ELF_DATA = {
         "ko": ""
       },
       "desc": {
-        "ar": "",
-        "en": "",
+        "ar": "ماسك شفاه كوري متعدد الاستخدامات بقوام كريمي ناعم يذوب بلطف على الشفاه، ليمنحها ترطيباً مكثفاً ولمعاناً ندياً صحياً من أول استخدام. غني بمستخلصات التوت الغنية بالفيتامينات ومضادات الأكسدة لتغذية الشفاه الجافة والمتشققة وتنعيمها، مع رائحة التوت الحلوة والمنعشة.  \n​أبرز المميزات والفوائد:\n​ترطيب عميق ولمعان فوري: يمنح الشفاه الجافة والخشنة ملمساً ناعماً وممتلئاً مع لمسة لمعان طبيعية وندية تدوم طوال الليل.  \n​استخدام مزدوج (نهاري وليلي): يمكن استخدام طبقة خفيفة منه كمرطب شفاه يومي (Lip Balm) أثناء النهار، أو طبقة سميكة قبل النوم كماسك ليلي مكثف لإزالة الجلد الميت وتجديد الشفاه.  \n​غني بمستخلصات التوت المغذية: يساعد مزيج التوت الغني بالفيتامينات على تغذية الشفاه وحمايتها من الجفاف والتشقق.  \n​ملعقة توزيع صحية (Spatula): تأتي العبوة مع أداة توزيع صغيرة (Spatula) لسهولة الاستخدام والحفاظ على نظافة المنتج.  \n​أبرز المكونات الفعالة:\n​مركب مستخلصات التوت (Berry Fruit Complex): يشمل مستخلص الفراولة (Strawberry Extract)، مستخلص التوت البري/البيلبيري (Bilberry)، مستخلص التوت الأحمر (Raspberry)، ومستخلص التوت الأزرق (Blueberry) لتوفير مضادات الأكسدة والفيتامينات المرطبة.",
+        "en": "Multipurpose Korean lip mask with a creamy texture that melts gently on the lips, providing intense hydration and a healthy, dewy glow from the first use. Rich in vitamin and antioxidant-packed berry extracts to nourish and soften dry, chapped lips, with a sweet and refreshing berry scent.  \n​Key features and benefits:\n​Deep hydration and instant glow: Gives dry, rough lips a smooth, plump feel with a natural, dewy shine that lasts all night.  \n​Dual use (day and night): Can be used as a light layer of lip balm during the day, or a thick layer before bed as an intensive overnight mask to remove dead skin and renew the lips.  \n​Rich in nourishing berry extracts: The vitamin-rich berry blend helps nourish and protect the lips from dryness and chapping.  \n​Hygienic spatula: Comes with a small spatula for easy use and to keep the product clean.  \n​Key active ingredients:\n​Berry fruit complex: Includes strawberry extract, bilberry extract, raspberry extract, and blueberry extract to provide antioxidants and hydrating vitamins.",
         "ko": ""
       },
       "usage": {
-        "ar": "",
-        "en": "",
+        "ar": "​طريقة الاستخدام:\n​1. كعلاج ليلي (Sleeping Mask): قبل النوم، استخدمي الملعقة المرفقة لوضع طبقة غنية ومتساوية على الشفاه، واتركيها طوال الليل. في الصباح، امسحي البقايا برفق بمنديل أو قطنة للحصول على شفاه ناعمة وجاهزة للتنت أو الروج.\n​2. كمرطب يومي (Lip Balm): ضعي طبقة خفيفة منه في أي وقت خلال اليوم لترطيب الشفاه ومنحها لمعاناً صحياً. ",
+        "en": "​How to use:\n​1. As a Sleeping Mask: Before bed, use the provided spoon to apply a generous and even layer on the lips, leave it on overnight. In the morning, gently wipe off the residue with a tissue or cotton pad to reveal soft and ready-to-go lips for lipstick or lip gloss.\n​2. As a Daily Lip Balm: Apply a thin layer anytime during the day to moisturize the lips and give them a healthy glow.",
         "ko": ""
       }
     },
