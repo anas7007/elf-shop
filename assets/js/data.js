@@ -7,7 +7,7 @@
    ========================================================= */
 window.ELF_DATA = {
   "version": 1,
-  "updatedAt": "2026-12-17T11:45:50.152Z",
+  "updatedAt": "2026-12-17T11:47:04.389Z",
   "settings": {
     "storeName": "The Elf Shop",
     "since": 2013,
@@ -2558,8 +2558,8 @@ window.ELF_DATA = {
     {
       "id": "tony-moly-aloe",
       "cat": "sheetmask",
-      "price": 60,
-      "oldPrice": null,
+      "price": 30,
+      "oldPrice": 60,
       "tags": [
         "new"
       ],
