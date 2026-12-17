@@ -7,7 +7,7 @@
    ========================================================= */
 window.ELF_DATA = {
   "version": 1,
-  "updatedAt": "2026-12-17T09:05:47.442Z",
+  "updatedAt": "2026-12-17T09:07:12.857Z",
   "settings": {
     "storeName": "The Elf Shop",
     "since": 2013,
@@ -2069,14 +2069,19 @@ window.ELF_DATA = {
     {
       "id": "peel-off-mask",
       "cat": "skincare",
-      "price": 1000,
-      "oldPrice": null,
+      "price": 850,
+      "oldPrice": 1400,
       "tags": [
         "best"
       ],
       "size": "57",
       "hidden": false,
-      "images": [],
+      "images": [
+        "assets/products/peel-off-mask-mxrc5nbt0.jpg",
+        "assets/products/peel-off-mask-mxrc5nbt1.jpg",
+        "assets/products/peel-off-mask-mxrc5nbt2.jpg",
+        "assets/products/peel-off-mask-mxrc5nbt3.jpg"
+      ],
       "art": {
         "type": "bottle",
         "c1": "#E8ECFF",
@@ -2089,13 +2094,13 @@ window.ELF_DATA = {
         "ko": ""
       },
       "desc": {
-        "ar": "",
-        "en": "",
+        "ar": "ماسك تقشير (Peel-Off) مخصص لتنقية المسام بعمق وشد البشرة، يلتصق برفق بسطح الجلد لإزالة خلايا الجلد الميتة والدهون الزائدة والشوائب، مما يساعد على تقليص مظهر المسام ومنح البشرة ملمساً ناعماً ومشدوداً وإشراقة صافية.\n​أبرز المميزات والفوائد:\n​تنظيف وتصغير مظهر المسام: يلتصق الماسك بإحكام بالبشرة لامتصاص الزيوت الزائدة والأتربة والشوائب العالقة داخل المسام وتنظيفها دفعة واحدة.\n​شد البشرة وتعزيز المرونة: يساعد على شد المسام بعد تنظيفها ويمنح الجلد مظهراً أكثر تماسكاً ومرونة وحيوية.\n​تنعيم ملمس البشرة: يزيل الجلد الميت بلطف ليترك البشرة ملساء وناعمة وموحدة اللون.\n​الترتيب في الروتين: يُعد الخطوة الرابعة والأخيرة في مجموعة Atomy Evening Care (بعد المنظف العميق، والغسول الرغوي، وجل التقشير).\n​أبرز المكونات الفعالة:\n​بودرة الجمشت (Amethyst Powder): تساعد على امتصاص الدهون والشوائب وتنقية المسام المسدودة.\n​مستخلص السنتيلا أسياتيكا (Centella Asiatica Extract): يهدئ البشرة ويساعد على شدها وتعزيز مرونتها.\n​بودرة اليشم (Jade Powder): تنشط حيوية البشرة وتنعم ملمسها الخشن وتساعد في العناية بلونها.",
+        "en": "Peel-Off Mask for deep pore cleansing and skin tightening, gently adheres to the skin surface to remove dead skin cells, excess oils and impurities, helping to minimize the appearance of pores and give the skin a smooth, toned and radiant complexion.\n​Key Features and Benefits:\n​Pore cleansing and minimizing: The mask adheres firmly to the skin to absorb excess oils, dirt and impurities trapped in the pores and cleanse them in one go.\n​Skin tightening and enhanced elasticity: Helps to tighten pores after cleansing and gives the skin a more cohesive, elastic and lively appearance.\n​Skin texture improvement: Gently removes dead skin to leave the skin smooth, soft and even-toned.\n​Routine order: The fourth and final step in the Atomy Evening Care routine (after deep cleanser, cleansing foam, and peel).\n​Key Active Ingredients:\n​Amethyst Powder: Helps to absorb oils and impurities and cleanse clogged pores.\n​Centella Asiatica Extract: Soothes the skin and helps to tighten and enhance its elasticity.\n​Jade Powder: Revitalizes skin vitality, smooths rough texture and helps in skin brightening.",
         "ko": ""
       },
       "usage": {
-        "ar": "",
-        "en": "",
+        "ar": "​طريقة الاستخدام:\n​ضعي كمية مناسبة ومتساوية من الماسك على بشرة نظيفة وجافة تماماً، مع تجنب منطقة العينين والفم.\n​اتركيه حتى يجف تماماً، ثم انزعيه بلطف من الأسفل إلى الأعلى.\n​ملاحظة للبشرة شديدة الجفاف أو الحساسة: يُنصح بعدم استخدام جل التقشير (Peeling Gel) وماسك التقشير (Peel-Off Mask) معاً في نفس الجلسة",
+        "en": "How to use:\nApply an appropriate and even amount of the mask on clean and completely dry skin, avoiding the eye and mouth areas.\nLeave it until it dries completely, then gently peel it off from bottom to top.\nNote for very dry or sensitive skin: It is recommended not to use Peeling Gel and Peel-Off Mask together in the same session",
         "ko": ""
       }
     },
