@@ -7,7 +7,7 @@
    ========================================================= */
 window.ELF_DATA = {
   "version": 1,
-  "updatedAt": "2026-12-17T09:51:47.113Z",
+  "updatedAt": "2026-12-17T09:53:37.319Z",
   "settings": {
     "storeName": "The Elf Shop",
     "since": 2013,
@@ -805,13 +805,13 @@ window.ELF_DATA = {
         "ko": ""
       },
       "desc": {
-        "ar": "",
-        "en": "",
+        "ar": "كريم يدين كوري بقوام لوشن خفيف وسريع الامتصاص، يمنح اليدين الجافتين ترطيباً يومياً لطيفاً مع رائحة التفاح المنعشة والنظيفة دون ترك أي أثر دهني أو لزج. مثالي للاستخدام اليومي المتكرر وحمله في الحقيبة.\n​أبرز المميزات والفوائد:\n​ترطيب خفيف وسريع الامتصاص: قوام لوشن ناعم ينساب بسهولة ويُمتص بسرعة ليترك اليدين ناعمتين ورطبتين بملمس غير دهني وغير لزج (مناسب للاستخدام المتكرر طوال اليوم).\n​رائحة التفاح المنعشة: يضفي رائحة تفاح طبيعية ومنعشة وحيوية تدوم بلطف على اليدين.\n​حماية يومية لليدين: يساعد على ترطيب اليدين المعرضتين للغسل المتكرر أو الجفاف، ومناسب لجميع الفصول (شتاءً وفي أجواء التكييف صيفاً).\n​حجم عملي مثالي للتنقل: يأتي بعبوة أنيقة ومضغوطة بحجم 50 مل سهلة الحمل في الحقيبة، أو المكتب، أو أثناء السفر، وتصلح كهدية لطيفة.\n​أبرز المكونات الفعالة (التركيبة الأساسية للمجموعة):\n​زبدة الشيا (Shea Butter): لتغذية اليدين وتنعيم البشرة الجافة.\n​البانثينول والألانتوين والجلسرين (Panthenol, Allantoin, Glycerin): للترطيب وتهدئة البشرة وحمايتها من الجفاف.\n​هيالورونات الصوديوم (Hyaluronic Acid): للمساعدة في الحفاظ على رطوبة البشرة وليونتها.",
+        "en": "Korean hand cream with a light lotion texture that absorbs quickly, providing daily moisture for dry hands with a refreshing and clean apple scent without leaving any greasy or sticky residue. Ideal for frequent daily use and carrying in your bag.\n​Key Features and Benefits:\n​Light and quick absorption: A smooth lotion texture that glides on easily and absorbs quickly, leaving hands soft and moisturized with a non-greasy, non-sticky feel (suitable for repeated use throughout the day).\n​Refreshing apple scent: Imparts a natural, refreshing, and invigorating apple scent that gently lingers on the hands.\n​Daily hand protection: Helps moisturize hands exposed to frequent washing or dryness, suitable for all seasons (winter and air-conditioned environments in summer).\n​Practical size for travel: Comes in an elegant and compact 50 ml bottle, easy to carry in your bag, office, or while traveling, and makes a nice gift.\n​Key Active Ingredients (Base Composition):\n​Shea Butter: To nourish and soften dry skin on the hands.\n​Panthenol, Allantoin, Glycerin: For moisturizing, soothing, and protecting the skin from dryness.\n​Sodium Hyaluronate: To help maintain skin moisture and suppleness.",
         "ko": ""
       },
       "usage": {
-        "ar": "",
-        "en": "",
+        "ar": "​طريقة الاستخدام:\n​1. ضعي كمية مناسبة من الكريم على يدين نظيفتين وجافتين.\n​2. دلكي بلطف راحة اليدين، وظاهر اليد، وبين الأصابع حتى يتم امتصاصه بالكامل.\n​3. أعيدي تطبيقه بعد غسل اليدين أو عند الشعور بالجفاف في أي وقت من اليوم.",
+        "en": "Usage method:\n1. Apply an appropriate amount of cream to clean, dry hands.\n2. Gently massage the palm, back of the hand, and between the fingers until fully absorbed.\n3. Reapply after washing hands or whenever you feel dry at any time of the day.",
         "ko": ""
       }
     },
