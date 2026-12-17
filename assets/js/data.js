@@ -7,7 +7,7 @@
    ========================================================= */
 window.ELF_DATA = {
   "version": 1,
-  "updatedAt": "2026-12-17T10:20:54.792Z",
+  "updatedAt": "2026-12-17T10:23:34.776Z",
   "settings": {
     "storeName": "The Elf Shop",
     "since": 2013,
@@ -1219,13 +1219,13 @@ window.ELF_DATA = {
         "ko": ""
       },
       "desc": {
-        "ar": "",
-        "en": "",
+        "ar": "تنت شفاه كوري بقوام شيفون مخملي خفيف جداً يلتصق برفق وثبات ليمنح الشفاه لوناً وردياً ناعماً ومشرقاً ولمسة مطفية مموهة لخطوط الشفاه (Soft-Focus Matte) دون إحساس بالشد أو الجفاف. درجة 02 Pink Chiffon تضفي إطلالة وردية أنثوية ناعمة ومناسبة للاستخدام اليومي.  \n​أبرز المميزات والفوائد:\n​قوام شيفون خفيف ومخملي: ينساب بسلاسة كالموس الناعم ويترك لمسة مخملية مطفية مريحة لا تثقل الشفاه.  \n​مظهر ناعم وتمويه للخطوط: يساعد على تنعيم مظهر خطوط الشفاه وإضفاء لمسة ضبابية جذابة.  \n​ثبات مريح وسهولة التحكم باللون: يمكن وضعه بطبقة خفيفة لإطلالة طبيعية متدرجة (Gradient) أو زيادة الطبقات للحصول على لون وردي أوضح، كما يمكن استخدامه بلمسة خفيفة كأحمر خدود متناسق.  \n​تركيبة داعمة لنعومة الشفاه: يحتوي على زبدة الكاكاو وزبدة الشيا ومستخلصات أزهار (مثل الورد والهيبيسكوس والكاميليا) للمساعدة في الحفاظ على نعومة الشفاه وراحتها.  \n​أبرز المكونات الفعالة:\n​زبدة الكاكاو (Cocoa Seed Butter) وزبدة الشيا (Shea Butter): للمساعدة في الحفاظ على نعومة الشفاه وراحتها.  \n​مستخلصات الأزهار: مستخلص الورد (Rose Extract)، مستخلص الكركديه/الهيبيسكوس (Hibiscus Extract)، ومستخلص الكاميليا (Camellia Extract) لدعم الترطيب والحيوية.",
+        "en": "Korean lip tint with a soft, velvety chiffon texture that glides on smoothly and stays put, giving lips a soft, radiant pink color and a soft-focus matte finish without feeling tight or dry. Shade 02 Pink Chiffon gives a soft, feminine pink look suitable for daily use.  \n​Key Features and Benefits:\n​Light, velvety chiffon texture: Glides on smoothly like soft silk, leaving a comfortable, velvety matte finish that doesn't weigh down the lips.  \n​Smooth appearance and line blurring: Helps smooth the appearance of lip lines and adds a soft, blurring effect.  \n​Comfortable wear and easy color control: Can be applied in a thin layer for a natural gradient look or built up for a more intense pink, and can also be used lightly as a coordinating blush.  \n​Formula supports lip smoothness: Contains cocoa butter, shea butter, and flower extracts (such as rose, hibiscus, and camellia) to help maintain lip smoothness and comfort.  \n​Key Active Ingredients:\n​Cocoa Seed Butter and Shea Butter: To help maintain lip smoothness and comfort.  \n​Flower Extracts: Rose Extract, Hibiscus Extract, and Camellia Extract to support hydration and vitality.",
         "ko": ""
       },
       "usage": {
-        "ar": "",
-        "en": "",
+        "ar": "​طريقة الاستخدام:\n​1. ضعي كمية صغيرة من المنتصف نحو الأطراف باستخدام أداة التطبيق المرفقة.  \n​2. ادمجي الأطراف بلطف بأطراف الأصابع لإطلالة متدرجة ناعمة، أو أضيفي طبقتين إلى ثلاث طبقات خفيفة للحصول على لون أكثر وضوحاً.  \n​3. أغلقي العبوة بإحكام بعد الاستخدام. (يُفضل تقشير أو ترطيب الشفاه مسبقاً إذا كانت تعاني من قشور واضحة للحصول على مظهر مخملي أكثر تجانساً).",
+        "en": "How to use:\n1. Apply a small amount from the center outward using the included applicator tool. \n2. Blend the edges gently with your fingertips for a smooth, gradient look, or apply two to three thin layers for a more pronounced color. \n3. Close the container tightly after use. (It is recommended to exfoliate or moisturize the lips beforehand if they have visible flakes for a more uniform, velvety appearance.)",
         "ko": ""
       }
     },
