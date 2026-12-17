@@ -7,7 +7,7 @@
    ========================================================= */
 window.ELF_DATA = {
   "version": 1,
-  "updatedAt": "2026-12-17T09:07:12.857Z",
+  "updatedAt": "2026-12-17T09:09:57.551Z",
   "settings": {
     "storeName": "The Elf Shop",
     "since": 2013,
@@ -2108,13 +2108,17 @@ window.ELF_DATA = {
       "id": "atomy-ep-skinbooster",
       "cat": "skincare",
       "price": 10000,
-      "oldPrice": null,
+      "oldPrice": 13000,
       "tags": [
         "new"
       ],
       "size": "233",
       "hidden": false,
-      "images": [],
+      "images": [
+        "assets/products/atomy-ep-skinbooster-mxrc96em0.jpg",
+        "assets/products/atomy-ep-skinbooster-mxrc96em1.jpg",
+        "assets/products/atomy-ep-skinbooster-mxrc96em2.jpg"
+      ],
       "art": {
         "type": "bottle",
         "c1": "#E8ECFF",
@@ -2127,13 +2131,13 @@ window.ELF_DATA = {
         "ko": ""
       },
       "desc": {
-        "ar": "",
-        "en": "",
+        "ar": "\nجهاز عناية منزلي بالبشرة من ATOMY بتصميم أنيق أبيض مع رأس معدني لامع وأزرار تحكم أمامية، صُمم ليكون إضافة عصرية لروتين العناية اليومية بالبشرة.  \n​أبرز المميزات:\n​تصميم عملي ومريح: هيكل أبيض انسيابي سهل الإمساك في اليد، مع رأس معدني مصقول وأزرار واضحة للتشغيل وتغيير الأوضاع.  \n​مناسب لروتين العناية اليومي: يسهل دمجه مع منتجات العناية بالبشرة المعتادة في المنزل.\n​شكل أنيق للهدايا: مظهر حديث وبسيط يجعله خياراً مناسباً لمحبي أدوات العناية بالبشرة.",
+        "en": "Home skincare device from ATOMY with a sleek white design featuring a shiny metal head and front control buttons, designed to be a modern addition to your daily skincare routine.  \n​Key features:\n​Practical and comfortable design: a streamlined white body that is easy to hold in the hand, with a polished metal head and clear buttons for operation and mode switching.  \n​Suitable for daily skincare routine: easily integrates with your usual home skincare products.\n​Elegant gift shape: a modern and simple appearance makes it a suitable choice for skincare tool enthusiasts.",
         "ko": ""
       },
       "usage": {
-        "ar": "",
-        "en": "",
+        "ar": "​يُستخدم على بشرة مهيأة وفق تعليمات الدليل المرفق مع الجهاز، مع تحريك الرأس بلطف على الوجه وتجنب المناطق الحساسة غير المخصصة.\n​يُنظف رأس الجهاز بعد كل استخدام بقطعة قماش ناعمة وجافة أو مبللة قليلاً",
+        "en": "It is used on prepared skin according to the instructions in the manual attached to the device, with gentle movement of the head on the face and avoiding sensitive areas not intended for use.\nThe device head is cleaned after each use with a soft, dry or slightly damp cloth",
         "ko": ""
       }
     },
