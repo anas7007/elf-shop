@@ -7,7 +7,7 @@
    ========================================================= */
 window.ELF_DATA = {
   "version": 1,
-  "updatedAt": "2026-12-17T09:38:40.543Z",
+  "updatedAt": "2026-12-17T09:40:03.310Z",
   "settings": {
     "storeName": "The Elf Shop",
     "since": 2013,
@@ -496,13 +496,13 @@ window.ELF_DATA = {
         "ko": ""
       },
       "desc": {
-        "ar": "",
-        "en": "",
+        "ar": "إيسنس كوري مبتكر بقوام جيلي (Jelly) منعش وسريع الامتصاص من VT Cosmetics، يجمع بين تقنية PDRN وعوامل تفتيح وتوحيد لون البشرة (Tone-On) لمنح البشرة الباهتة أو المرهقة ترطيباً عميقاً، وامتلاءً صحياً، وإشراقة زجاجية ندية (Glow).\n​أبرز المميزات والفوائد:\n​توحيد وإشراقة اللون (Tone-On): يساعد على تقليل مظهر البهتان ومنح البشرة إشراقة فورية وطبيعية وتدرج لوني متجانس.\n​تجديد ومرونة البشرة: يدعم مكون PDRN نضارة البشرة وحيويتها ويعزز مظهرها الممتلئ والمشدود.\n​قوام جيلي فريد: يتميز بملمس جيلي خفيف يذوب على البشرة فور توزيعه ليمنحها ترطيباً عميقاً وإحساساً بالانتعاش دون ترك طبقة دهنية أو لزجة.\n​تهيئة البشرة للمكياج: يعمل كخطوة مثالية قبل المرطب أو المكياج لمنح البشرة مظهراً ناعماً ومضيئاً (Glass Skin).",
+        "en": "Innovative Korean essence with a refreshing and fast-absorbing jelly texture from VT Cosmetics, combines PDRN technology and brightening and tone-evening factors (Tone-On) to provide deep hydration, healthy plumpness, and a radiant glass-like glow for dull or tired skin.\n​Key features and benefits:\n​Tone-evening and radiance (Tone-On): Helps reduce the appearance of dullness and gives the skin an instant, natural glow and a harmonious color gradient.\n​Skin renewal and elasticity: PDRN component supports skin vitality and liveliness and enhances its plump and taut appearance.\n​Unique jelly texture: Features a light jelly texture that melts into the skin upon application to provide deep hydration and a refreshing feel without leaving a greasy or sticky layer.\n​Prepares the skin for makeup: Acts as an ideal step before moisturizer or makeup to give the skin a smooth and luminous (Glass Skin) appearance.",
         "ko": ""
       },
       "usage": {
-        "ar": "",
-        "en": "",
+        "ar": "​طريقة الاستخدام:\n​1. بعد غسل الوجه وتهيئته بالتونر، ضعي كمية مناسبة من الإيسنس على بشرتك.\n​2. وزعيه بلطف على كامل الوجه والرقبة مع التربيت بأطراف الأصابع لتعزيز الامتصاص.\n​3. تابعي باستخدام المرطب المعتاد (وواقي الشمس خلال النهار).",
+        "en": "​How to use:\n​1. After cleansing and toning your face, apply an appropriate amount of essence to your skin.\n​2. Gently spread it all over your face and neck, patting with your fingertips to enhance absorption.\n​3. Follow up with your usual moisturizer (and sunscreen during the day).",
         "ko": ""
       }
     },
