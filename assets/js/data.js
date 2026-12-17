@@ -7,7 +7,7 @@
    ========================================================= */
 window.ELF_DATA = {
   "version": 1,
-  "updatedAt": "2026-12-17T09:36:53.313Z",
+  "updatedAt": "2026-12-17T09:38:40.543Z",
   "settings": {
     "storeName": "The Elf Shop",
     "since": 2013,
@@ -439,7 +439,7 @@ window.ELF_DATA = {
       "price": 850,
       "oldPrice": null,
       "tags": [
-        "new"
+        "best"
       ],
       "size": "230",
       "hidden": false,
@@ -460,13 +460,13 @@ window.ELF_DATA = {
         "ko": ""
       },
       "desc": {
-        "ar": "",
-        "en": "",
+        "ar": "كريم جسم كوري عالي الترطيب ومخصص لتفتيح وإشراقة البشرة الباهتة. يجمع بين فعالية النياسيناميد (فيتامين B3) وفيتامين C لتقليل التصبغات وتوحيد لون الجسم مع ترطيب عميق يمنح بشرتك نعومة وإشراقة صحية.\n​أبرز المميزات والفوائد:\n​تفتيح وإشراقة مكثفة: يعالج مظهر البشرة الباهتة ويساعد على تفتيح المناطق الداكنة في الجسم وتوحيد لونها.\n​ترطيب عالٍ ومكثف: يوفر ترطيباً قوياً يدوم طويلاً، مما يجعله مثالياً للمناطق الجافة والخشنة مثل الركبتين والكوعين.\n​تنعيم ملمس البشرة: يحسّن من نعومة ومرونة الجلد ليبدو أكثر صحة وحيوية.\n​أبرز المكونات الفعالة:\n​النياسيناميد (Vitamin B3): يساعد على تقليل مظهر التصبغات والبقع الداكنة وتنعيم ملمس البشرة.\n​فيتامين C: يعزز إشراقة البشرة ونضارتها ويدعم توحيد لونها.",
+        "en": "Korean body cream for intense hydration, brightening and illuminating dull skin. Combines the power of niacinamide (Vitamin B3) and Vitamin C to reduce hyperpigmentation and even out skin tone while providing deep hydration for a smooth and healthy glow.\n​Key Features and Benefits:\n​Intense Brightening and Illumination: Treats dull skin appearance and helps brighten dark areas of the body and even out skin tone.\n​High and Concentrated Hydration: Provides strong, long-lasting hydration, making it ideal for dry and rough areas such as the knees and elbows.\n​Skin Texture Improvement: Enhances skin smoothness and elasticity for a healthier and more vibrant appearance.\n​Key Active Ingredients:\n​Niacinamide (Vitamin B3): Helps reduce the appearance of hyperpigmentation and dark spots and smooths skin texture.\n​Vitamin C: Enhances skin radiance and brightness and supports even skin tone.",
         "ko": ""
       },
       "usage": {
-        "ar": "",
-        "en": "",
+        "ar": "​طريقة الاستخدام:\n​1. بعد الاستحمام وتجفيف الجسم بلطف، ضعي كمية مناسبة من الكريم على راحة يدك.\n​2. وزعي الكريم ودلكيه بحركات دائرية على كامل الجسم مع التركيز على المناطق الباهتة أو الجافة (مثل الركبتين والأكواع) حتى يتم امتصاصه بالكامل.\n​3. يُستخدم يومياً أو عند الحاجة للترطيب.",
+        "en": "Usage method:\n1. After showering and gently drying your body, apply an appropriate amount of cream to your palm.\n2. Spread the cream and massage it in circular motions all over your body, focusing on dull or dry areas (such as the knees and elbows) until it is fully absorbed.\n3. Use daily or as needed for moisturizing.",
         "ko": ""
       }
     },
