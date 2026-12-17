@@ -7,7 +7,7 @@
    ========================================================= */
 window.ELF_DATA = {
   "version": 1,
-  "updatedAt": "2026-12-17T12:33:01.103Z",
+  "updatedAt": "2026-12-17T12:34:20.102Z",
   "settings": {
     "storeName": "The Elf Shop",
     "since": 2013,
@@ -3447,7 +3447,7 @@ window.ELF_DATA = {
       "id": "gensing-tea",
       "cat": "kitchen",
       "price": 35,
-      "oldPrice": null,
+      "oldPrice": 50,
       "tags": [
         "new"
       ],
