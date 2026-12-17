@@ -7,7 +7,7 @@
    ========================================================= */
 window.ELF_DATA = {
   "version": 1,
-  "updatedAt": "2026-12-17T09:47:11.650Z",
+  "updatedAt": "2026-12-17T09:48:31.383Z",
   "settings": {
     "storeName": "The Elf Shop",
     "since": 2013,
@@ -690,13 +690,13 @@ window.ELF_DATA = {
         "ko": ""
       },
       "desc": {
-        "ar": "",
-        "en": "",
+        "ar": "كريم كوري ملون خفيف يجمع بين الترطيب ولمسة التغطية الطبيعية الشفافة، ليمنح البشرة توحيداً ناعماً للون وإشراقة ندية صحية (Dewy Glow) دون أن يبدو ثقيلاً مثل كريم الأساس التقليدي.\n​أبرز المميزات والفوائد:\n​تغطية خفيفة ومظهر طبيعي: يوحد لون البشرة بلطف ويضفي إشراقة ناعمة ومشرقة تناسب الإطلالات اليومية السريعة.\n​ترطيب ولمسة ندية (Dewy Glow): يمنح البشرة مظهراً رطباً وصحياً ومرناً طوال اليوم.\n​بديل عملي لكريم الأساس: مناسب لمن تفضل \"اللوك الطبيعي\" (No-Makeup Makeup) دون تكتل أو ثقل.",
+        "en": "Korean tinted moisturizer cream that combines hydration with a natural, sheer coverage touch, giving the skin a smooth, unified tone and a healthy dewy glow without feeling heavy like traditional foundation.\n​Key features and benefits:\n​Light coverage and natural look: gently unifies skin tone and gives a soft, radiant glow suitable for quick everyday looks.\n​Hydration and dewy touch (Dewy Glow): gives the skin a moist, healthy, and flexible appearance all day.\n​Practical alternative to foundation: suitable for those who prefer a \"natural look\" (No-Makeup Makeup) without clumping or heaviness.",
         "ko": ""
       },
       "usage": {
-        "ar": "",
-        "en": "",
+        "ar": "​طريقة الاستخدام:\n​1. بعد روتين العناية الأساسي بالبشرة ووضع واقي الشمس، ضعي كمية مناسبة من الكريم على الوجه.\n​2. وزعيه بلطف بأطراف الأصابع أو بإسفنجة مكياج حتى يندمج بسلاسة مع لون البشرة.\n​تنويه مهم: لا يحتوي هذا المنتج على عامل حماية من الشمس (SPF)، لذا يُنصح بوضع واقي شمس قبله خلال النهار.",
+        "en": "​How to use:\n​1. After your basic skincare routine and applying sunscreen, apply an appropriate amount of cream to the face.\n​2. Gently spread it with your fingertips or a makeup sponge until it blends seamlessly with your skin tone.\n​Important note: This product does not contain a sun protection factor (SPF), so it is recommended to apply sunscreen before it during the day.",
         "ko": ""
       }
     },
