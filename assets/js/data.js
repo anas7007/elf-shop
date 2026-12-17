@@ -7,7 +7,7 @@
    ========================================================= */
 window.ELF_DATA = {
   "version": 1,
-  "updatedAt": "2026-12-17T10:23:34.776Z",
+  "updatedAt": "2026-12-17T10:30:01.178Z",
   "settings": {
     "storeName": "The Elf Shop",
     "since": 2013,
@@ -1257,13 +1257,13 @@ window.ELF_DATA = {
         "ko": ""
       },
       "desc": {
-        "ar": "",
-        "en": "",
+        "ar": "تنت شفاه كوري خفيف بقوام مائي ينساب بسهولة على الشفاه ليمنحها لوناً وردياً ناعماً وهادئاً مستوحى من زهرة الفاوانيا (02 Peony Brew). يتميز بملمس خفيف ومريح دون ثقل أو لزوجة مزعجة، مما يجعله مثالياً للإطلالات اليومية الطبيعية المتدرجة أو الكاملة.  \n​أبرز المميزات والفوائد:\n​درجة 02 Peony Brew الهادئة: لون وردي ناعم وطبيعي يضفي حيوية أنثوية متوازنة ويتناغم بسهولة مع مختلف الإطلالات اليومية.  \n​قوام مائي خفيف ومريح: ينساب بسلاسة على الشفاه دون ملمس ثقيل أو لزج مزعج.  \n​قابلية البناء والتحكم بالدرجة: يمكن وضع طبقة رقيقة لإطلالة ناعمة وشفافة، أو إضافة طبقات إضافية لزيادة عمق اللون ووضوحه.  \n​مثالي للوك المتدرج (Gradient) أو الكامل: يتيح مزج اللون بسهولة من منتصف الشفاه نحو الأطراف أو توزيعه بالكامل.  \n​حجم عملي (4 مل): عبوة صغيرة يسهل حملها في الحقيبة للاستخدام اليومي والتنقل.  \n​أبرز المكونات الفعالة:\n​الجلسرين (Glycerin) والبيوتيلين جليكول (Butylene Glycol): للمساعدة في الحفاظ على ترطيب الشفاه وراحتها.  \n​مكونات مرطبة ومستخلصات نباتية: تساعد على تنعيم ملمس الشفاه ومنحها إحساساً لطيفاً أثناء الاستخدام.",
+        "en": "Korean lip tint with a light, watery texture that glides easily onto the lips to give a soft, calm pink color inspired by the peony flower (02 Peony Brew). It features a light, comfortable feel without any heavy or sticky residue, making it perfect for natural, gradient or full daily looks.  \nKey features and benefits: \n02 Peony Brew shade: A soft, natural pink color that adds balanced feminine vitality and blends easily with various daily looks.  \nLight, comfortable watery texture: Glides smoothly onto the lips without a heavy or sticky feel.  \nBuildable and blendable: Can be applied in a thin layer for a soft, sheer look, or built up for more depth and intensity.  \nIdeal for gradient or full looks: Allows easy blending from the center of the lips outward or full application.  \nPractical size (4 ml): A small, portable bottle for daily use and on-the-go.  \nKey active ingredients: \nGlycerin and Butylene Glycol: To help maintain lip moisture and comfort.  \nMoisturizing components and plant extracts: Help smooth the lip texture and provide a pleasant feeling during use.",
         "ko": ""
       },
       "usage": {
-        "ar": "",
-        "en": "",
+        "ar": "​طريقة الاستخدام:\n​1. أزيلي الفائض من أداة التطبيق على حافة العبوة، ثم ضعي كمية مناسبة على منتصف الشفاه.  \n​2. ادمجي اللون بلطف نحو الأطراف قبل أن يثبت لتحصلي على مظهر متدرج ناعم، أو وزعيه على كامل الشفاه للون أوضح.  \n​3. اتركي الطبقة الأولى لتستقر قليلاً ثم أضيفي طبقة أخرى إذا رغبتِ في لون أعمق، وأغلقي الغطاء بإحكام بعد الاستخدام. (يُفضل ترطيب الشفاه مسبقاً إذا كانت جافة أو بها قشور).",
+        "en": "​How to use:\n​1. Remove excess product from the applicator on the edge of the package, then apply an appropriate amount to the center of the lips.  \n​2. Gently blend the color towards the edges before it sets to achieve a smooth gradient look, or apply it all over the lips for a more intense color.  \n​3. Let the first layer settle a bit, then add another layer if you want a deeper color, and close the lid tightly after use. (It is preferable to moisturize the lips beforehand if they are dry or have flakes).",
         "ko": ""
       }
     },
