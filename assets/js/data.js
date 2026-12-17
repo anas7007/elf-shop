@@ -7,7 +7,7 @@
    ========================================================= */
 window.ELF_DATA = {
   "version": 1,
-  "updatedAt": "2026-12-17T11:54:44.685Z",
+  "updatedAt": "2026-12-17T11:56:11.047Z",
   "settings": {
     "storeName": "The Elf Shop",
     "since": 2013,
@@ -2803,13 +2803,13 @@ window.ELF_DATA = {
         "ko": ""
       },
       "desc": {
-        "ar": "",
-        "en": "",
+        "ar": "ماسك ورقي كوري غني بإيسنس غذاء ملكات النحل (Royal Jelly)، صُمم لترطيب البشرة وتغذيتها ودعم حيويتها ونعومتها خلال 15 إلى 20 دقيقة فقط. خيار مناسب للبشرة الجافة أو المرهقة التي تحتاج إلى تغذية مريحة وملمس أكثر نعومة ونضارة.  \n​أبرز المميزات والفوائد:\n​تغذية وترطيب للبشرة: يساعد على ترطيب البشرة الجافة أو المجهدة ومنحها ملمساً ناعماً ومريحاً.  \n​دعم الحيوية والنضارة: يساهم في تحسين مظهر البشرة الباهتة لتبدو أكثر حيوية وانتعاشاً.  \n​قماش مريح ومشبع بالإيسنس: يلتصق برفق على الوجه ليوزع خلاصة الترطيب بشكل متساوٍ.  \n​مناسب للاستخدام المنتظم: مثالي كخطوة عناية أسبوعية أو عند رغبتكِ في ترطيب البشرة وتجديد راحتها سريعاً.  \n​أبرز المكونات الفعالة:\n​خلاصة غذاء ملكات النحل (Royal Jelly Extract – غالباً 1,000 ppm): للمساعدة في تغذية البشرة وترطيبها ودعم مرونتها وحيويتها.  \n​مكونات مرطبة ومهدئة: مثل الجلسرين ومستخلصات نباتية مرطبة حسب التركيبة لدعم رطوبة البشرة ونعومتها",
+        "en": "Korean sheet mask rich in royal jelly essence, designed to hydrate, nourish, revitalize and soften the skin in just 15 to 20 minutes. Suitable for dry or tired skin that needs comforting nourishment and a smoother, fresher feel.  \n​Key features and benefits:\n​Nourishing and hydrating: Helps hydrate dry or tired skin and gives it a soft, comfortable feel.  \n​Revitalizing and brightening: Contributes to improving the appearance of dull skin to make it look more lively and refreshed.  \n​Comfortable cloth soaked in essence: Gently adheres to the face to evenly distribute the hydrating essence.  \n​Suitable for regular use: Ideal as a weekly skincare step or whenever you want to quickly hydrate and refresh your skin.  \n​Key active ingredients:\n​Royal jelly extract (often 1,000 ppm): To help nourish, hydrate and support the elasticity and vitality of the skin.  \n​Hydrating and soothing ingredients: Such as glycerin and hydrating plant extracts according to the formula to support skin hydration and softness.",
         "ko": ""
       },
       "usage": {
-        "ar": "",
-        "en": "",
+        "ar": "​طريقة الاستخدام:\n​1. نظّفي وجهكِ جيداً وجهّزي البشرة بالتونر.  \n​2. أخرجي الماسك من الكيس ووزعيه بالتساوي على الوجه مع تجنب منطقة العينين والفم.  \n​3. اتركيه لمدة 15 إلى 20 دقيقة ثم أزيليه برفق.  \n​4. ربّتي بأطراف الأصابع على ما تبقى من الإيسنس حتى تمتصه البشرة، وأكملي بمرطبكِ المعتاد (دون الحاجة لشطفه في العادة).\n(تنبيه: للاستخدام الخارجي ولمرة واحدة فقط؛ يُفضل إجراء اختبار حساسية مسبقاً، خاصة لمن لديهم حساسية تجاه منتجات النحل أو العطور، وتجنب وضعه على البشرة المتهيجة أو المجروحة).",
+        "en": "Usage:\n1. Cleanse your face thoroughly and prepare your skin with toner.\n2. Remove the mask from the packet and apply it evenly on your face, avoiding the eye and mouth areas.\n3. Leave it on for 15 to 20 minutes, then gently remove it.\n4. Pat the remaining essence with your fingertips until the skin absorbs it, and finish with your usual moisturizer (no need to rinse it off usually).\n(Warning: For external use only, one-time use; it is preferable to conduct a patch test beforehand, especially for those with allergies to bee products or fragrances, and avoid applying it to irritated or wounded skin).",
         "ko": ""
       }
     },
