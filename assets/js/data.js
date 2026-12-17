@@ -7,7 +7,7 @@
    ========================================================= */
 window.ELF_DATA = {
   "version": 1,
-  "updatedAt": "2026-12-17T09:03:50.010Z",
+  "updatedAt": "2026-12-17T09:05:47.442Z",
   "settings": {
     "storeName": "The Elf Shop",
     "since": 2013,
@@ -2040,11 +2040,9 @@ window.ELF_DATA = {
       "cat": "skincare",
       "price": 850,
       "oldPrice": null,
-      "tags": [
-        "new"
-      ],
+      "tags": [],
       "size": "245",
-      "hidden": false,
+      "hidden": true,
       "images": [],
       "art": {
         "type": "bottle",
