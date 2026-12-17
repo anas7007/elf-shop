@@ -7,7 +7,7 @@
    ========================================================= */
 window.ELF_DATA = {
   "version": 1,
-  "updatedAt": "2026-12-17T11:57:44.718Z",
+  "updatedAt": "2026-12-17T11:59:13.965Z",
   "settings": {
     "storeName": "The Elf Shop",
     "since": 2013,
@@ -2875,13 +2875,13 @@ window.ELF_DATA = {
         "ko": ""
       },
       "desc": {
-        "ar": "",
-        "en": "",
+        "ar": "ماسك ورقي كوري غني بإيسنس خلاصة الحلزون (Snail Secretion Filtrate)، صُمم لترطيب البشرة بعمق ودعم مرونتها ونعومتها ومنحها مظهراً أكثر حيوية وراحة خلال 15 إلى 20 دقيقة فقط. خيار عملي ومناسب للبشرة الجافة أو المجهدة أو التي تحتاج إلى ترطيب وتنعيم ملمسها بشكل منتظم.  \n​أبرز المميزات والفوائد:\n​ترطيب عميق ودعم للنعومة: يساعد على مد البشرة بالترطيب وتنعيم ملمسها لتبدو أكثر ليونة وراحة.  \n​دعم مظهر المرونة: يساهم في تحسين مظهر مرونة الجلد وتقليل مظهر الجفاف أو الخطوط السطحية الناتجة عن الجفاف.  \n​قماش مريح ومشبع بالإيسنس: يلتصق برفق على الوجه ليوزع الإيسنس المرطب بشكل متساوٍ خلال فترة الاستخدام.  \n​مناسب لمختلف أنواع البشرة: سهل الدمج في الروتين الأسبوعي أو اليومي حسب حاجة البشرة للترطيب والانتعاش.  \n​أبرز المكونات الفعالة:\n​خلاصة إفرازات الحلزون (Snail Secretion Filtrate): لدعم ترطيب البشرة وتحسين مظهر مرونتها ونعومتها.  \n​مكونات مرطبة ومغذية: مثل هيالورونات الصوديوم (Sodium Hyaluronate)، الجلسرين (Glycerin)، ومستخلصات نباتية داعمة للترطيب والتلطيف (مثل مستخلص الألوفيرا أو مستخلصات نباتية حسب التركيبة).",
+        "en": "Korean Deep Hydrating Sheet Mask with Snail Essence Filtrate, designed to deeply hydrate and support skin elasticity and smoothness, giving a more vibrant and comfortable appearance in just 15 to 20 minutes. A practical and suitable option for dry, tired, or dehydrated skin that needs regular hydration and smoothing.  \n​Key Features and Benefits:\n​Deep Hydration and Smoothness: helps to lock in moisture and smooth out skin texture to look softer and more comfortable.  \n​Elasticity Support: contributes to improving skin elasticity and reducing the appearance of dryness or fine lines caused by dryness.  \n​Comfortable and Absorbent Essence Fabric: gently adheres to the face to evenly distribute the hydrating essence during use.  \n​Suitable for Various Skin Types: easy to incorporate into your weekly or daily routine according to your skin's hydration and revitalization needs.  \n​Key Active Ingredients:\n​Snail Essence Filtrate: supports skin hydration and improves the appearance of elasticity and smoothness.  \n​Moisturizing and Nourishing Ingredients: such as Sodium Hyaluronate, Glycerin, and plant extracts that support hydration and soothing (like Aloe Vera extract or other plant extracts depending on the formulation).",
         "ko": ""
       },
       "usage": {
-        "ar": "",
-        "en": "",
+        "ar": "​طريقة الاستخدام:\n​1. نظّفي وجهكِ جيداً وجهّزي البشرة بالتونر.  \n​2. أخرجي الماسك من الكيس ووزعيه بالتساوي على الوجه مع تجنب منطقة العينين والفم.  \n​3. اتركيه لمدة 15 إلى 20 دقيقة ثم أزيليه برفق.  \n​4. ربّتي بأطراف الأصابع على ما تبقى من الإيسنس حتى تمتصه البشرة، وأكملي بمرطبكِ المعتاد (دون الحاجة لشطفه في العادة).\n(تنبيه: للاستخدام الخارجي ولمرة واحدة فقط؛ يُفضل إجراء اختبار حساسية مسبقاً وتجنب وضعه على البشرة المتهيجة أو المجروحة).",
+        "en": "Usage method:\n1. Cleanse your face thoroughly and prepare your skin with toner.\n2. Remove the mask from the packet and apply it evenly to your face, avoiding the eye and mouth areas.\n3. Leave it on for 15 to 20 minutes, then gently remove it.\n4. Pat the remaining essence with your fingertips until your skin absorbs it, and finish with your usual moisturizer (usually no need to rinse off).\n(Warning: For external use only and single use; it is preferable to conduct a prior sensitivity test and avoid applying it to irritated or wounded skin).",
         "ko": ""
       }
     },
