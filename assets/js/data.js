@@ -7,7 +7,7 @@
    ========================================================= */
 window.ELF_DATA = {
   "version": 1,
-  "updatedAt": "2026-12-17T12:09:36.293Z",
+  "updatedAt": "2026-12-17T12:10:58.241Z",
   "settings": {
     "storeName": "The Elf Shop",
     "since": 2013,
@@ -3106,7 +3106,7 @@ window.ELF_DATA = {
       "id": "maxim-coffe",
       "cat": "kitchen",
       "price": 25,
-      "oldPrice": null,
+      "oldPrice": 35,
       "tags": [
         "best"
       ],
