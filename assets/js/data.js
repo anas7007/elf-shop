@@ -7,7 +7,7 @@
    ========================================================= */
 window.ELF_DATA = {
   "version": 1,
-  "updatedAt": "2026-12-17T10:55:02.347Z",
+  "updatedAt": "2026-12-17T10:56:43.953Z",
   "settings": {
     "storeName": "The Elf Shop",
     "since": 2013,
@@ -1555,13 +1555,13 @@ window.ELF_DATA = {
         "ko": ""
       },
       "desc": {
-        "ar": "",
-        "en": "",
+        "ar": "ماسك ليلي كوري غني يُترك على البشرة طوال الليل، صُمم لدعم مرونة الجلد وتحسين ملمسه وتقليل مظهر الخطوط الدقيقة أثناء النوم لتستيقظي ببشرة ناعمة ومرتاحة. يجمع بين الريتينول الليبوزومي ذي الإطلاق التدريجي اللطيف وكبسولات الباكوتشيول والسيراميد التي تذوب عند التلامس مع البشرة.  \n​أبرز المميزات والفوائد:\n​عناية ليلية لشد البشرة والمرونة: يدعم مرونة البشرة ويحسن مظهر الملمس غير المتجانس والخطوط الدقيقة مع الاستخدام المنتظم.  \n​ريتينول لطيف بتقنية الليبوزوم: يساعد على إطلاق الريتينول تدريجياً وبشكل متوازن، مما يجعله خياراً مناسباً لمن يبدأون باستخدام الريتينول أو أصحاب البشرة الحساسة عند إدخاله تدريجياً.  \n​كبسولات الباكوتشيول والسيراميد: تذوب برفق على البشرة لدعم الترطيب وحاجز البشرة وتمنح ملمساً ناعماً ومغذياً في الصباح.  \n​مناسب للعديد من أنواع البشرة: تركيبة مختبرة جلدياً وغير مسببة لانسداد المسام (Non-comedogenic)، ومناسبة للبشرة الجافة والعادية والمختلطة وحتى المعرضة للحبوب عند استخدامها باعتدال.  \n​أبرز المكونات الفعالة:\n​الريتينول الليبوزومي (Liposomal Retinol): لدعم تجديد مظهر البشرة وتحسين ملمسها ومرونتها بلطف.  \n​الباكوتشيول (Bakuchiol) والسيراميد NP: لدعم نعومة البشرة ومرونتها وحماية حاجز الرطوبة.  \n​النياسيناميد (Niacinamide) والبانثينول (Panthenol) والسكوالان (Squalane): لترطيب البشرة وتهدئتها وتعزيز إشراقتها وحاجزها الواقي.  \n​حمض الهيالورونيك (Hyaluronic Acid) والألانتوين (Allantoin) والببتيدات: لترطيب إضافي ودعم نعومة الجلد.",
+        "en": "Korean night mask rich in active ingredients to be left on the skin overnight, designed to support skin elasticity, improve texture and reduce the appearance of fine lines while you sleep to wake up with soft and comfortable skin. Combines gentle liposomal retinol with gradual release, bakuchiol capsules and ceramides that melt on contact with the skin.  \n​Key features and benefits:\n​Night care for firmness and elasticity: Supports skin elasticity and improves the appearance of uneven texture and fine lines with regular use.  \n​Gentle retinol with liposome technology: Helps release retinol gradually and evenly, making it a suitable choice for those new to retinol or with sensitive skin when introduced gradually.  \n​Bakuchiol capsules and ceramides: Gently melt on the skin to support hydration and the skin barrier, providing a smooth and nourishing feel in the morning.  \n​Suitable for many skin types: Dermatologically tested and non-comedogenic formula, suitable for dry, normal, combination and even acne-prone skin when used in moderation.  \n​Key active ingredients:\n​Liposomal retinol (Liposomal Retinol): To support the renewal of the skin's appearance and improve its texture and elasticity gently.  \n​Bakuchiol (Bakuchiol) and Ceramide NP: To support skin smoothness and elasticity and protect the moisture barrier.  \n​Niacinamide (Niacinamide), Panthenol (Panthenol) and Squalane (Squalane): To hydrate, soothe and enhance the skin's radiance and protective barrier.  \n​Hyaluronic Acid (Hyaluronic Acid), Allantoin (Allantoin) and Peptides: For additional hydration and support for skin smoothness.",
         "ko": ""
       },
       "usage": {
-        "ar": "",
-        "en": "",
+        "ar": "​طريقة الاستخدام:\n​1. في الخطوة الأخيرة من روتين العناية المسائي (بعد الغسول والتونر والسيروم/المرطب)، خذي كمية مناسبة باستخدام الملعقة المرفقة.  \n​2. وزعي طبقة متساوية (أو رقيقة في البداية) على كامل الوجه مع تجنب منطقة العينين.  \n​3. اتركيه طوال الليل ثم اشطفيه في الصباح بالماء الفاتر (أو بغسول لطيف للبشرة الدهنية).  \n​تنبيه مهم: يُنصح بإجراء اختبار حساسية (Patch Test) أولاً، والبدء بمرتين إلى ثلاث ليالٍ أسبوعياً ثم زيادة التكرار تدريجياً حسب تقبل البشرة. تجنبي دمجه في نفس الروتين مع المقشرات القوية أو الأحماض المقشرة، واحرصي على وضع واقي شمس كل صباح",
+        "en": "​How to use:\n​1. In the final step of your nighttime skincare routine (after cleansing, toner, and serum/moisturizer), take an appropriate amount using the provided spoon.  \n​2. Apply an even layer (or thin layer initially) all over the face, avoiding the eye area.  \n​3. Leave it on overnight, then rinse off in the morning with lukewarm water (or a gentle cleanser for oily skin).  \n​Important note: It is recommended to perform a patch test first, starting with 2-3 times a week, then gradually increasing the frequency according to skin tolerance. Avoid using it in the same routine with strong exfoliants or chemical exfoliants, and make sure to apply sunscreen every morning.",
         "ko": ""
       }
     },
