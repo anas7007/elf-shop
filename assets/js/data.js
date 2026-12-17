@@ -7,7 +7,7 @@
    ========================================================= */
 window.ELF_DATA = {
   "version": 1,
-  "updatedAt": "2026-12-17T12:31:12.355Z",
+  "updatedAt": "2026-12-17T12:33:01.103Z",
   "settings": {
     "storeName": "The Elf Shop",
     "since": 2013,
@@ -3407,7 +3407,7 @@ window.ELF_DATA = {
       "id": "kim-nori",
       "cat": "kitchen",
       "price": 60,
-      "oldPrice": null,
+      "oldPrice": 80,
       "tags": [
         "best"
       ],
