@@ -7,7 +7,7 @@
    ========================================================= */
 window.ELF_DATA = {
   "version": 1,
-  "updatedAt": "2026-12-17T09:40:03.310Z",
+  "updatedAt": "2026-12-17T09:41:57.373Z",
   "settings": {
     "storeName": "The Elf Shop",
     "since": 2013,
@@ -533,13 +533,13 @@ window.ELF_DATA = {
         "ko": ""
       },
       "desc": {
-        "ar": "",
-        "en": "",
+        "ar": "كريم كوري مرطب ومفتح بقوام ناعم وخفيف، يجمع بين فعالية فيتامين C والنياسيناميد مع نسبة لطيفة من الريتينول لمنح البشرة الباهتة إشراقة صحية، وتوحيد لونها، وتقليل مظهر البقع الداكنة والخطوط الدقيقة مع ترطيب يدوم دون لزوجة.\n​أبرز المميزات والفوائد:\n​تفتيح وتوحيد لون البشرة: يساعد على تقليل البهتان والتصبغات السطحية وآثار البقع الداكنة لمنح البشرة صفاءً ونضارة.\n​دعم المرونة ومقاومة علامات التقدم: يحتوي على نسبة لطيفة من الريتينول ومضادات الأكسدة لتحسين ملمس البشرة وتقليل مظهر الخطوط الدقيقة.\n​ترطيب خفيف وغير لزج: يتميز بقوام كريمي مرن (Bouncy) سريع الامتصاص لا يترك أثراً دهنياً، مما يجعله مناسباً للروتين اليومي صباحاً ومساءً وتحت المكياج.\n​لطيف ومتوازن: مدعوم بمكونات مرطبة ومهدئة لدعم حاجز البشرة والحفاظ على نعومتها.\n​أبرز المكونات الفعالة:\n​فيتامين C (Ascorbic Acid) والنياسيناميد (Vitamin B3): لتفتيح البشرة وتوحيد اللون ودعم الحاجز الواقي.\n​الريتينول (Retinol): لتحسين ملمس البشرة ودعم مرونتها ونضارتها.\n​الجلسرين والبانثينول وحمض الهيالورونيك (Sodium Hyaluronate): للترطيب العميق والحفاظ على ليونة الجلد.\n​خلاصات مهدئة (السنتيلا أسياتيكا، الشاي الأخضر، والألانتوين): لتهدئة البشرة وحمايتها",
+        "en": "Korean moisturizing and brightening cream with a light and smooth texture, combines the effectiveness of Vitamin C and Niacinamide with a gentle percentage of Retinol to give dull skin a healthy glow, even out its color, and reduce the appearance of dark spots and fine lines with long-lasting hydration without stickiness.\n\nKey Features and Benefits:\n\nBrightening and evening out skin tone: Helps reduce dullness, surface pigmentation, and the appearance of dark spots to give the skin clarity and radiance.\n\nSupporting elasticity and resisting signs of aging: Contains a gentle percentage of Retinol and antioxidants to improve the skin's texture and reduce the appearance of fine lines.\n\nLight and non-greasy hydration: Features a bouncy, fast-absorbing creamy texture that leaves no oily residue, making it suitable for daily morning and evening routines and under makeup.\n\nGentle and balanced: Supported by hydrating and soothing ingredients to support the skin barrier and maintain its softness.\n\nKey Active Ingredients:\n\nVitamin C (Ascorbic Acid) and Niacinamide (Vitamin B3): For brightening the skin, evening out the tone, and supporting the protective barrier.\n\nRetinol: To improve the skin's texture and support its elasticity and radiance.\n\nGlycerin, Panthenol, and Hyaluronic Acid (Sodium Hyaluronate): For deep hydration and maintaining the skin's suppleness.\n\nSoothing extracts (Centella Asiatica, green tea, and allantoin): To soothe and protect the skin.",
         "ko": ""
       },
       "usage": {
-        "ar": "",
-        "en": "",
+        "ar": "​طريقة الاستخدام:\n​1. في خطوة الكريم (بعد التونر والسيروم)، ضعي كمية مناسبة من الكريم على الوجه والرقبة.\n​2. وزعيه بلطف بحركات دائرية لأعلى وربّتي بأطراف الأصابع حتى يتم امتصاصه بالكامل.\n​يُستخدم صباحاً ومساءً (يُنصح بإدخاله تدريجياً للبشرة الحساسة أو غير المعتادة على فيتامين C والريتينول، مع ضرورة استخدام واقي شمس خلال النهار).",
+        "en": "​How to use:\n​1. In the cream step (after toner and serum), apply an appropriate amount of cream to the face and neck.\n​2. Gently spread it in circular motions upwards and pat with your fingertips until it is fully absorbed.\n​Use morning and evening (it is recommended to gradually introduce it to sensitive or skin not used to vitamin C and retinol, with the necessity of using sunscreen during the day).",
         "ko": ""
       }
     },
