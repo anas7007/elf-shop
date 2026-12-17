@@ -7,7 +7,7 @@
    ========================================================= */
 window.ELF_DATA = {
   "version": 1,
-  "updatedAt": "2026-12-17T12:00:37.355Z",
+  "updatedAt": "2026-12-17T12:02:05.350Z",
   "settings": {
     "storeName": "The Elf Shop",
     "since": 2013,
@@ -2947,13 +2947,13 @@ window.ELF_DATA = {
         "ko": ""
       },
       "desc": {
-        "ar": "",
-        "en": "",
+        "ar": "ماسك ورقي كوري غني بإيسنس خلاصة الأرز (Rice Extract)، صُمم لترطيب البشرة وتنعيم ملمسها ودعم نضارتها وإشراقتها خلال 15 إلى 20 دقيقة فقط. خيار مناسب للبشرة الباهتة أو الجافة أو ذات الملمس غير المتجانس التي تحتاج إلى ترطيب مريح وانتعاش سريع.\n​أبرز المميزات والفوائد:\n​دعم النضارة وتنعيم الملمس: يساعد على تحسين مظهر البشرة الباهتة ومنحها ملمساً أكثر نعومة وليونة.\n​ترطيب مريح ومتوازن: يمد البشرة بالترطيب للمساعدة في تقليل مظهر الجفاف أو الخشونة السطحية.\n​قماش مريح ومشبع بالإيسنس: يلتصق برفق على الوجه ليوزع خلاصة الترطيب بشكل متساوٍ.\n​مناسب لمعظم أنواع البشرة: سهل الدمج في الروتين الأسبوعي أو قبل المناسبات لمنح البشرة مظهراً منتعشاً ومرتاحاً.\n​أبرز المكونات الفعالة:\n​خلاصة الأرز (Oryza Sativa / Rice Extract): للمساعدة في ترطيب البشرة وتنعيم ملمسها ودعم نضارتها وحيويتها.\n​مكونات مرطبة ومهدئة: مثل الجلسرين (Glycerin)، هيالورونات الصوديوم (Sodium Hyaluronate)، الألانتوين (Allantoin)، ومستخلصات نباتية داعمة للترطيب والتلطيف حسب التركيبة.",
+        "en": "Korean sheet mask rich in rice extract essence, designed to hydrate the skin, smooth its texture, and support its radiance and glow in just 15 to 20 minutes. Suitable for dull, dry, or uneven skin that needs soothing hydration and quick refreshment.\n​Key features and benefits:\n​Supports radiance and smoothness: Helps improve the appearance of dull skin and gives it a softer, more supple texture.\n​Comfortable and balanced hydration: Provides the skin with hydration to help reduce the appearance of dryness or surface roughness.\n​Comfortable cloth soaked in essence: Gently adheres to the face to evenly distribute hydrating essence.\n​Suitable for most skin types: Easy to incorporate into your weekly routine or before events to give the skin a refreshed and relaxed appearance.\n​Key active ingredients:\n​Rice extract (Oryza Sativa / Rice Extract): To help hydrate the skin, smooth its texture, and support its radiance and vitality.\n​Hydrating and soothing ingredients: Such as glycerin (Glycerin), sodium hyaluronate (Sodium Hyaluronate), allantoin (Allantoin), and supportive plant extracts for hydration and softening according to the formula.",
         "ko": ""
       },
       "usage": {
-        "ar": "",
-        "en": "",
+        "ar": "​طريقة الاستخدام:\n​1. نظّفي وجهكِ جيداً وجهّزي البشرة بالتونر.\n​2. أخرجي الماسك من الكيس ووزعيه بالتساوي على الوجه مع تجنب منطقة العينين والفم.\n​3. اتركيه لمدة 15 إلى 20 دقيقة ثم أزيليه برفق.\n​4. ربّتي بأطراف الأصابع على ما تبقى من الإيسنس حتى تمتصه البشرة، وأكملي بمرطبكِ المعتاد (دون الحاجة لشطفه في العادة).\n(تنبيه: للاستخدام الخارجي ولمرة واحدة فقط؛ يُفضل إجراء اختبار حساسية مسبقاً وتجنب وضعه على البشرة المتهيجة أو المجروحة).",
+        "en": "​How to use:\n​1. Cleanse your face thoroughly and prepare your skin with toner.\n​2. Remove the mask from the packet and apply it evenly on your face, avoiding the eye and mouth areas.\n​3. Leave it on for 15 to 20 minutes then gently remove.\n​4. Pat in the remaining essence with your fingertips until absorbed by the skin, and finish with your usual moisturizer (no need to rinse it off usually).\n(Warning: For external use only and single use; it is preferable to conduct a patch test beforehand and avoid applying it on irritated or wounded skin).",
         "ko": ""
       }
     },
