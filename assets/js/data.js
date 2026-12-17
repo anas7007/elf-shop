@@ -7,7 +7,7 @@
    ========================================================= */
 window.ELF_DATA = {
   "version": 1,
-  "updatedAt": "2026-12-17T12:04:42.062Z",
+  "updatedAt": "2026-12-17T12:05:55.908Z",
   "settings": {
     "storeName": "The Elf Shop",
     "since": 2013,
@@ -3055,13 +3055,13 @@ window.ELF_DATA = {
         "ko": ""
       },
       "desc": {
-        "ar": "",
-        "en": "",
+        "ar": "ماسك ورقي كوري غني بإيسنس خلاصة الأعشاب البحرية (Seaweed Extract)، صُمم لترطيب البشرة وتلطيفها ومنحها إحساساً بالانتعاش والراحة خلال 15 إلى 20 دقيقة فقط. خيار مناسب للبشرة الجافة أو المجهدة أو الباهتة التي تحتاج إلى ترطيب مريح وانتعاش سريع.\n​أبرز المميزات والفوائد:\n​ترطيب مريح وانتعاش للبشرة: يساعد على تزويد البشرة بالترطيب وتلطيف مظهر الجفاف أو الإجهاد لتبدو أكثر نعومة وحيوية.\n​إحساس لطيف ومرن: يمنح البشرة لمسة ترطيب مريحة دون ثقل أو لزوجة مزعجة.\n​قماش مريح ومشبع بالإيسنس: يلتصق برفق على الوجه ليوزع الخلاصة المرطبة بشكل متساوٍ.\n​مناسب للاستخدام المنتظم: سهل الدمج في الروتين الأسبوعي أو عند رغبتكِ في منح البشرة انتعاشاً سريعاً ومريحاً.\n​أبرز المكونات الفعالة:\n​خلاصة الأعشاب البحرية (Seaweed Extract / Marine Extracts حسب التركيبة): لدعم ترطيب البشرة وتلطيفها ومنحها إحساساً بالانتعاش والمرونة.\n​مكونات مرطبة ومهدئة: مثل الجلسرين (Glycerin)، هيالورونات الصوديوم (Sodium Hyaluronate)، الألانتوين (Allantoin)، ومستخلصات نباتية داعمة للترطيب والتوازن حسب التركيبة.",
+        "en": "Korean sheet mask rich in essence of seaweed extract, designed to hydrate and soothe the skin and give it a refreshing and relaxing feeling in just 15 to 20 minutes. Suitable for dry, tired or dull skin that needs comfortable hydration and quick refreshment.\n​Key features and benefits:\n​Comfortable hydration and skin refreshment: helps to provide the skin with hydration and soften the appearance of dryness or fatigue to look smoother and more lively.\n​Soft and supple feeling: gives the skin a comfortable moisturizing touch without heavy or annoying stickiness.\n​Comfortable cloth soaked in essence: gently adheres to the face to evenly distribute the moisturizing extract.\n​Suitable for regular use: easy to incorporate into the weekly routine or when you want to give the skin a quick and comfortable refreshment.\n​Key active ingredients:\n​Seaweed extract (Seaweed Extract / Marine Extracts depending on the formula): to support skin hydration, softening and giving it a feeling of refreshment and suppleness.\n​Hydrating and soothing ingredients: such as glycerin (Glycerin), sodium hyaluronate (Sodium Hyaluronate), allantoin (Allantoin), and plant extracts that support hydration and balance depending on the formula.",
         "ko": ""
       },
       "usage": {
-        "ar": "",
-        "en": "",
+        "ar": "​طريقة الاستخدام:\n​1. نظّفي وجهكِ جيداً وجهّزي البشرة بالتونر.\n​2. أخرجي الماسك من الكيس ووزعيه بالتساوي على الوجه مع تجنب منطقة العينين والفم.\n​3. اتركيه لمدة 15 إلى 20 دقيقة ثم أزيليه برفق.\n​4. ربّتي بأطراف الأصابع على ما تبقى من الإيسنس حتى تمتصه البشرة، وأكملي بمرطبكِ المعتاد (دون الحاجة لشطفه في العادة).\n(تنبيه: للاستخدام الخارجي ولمرة واحدة فقط؛ يُفضل إجراء اختبار حساسية مسبقاً وتجنب وضعه على البشرة المتهيجة أو المجروحة).",
+        "en": "​How to use:\n​1. Cleanse your face thoroughly and prepare your skin with toner.\n​2. Remove the mask from the packet and apply it evenly to your face, avoiding the eye and mouth areas.\n​3. Leave it on for 15 to 20 minutes, then gently remove.\n​4. Pat the remaining essence into your skin with your fingertips until absorbed, and finish with your usual moisturizer (usually no need to rinse off).\n(Warning: For external use only and single use; it is preferable to conduct a patch test beforehand and avoid applying it to irritated or wounded skin).",
         "ko": ""
       }
     },
