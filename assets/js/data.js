@@ -7,7 +7,7 @@
    ========================================================= */
 window.ELF_DATA = {
   "version": 1,
-  "updatedAt": "2026-12-17T12:22:21.362Z",
+  "updatedAt": "2026-12-17T12:23:29.660Z",
   "settings": {
     "storeName": "The Elf Shop",
     "since": 2013,
@@ -3256,7 +3256,7 @@ window.ELF_DATA = {
       "id": "wooden-chopstisks",
       "cat": "kitchen",
       "price": 60,
-      "oldPrice": null,
+      "oldPrice": 100,
       "tags": [
         "best"
       ],
