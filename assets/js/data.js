@@ -7,7 +7,7 @@
    ========================================================= */
 window.ELF_DATA = {
   "version": 1,
-  "updatedAt": "2026-12-17T11:53:15.204Z",
+  "updatedAt": "2026-12-17T11:54:44.685Z",
   "settings": {
     "storeName": "The Elf Shop",
     "since": 2013,
@@ -2767,13 +2767,13 @@ window.ELF_DATA = {
         "ko": ""
       },
       "desc": {
-        "ar": "",
-        "en": "",
+        "ar": "ماسك ورقي كوري غني بإيسنس خلاصة البطاطس (Potato Extract)، صُمم لتهدئة البشرة وتلطيفها وترطيبها ومنحها مظهراً أكثر راحة وانتعاشاً خلال 15 إلى 20 دقيقة فقط. خيار لطيف ومناسب لتلطيف البشرة الجافة أو المجهدة أو التي تحتاج إلى جرعة ترطيب سريعة.\n​أبرز المميزات والفوائد:\n​تلطيف وترطيب البشرة: يساعد على تهدئة مظهر الجفاف أو الإجهاد ويدعم ترطيب البشرة لتبدو أكثر نعومة ومرونة.\n​إحساس مريح ومنعش: يمنح البشرة لمسة مهدئة ومريحة دون ثقل أو لزوجة مزعجة.\n​قماش مريح ومشبع بالإيسنس: يلتصق برفق على الوجه لتوزيع الخلاصة المرطبة بشكل متساوٍ.\n​مناسب لمعظم أنواع البشرة: مثالي كخطوة عناية أسبوعية أو عند رغبتكِ في تلطيف البشرة وتجديد نضارتها سريعاً.\n​أبرز المكونات الفعالة:\n​خلاصة البطاطس (Solanum Tuberosum / Potato Extract): للمساعدة في تلطيف البشرة ودعم ترطيبها ونعومتها.\n​مكونات مرطبة ومهدئة: مثل الجلسرين (Glycerin)، البانثينول (Panthenol)، الألانتوين (Allantoin)، ومستخلصات نباتية داعمة للترطيب والتوازن حسب التركيبة.",
+        "en": "Korean sheet mask rich in essence with potato extract, designed to soothe, soften and hydrate the skin, giving it a more comfortable and refreshed appearance in just 15 to 20 minutes. A gentle option suitable for softening dry, tired or skin in need of a quick hydration boost.\n​Key features and benefits:\n​Softening and hydrating: Helps soothe the appearance of dryness or fatigue and supports skin hydration to appear smoother and more supple.\n​Comfortable and refreshing feeling: Gives the skin a soothing and comfortable touch without heavy or annoying stickiness.\n​Comfortable cloth soaked in essence: Gently adheres to the face to evenly distribute the hydrating extract.\n​Suitable for most skin types: Ideal as a weekly care step or when you want to quickly soften and renew the skin's radiance.\n​Key active ingredients:\n​Potato extract (Solanum Tuberosum / Potato Extract): To help soften the skin and support its hydration and smoothness.\n​Hydrating and soothing ingredients: Such as glycerin (Glycerin), panthenol (Panthenol), allantoin (Allantoin), and plant extracts that support hydration and balance according to the formula.",
         "ko": ""
       },
       "usage": {
-        "ar": "",
-        "en": "",
+        "ar": "​طريقة الاستخدام:\n​1. نظّفي وجهكِ جيداً وجهّزي البشرة بالتونر.\n​2. أخرجي الماسك من الكيس ووزعيه بالتساوي على الوجه مع تجنب منطقة العينين والفم.\n​3. اتركيه لمدة 15 إلى 20 دقيقة ثم أزيليه برفق.\n​4. ربّتي بأطراف الأصابع على ما تبقى من الإيسنس حتى تمتصه البشرة، وأكملي بمرطبكِ المعتاد (دون الحاجة لشطفه في العادة).\n(تنبيه: للاستخدام الخارجي ولمرة واحدة فقط؛ يُفضل إجراء اختبار حساسية مسبقاً وتجنب وضعه على البشرة المتهيجة أو المجروحة).",
+        "en": "​How to use:\n​1. Cleanse your face thoroughly and prepare your skin with toner.\n​2. Remove the mask from the packet and apply it evenly to your face, avoiding the eye and mouth areas.\n​3. Leave it on for 15 to 20 minutes, then gently remove.\n​4. Pat in the remaining essence with your fingertips until absorbed, and finish with your usual moisturizer (no need to rinse it off usually).\n(Warning: For external use only and single use; it is preferable to conduct a patch test beforehand and avoid applying it to irritated or wounded skin).",
         "ko": ""
       }
     },
