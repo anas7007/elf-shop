@@ -7,7 +7,7 @@
    ========================================================= */
 window.ELF_DATA = {
   "version": 1,
-  "updatedAt": "2026-12-17T09:56:11.748Z",
+  "updatedAt": "2026-12-17T09:58:08.062Z",
   "settings": {
     "storeName": "The Elf Shop",
     "since": 2013,
@@ -881,13 +881,13 @@ window.ELF_DATA = {
         "ko": ""
       },
       "desc": {
-        "ar": "",
-        "en": "",
+        "ar": "أمبول كوري معزز (First-Step Booster) بتقنية الإبر المجهرية الدقيقة (Hydrolyzed Sponge – 4,750 ppm) ومستخلصات نباتية مغذية. صُمم ليُستخدم كخطوة أولى لتعزيز امتصاص السيرومات والمرطبات التالية، وتجديد ملمس البشرة، والعناية بالمسام والمرونة، ويأتي بتصميم مبتكر بأداة توزيع تشبه السرنجة للحفاظ على دقة الجرعة ونقاء المنتج.\n​أبرز المميزات والفوائد:\n​تعزيز الامتصاص (Booster Effect): يساعد على تهيئة البشرة وتمكين السيرومات والكريمات التالية من التغلغل بفعالية أعلى.\n​تقنية السبكيولز الدقيقة (4,750 ppm): يحتوي على إبر إسفنجية مجهرية طبيعية تساعد في تقشير خلايا الجلد الميتة بلطف، وتنشيط تجديد البشرة، وتحسين ملمسها ومظهر المسام.\n​تغذية وترطيب وشد: يدعم ترطيب البشرة ومرونتها ويساعد في تحسين مظهر الخطوط الدقيقة بفضل تركيبته الغنية بالمستخلصات المغذية والمرطبات.\n​تصميم صحي ومبتكر (Syringe Applicator): يأتي بأداة سحب دقيقة تشبه السرنجة (بدون إبرة) تمنع التلوث وتضمن استخدام الكمية المناسبة.\n​مناسب لمعظم أنواع البشرة: مثالي للبشرة الباهتة، الجافة، المختلطة، أو التي تعاني من المسام وخشونة الملمس (مع الحذر للبشرة شديدة الحساسية).\n​أبرز المكونات الفعالة:\n​Hydrolyzed Sponge (4,750 ppm): الإبر المجهرية البحرية (Spicules) لتحفيز تجديد البشرة وتعزيز الامتصاص.\n​مستخلصات الفواكه المغذية: مستخلص التين (Fig Fruit Extract)، مستخلص التوت الأبيض (Morus Alba Fruit Extract)، ومستخلص الرمان (Punica Granatum).\n​مكونات مرطبة وداعمة للحاجز: الجلسرين (Glycerin) ومركبات الترطيب لحفظ رطوبة الجلد ومرونته.",
+        "en": "Korean ampoule (First-Step Booster) with precise microneedle technology (Hydrolyzed Sponge – 4,750 ppm) and nourishing plant extracts. Designed to be used as the first step to enhance the absorption of subsequent serums and moisturizers, renew skin texture, care for pores and elasticity, and comes with an innovative design with a syringe-like dispenser to maintain dosage accuracy and product purity.\n\nKey Features and Benefits:\n\nEnhanced Absorption (Booster Effect): Helps prepare the skin and enables subsequent serums and creams to penetrate more effectively.\n\nPrecise Microneedle Technology (4,750 ppm): Contains natural microneedles that help gently exfoliate dead skin cells, stimulate skin renewal, and improve skin texture and pore appearance.\n\nNourishment, Moisturization, and Firming: Supports skin hydration and elasticity and helps improve the appearance of fine lines thanks to its rich composition of nourishing extracts and moisturizers.\n\nHealthy and Innovative Design (Syringe Applicator): Comes with a precise, syringe-like (needle-free) applicator that prevents contamination and ensures the appropriate amount is used.\n\nSuitable for most skin types: Ideal for dull, dry, combination, or skin with enlarged pores and rough texture (with caution for highly sensitive skin).\n\nKey Active Ingredients:\n\nHydrolyzed Sponge (4,750 ppm): Marine microneedles (Spicules) to stimulate skin renewal and enhance absorption.\n\nNourishing Fruit Extracts: Fig Fruit Extract, Morus Alba Fruit Extract, and Pomegranate Extract.\n\nMoisturizing and Barrier-Supporting Ingredients: Glycerin and moisturizing compounds to maintain skin hydration and elasticity.",
         "ko": ""
       },
       "usage": {
-        "ar": "",
-        "en": "",
+        "ar": "​طريقة الاستخدام:\n​1. أدر غطاء أداة السحب (السرنجة) لفتحه، وأدخله في فوهة العبوة.\n​2. أمِل العبوة قليلاً واسحب كمية مناسبة من الأمبول.\n​3. بعد غسل الوجه (كخطوة أولى بعد التنظيف أو بعد التونر)، وزع المنتج بالتساوي على الوجه مع تجنب منطقتي العينين والفم، وربّت برفق حتى يُمتص، ثم تابع بالمرطب.\n​تنويه مهم (Spicule Sensation): من الطبيعي الشعور بوخز خفيف عند التطبيق نتيجة وجود الإبر المجهرية. إذا كانت بشرتك حساسة أو مبتدئة، ابدئي باستخدامه 2–3 مرات أسبوعياً فقط مع ضرورة وضع واقي شمس صباحاً.",
+        "en": "​How to use:\n​1. Twist open the dropper cap and insert it into the bottle opening.\n​2. Tilt the bottle and draw an appropriate amount of ampoule.\n​3. After cleansing the face (as the first step after cleansing or after toner), apply the product evenly to the face avoiding the eye and mouth areas, pat gently until absorbed, then continue with moisturizer.\n​Important note (Spicule Sensation): It is normal to feel a slight tingling sensation upon application due to the presence of micro-needles. If your skin is sensitive or new to this product, start by using it 2-3 times a week only, with the necessity of applying sunscreen in the morning.",
         "ko": ""
       }
     },
