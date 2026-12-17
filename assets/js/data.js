@@ -7,7 +7,7 @@
    ========================================================= */
 window.ELF_DATA = {
   "version": 1,
-  "updatedAt": "2026-12-17T12:02:05.350Z",
+  "updatedAt": "2026-12-17T12:03:23.126Z",
   "settings": {
     "storeName": "The Elf Shop",
     "since": 2013,
@@ -2983,13 +2983,13 @@ window.ELF_DATA = {
         "ko": ""
       },
       "desc": {
-        "ar": "",
-        "en": "",
+        "ar": "ماسك ورقي كوري غني بإيسنس الفيتامينات (Vitamin)، صُمم لترطيب البشرة وتجديد نضارتها ومنحها مظهراً أكثر حيوية وإشراقاً خلال 15 إلى 20 دقيقة فقط. خيار مناسب للبشرة الباهتة أو الجافة أو المرهقة التي تحتاج إلى ترطيب مريح وانتعاش سريع.\n​أبرز المميزات والفوائد:\n​دعم النضارة والحيوية: يساعد على تحسين مظهر البشرة الباهتة أو المجهدة لتبدو أكثر إشراقاً وحيوية.\n​ترطيب مريح وتنعيم الملمس: يمد البشرة بالترطيب ويساعد على تنعيم ملمسها لتبدو أكثر ليونة وراحة.\n​قماش مريح ومشبع بالإيسنس: يلتصق برفق على الوجه ليوزع خلاصة الترطيب بشكل متساوٍ.\n​مناسب لمعظم أنواع البشرة: سهل الدمج في الروتين الأسبوعي أو قبل المناسبات لمنح البشرة مظهراً منتعشاً ومرتاحاً.\n​أبرز المكونات الفعالة:\n​خلاصة الفيتامينات / مشتقات الفيتامينات (Vitamin Complex / Vitamin Extract حسب التركيبة): لدعم حيوية البشرة ونضارتها وترطيبها.\n​مكونات مرطبة ومهدئة: مثل الجلسرين (Glycerin)، هيالورونات الصوديوم (Sodium Hyaluronate)، الألانتوين (Allantoin)، ومستخلصات نباتية داعمة للترطيب والتلطيف حسب التركيبة.",
+        "en": "Korean sheet mask rich in Vitamin essence, designed to hydrate the skin, renew its freshness and give it a more lively and radiant appearance in just 15 to 20 minutes. A suitable choice for dull, dry or tired skin that needs soothing hydration and quick revitalization.\n\nKey Features and Benefits:\n\nSupport radiance and vitality: Helps improve the appearance of dull or tired skin to look more radiant and lively.\n\nSoothing hydration and softening the texture: Provides the skin with hydration and helps soften its texture to appear more supple and comfortable.\n\nComfortable cloth saturated with essence: Gently adheres to the face to evenly distribute the hydrating essence.\n\nSuitable for most skin types: Easy to incorporate into the weekly routine or before occasions to give the skin a refreshed and comfortable appearance.\n\nKey Active Ingredients:\n\nVitamin extract / Vitamin derivatives (Vitamin Complex / Vitamin Extract depending on the formula): To support skin vitality, freshness and hydration.\n\nHydrating and soothing ingredients: Such as glycerin (Glycerin), sodium hyaluronate (Sodium Hyaluronate), allantoin (Allantoin), and supportive plant extracts for hydration and softening depending on the formula.",
         "ko": ""
       },
       "usage": {
-        "ar": "",
-        "en": "",
+        "ar": "​طريقة الاستخدام:\n​1. نظّفي وجهكِ جيداً وجهّزي البشرة بالتونر.\n​2. أخرجي الماسك من الكيس ووزعيه بالتساوي على الوجه مع تجنب منطقة العينين والفم.\n​3. اتركيه لمدة 15 إلى 20 دقيقة ثم أزيليه برفق.\n​4. ربّتي بأطراف الأصابع على ما تبقى من الإيسنس حتى تمتصه البشرة، وأكملي بمرطبكِ المعتاد (دون الحاجة لشطفه في العادة).\n(تنبيه: للاستخدام الخارجي ولمرة واحدة فقط؛ يُفضل إجراء اختبار حساسية مسبقاً وتجنب وضعه على البشرة المتهيجة أو المجروحة).",
+        "en": "​How to use:\n​1. Clean your face thoroughly and prepare your skin with toner.\n​2. Remove the mask from the packet and apply it evenly to your face, avoiding the eye and mouth areas.\n​3. Leave it on for 15 to 20 minutes, then gently remove.\n​4. Pat the remaining essence with your fingertips until your skin absorbs it, and finish with your usual moisturizer (usually no need to rinse off).\n(Warning: For external use only and for one time use; it is preferable to conduct a sensitivity test beforehand and avoid applying it to irritated or wounded skin).",
         "ko": ""
       }
     },
