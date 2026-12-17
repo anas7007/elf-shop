@@ -7,7 +7,7 @@
    ========================================================= */
 window.ELF_DATA = {
   "version": 1,
-  "updatedAt": "2026-12-17T09:50:17.442Z",
+  "updatedAt": "2026-12-17T09:51:47.113Z",
   "settings": {
     "storeName": "The Elf Shop",
     "since": 2013,
@@ -766,13 +766,13 @@ window.ELF_DATA = {
         "ko": ""
       },
       "desc": {
-        "ar": "",
-        "en": "",
+        "ar": "كريم يدين كوري بقوام لوشن خفيف وسريع الامتصاص، يمنح اليدين الجافتين ترطيباً يومياً لطيفاً مع رائحة البطيخ المنعشة والحلوة دون ترك أي أثر دهني أو لزج. مثالي للحمل في الحقيبة والاستخدام اليومي المتكرر.\n​أبرز المميزات والفوائد:\n​ترطيب خفيف وسريع الامتصاص: قوام لوشن ناعم يذوب على البشرة فور توزيعه ليترك اليدين ناعمتين ورطبتين دون ملمس زيتي أو لزج (مناسب للاستخدام قبل لمس الهاتف أو لوحة المفاتيح).\n​رائحة البطيخ المنعشة: يجمع بين انتعاش البطيخ الحلو والرائحة اللطيفة غير المزعجة التي تمنحك إحساساً بالانتعاش طوال اليوم.\n​حجم عملي مثالي للتنقل: يأتي بعبوة أنيقة بحجم 50 مل سهلة الحمل في الحقيبة، أو المكتب، أو السيارة، أو السفر.\n​مناسب للجميع: اختيار رائع للاستخدام اليومي في الجامعة أو العمل أو كهدية لطيفة.\n​أبرز المكونات الفعالة (التركيبة الأساسية للمجموعة):\n​زبدة الشيا (Shea Butter): لتغذية اليدين وتنعيم البشرة الجافة.\n​البانثينول والألانتوين والجلسرين (Panthenol, Allantoin, Glycerin): للترطيب وتهدئة البشرة ودعم حاجزها الواقي.\n​هيالورونات الصوديوم والسيراميد (Sodium Hyaluronate & Ceramide): للمساعدة في حبس الرطوبة داخل الجلد وحمايته من الجفاف.",
+        "en": "Korean hand cream with a light lotion texture that absorbs quickly, providing daily moisture for dry hands with a refreshing and sweet watermelon scent without leaving any greasy or sticky residue. Ideal for carrying in your bag and frequent daily use.\n​Key features and benefits:\n​Light and quick absorption moisture: A smooth lotion texture that melts into the skin upon application, leaving hands soft and moisturized without a greasy or sticky feel (suitable for use before touching the phone or keyboard).\n​Refreshing watermelon scent: Combines the refreshing sweetness of watermelon with a pleasant, non-intrusive fragrance that gives you a sense of refreshment throughout the day.\n​Practical size for travel: Comes in an elegant 50 ml bottle that is easy to carry in your bag, office, car, or while traveling.\n​Suitable for everyone: A great choice for daily use at university, work, or as a nice gift.\n​Key active ingredients (basic composition of the group):\n​Shea Butter: To nourish and soften dry hands.\n​Panthenol, Allantoin, Glycerin: For moisturizing, soothing the skin, and supporting its protective barrier.\n​Sodium Hyaluronate & Ceramide: To help lock moisture into the skin and protect it from dryness.",
         "ko": ""
       },
       "usage": {
-        "ar": "",
-        "en": "",
+        "ar": "​طريقة الاستخدام:\n​1. ضعي كمية مناسبة من الكريم على يدين نظيفتين وجافتين.\n​2. دلكي بلطف راحة اليدين، والأصابع، وظاهر اليد حتى يتم امتصاصه بالكامل.\n​3. أعيدي تطبيقه عند الحاجة بعد غسل اليدين أو عند الشعور بالجفاف.",
+        "en": "​How to use:\n​1. Apply an appropriate amount of cream to clean, dry hands.\n​2. Gently massage into palms, fingers, and back of hands until fully absorbed.\n​3. Reapply as needed after washing hands or when feeling dry.",
         "ko": ""
       }
     },
