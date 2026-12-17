@@ -7,7 +7,7 @@
    ========================================================= */
 window.ELF_DATA = {
   "version": 1,
-  "updatedAt": "2026-12-17T10:17:33.367Z",
+  "updatedAt": "2026-12-17T10:19:26.499Z",
   "settings": {
     "storeName": "The Elf Shop",
     "since": 2013,
@@ -1146,13 +1146,13 @@ window.ELF_DATA = {
         "ko": ""
       },
       "desc": {
-        "ar": "",
-        "en": "",
+        "ar": "تنت شفاه كوري خفيف بقوام مائي مرطب يغلف الشفاه بطبقة شفافة وندية أشبه بحجاب الماء (Water Veil)، ليمنحها لوناً ناعماً وحيوياً ولمعاناً طبيعياً دون ملمس لزج أو ثقيل. درجة 05 Vanilla Water تضفي لمسة دافئة وناعمة تناسب الإطلالات اليومية الهادئة والطبيعية.\n​أبرز المميزات والفوائد:\n​قوام مائي خفيف ولمسة ندية: يجمع بين انتعاش القوام المائي والترطيب اللطيف ليترك الشفاه رطبة وناعمة ومشرقة دون تكتل أو لزوجة مزعجة.\n​درجة 05 Vanilla Water: لمسة لونية دافئة وطبيعية تضفي حيوية ناعمة على الشفاه، ويمكن وضعها بمفردها لمظهر بسيط أو فوق لون شفاه آخر لتعديل الدرجة وإضافة لمعان.\n​قابلية البناء: يمكن تطبيق طبقة خفيفة لإطلالة شفافة جداً، أو إضافة طبقة ثانية لزيادة وضوح اللون واللمعان.\n​مناسب للاستخدام اليومي: مثالي للإطلالات اليومية السريعة، والجامعة، والعمل، وللمظهر الطبيعي (No-Makeup Makeup).\n​أبرز المكونات الفعالة (ملاحظة للتحقق من العبوة):\n​يعتمد على قاعدة مائية مرطبة مع مكونات مرطبة ومهدئة للشفاه (مثل الجلسرين ومكونات ترطيب أو مستخلصات مرطبة حسب التركيبة).",
+        "en": "Korean lip tint with a light, watery texture that wraps the lips in a transparent, moist veil (Water Veil), giving them a soft, vibrant color and natural shine without a sticky or heavy feel. 05 Vanilla Water shade adds a warm, soft touch suitable for calm, natural daily looks.\n​Key features and benefits:\n​Light, watery texture and smooth feel: Combines the refreshing watery texture and gentle hydration to leave lips moist, soft, and radiant without clumping or annoying stickiness.\n​05 Vanilla Water shade: A warm, natural color touch that adds soft vitality to the lips, can be worn alone for a simple look or over another lip color to adjust the shade and add shine.\n​Buildable: Can be applied in a thin layer for a very sheer look, or add a second layer to increase color and shine.\n​Suitable for daily use: Ideal for quick daily looks, university, work, and natural appearance (No-Makeup Makeup).\n​Key active ingredients (note: check the packaging):\n​Based on a hydrating water base with hydrating and soothing ingredients for the lips (such as glycerin and hydrating components or hydrating extracts according to the formula).",
         "ko": ""
       },
       "usage": {
-        "ar": "",
-        "en": "",
+        "ar": "​طريقة الاستخدام:\n​1. ضعي كمية مناسبة من التنت على منتصف الشفاه باستخدام أداة التطبيق المرفقة.\n​2. وزعيه بلطف نحو الأطراف قبل أن يجف لتحصلي على توزيع متجانس ولمعان ندي ناعم.\n​3. أضيفي طبقة أخرى إذا رغبتِ في كثافة لون أعلى",
+        "en": "​How to use:\n​1. Apply an appropriate amount of tint to the center of your lips using the applicator tool provided.\n​2. Gently spread it towards the edges before it dries to achieve even distribution and a smooth, dewy glow.\n​3. Add another layer if you want more intense color.",
         "ko": ""
       }
     },
