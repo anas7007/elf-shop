@@ -7,7 +7,7 @@
    ========================================================= */
 window.ELF_DATA = {
   "version": 1,
-  "updatedAt": "2026-12-17T12:08:28.954Z",
+  "updatedAt": "2026-12-17T12:09:36.293Z",
   "settings": {
     "storeName": "The Elf Shop",
     "since": 2013,
@@ -2673,7 +2673,7 @@ window.ELF_DATA = {
       "price": 200,
       "oldPrice": 350,
       "tags": [
-        "new"
+        "best"
       ],
       "size": "45",
       "hidden": false,
