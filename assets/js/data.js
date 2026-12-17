@@ -7,7 +7,7 @@
    ========================================================= */
 window.ELF_DATA = {
   "version": 1,
-  "updatedAt": "2026-12-17T09:15:15.180Z",
+  "updatedAt": "2026-12-17T09:17:50.347Z",
   "settings": {
     "storeName": "The Elf Shop",
     "since": 2013,
@@ -2217,14 +2217,19 @@ window.ELF_DATA = {
     {
       "id": "atomy-lip-treatment",
       "cat": "skincare",
-      "price": 300,
-      "oldPrice": null,
+      "price": 280,
+      "oldPrice": 350,
       "tags": [
         "best"
       ],
       "size": "20",
       "hidden": false,
-      "images": [],
+      "images": [
+        "assets/products/atomy-lip-treatment-mxrcjb7t0.jpg",
+        "assets/products/atomy-lip-treatment-mxrcjb7t1.jpg",
+        "assets/products/atomy-lip-treatment-mxrcjb7t2.jpg",
+        "assets/products/atomy-lip-treatment-mxrcjb7t3.jpg"
+      ],
       "art": {
         "type": "bottle",
         "c1": "#E8ECFF",
@@ -2237,13 +2242,13 @@ window.ELF_DATA = {
         "ko": ""
       },
       "desc": {
-        "ar": "",
-        "en": "",
+        "ar": "مرطب وعلاج يومي للشفاه الجافة والمجهدة، صُمم لمنح الشفاه ترطيباً ونعومة وحماية تساعد في الحفاظ على مظهرها الصحي والمريح طوال اليوم.\n​أبرز المميزات والفوائد:\n​عناية بالشفاه المجهدة: مناسب للشفاه الجافة أو المعرضة للجفاف بسبب تغيرات الطقس أو الاستخدام اليومي.\n​ترطيب وتنعيم: يساعد على تنعيم ملمس الشفاه وجعلها أكثر ليونة وراحة.\n​حجم عملي وسهل الحمل: عبوة بوزن 3.9 جرام بتصميم أنيق يسهل وضعه في الحقيبة أو الجيب واستخدامه في أي وقت",
+        "en": "Moisturizing and daily treatment for dry and stressed lips, designed to give lips moisture, smoothness, and protection to help maintain their healthy and comfortable appearance all day.\n​Key features and benefits:\n​Care for stressed lips: suitable for dry or chapped lips due to weather changes or daily use.\n​Moisturizing and smoothing: helps to smooth the lip texture and make it softer and more comfortable.\n​Practical and easy-to-carry size: a 3.9g package with a sleek design that is easy to put in a bag or pocket and use at any time",
         "ko": ""
       },
       "usage": {
-        "ar": "",
-        "en": "",
+        "ar": "​طريقة الاستخدام:\n​ضعي طبقة مناسبة على الشفاه عند الحاجة، خاصة عند الشعور بالجفاف أو قبل الخروج أو قبل النوم.",
+        "en": "How to use:\nApply an appropriate amount to the lips as needed, especially when feeling dry, before going out, or before sleeping.",
         "ko": ""
       }
     },
