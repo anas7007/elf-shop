@@ -7,7 +7,7 @@
    ========================================================= */
 window.ELF_DATA = {
   "version": 1,
-  "updatedAt": "2026-12-17T09:35:07.192Z",
+  "updatedAt": "2026-12-17T09:36:53.313Z",
   "settings": {
     "storeName": "The Elf Shop",
     "since": 2013,
@@ -401,7 +401,7 @@ window.ELF_DATA = {
       "price": 700,
       "oldPrice": null,
       "tags": [
-        "new"
+        "best"
       ],
       "size": "200",
       "hidden": false,
@@ -423,13 +423,13 @@ window.ELF_DATA = {
         "ko": ""
       },
       "desc": {
-        "ar": "",
-        "en": "",
+        "ar": "علاج/بلسم مكثف للشعر من Re Noia يهدف إلى تنعيم الشعر الجاف والتالف والمجهد، وفك التشابك، ومنحه ملمساً حريرياً ولمعاناً صحياً وسهولة في التصفيف دون إثقاله.\n​أبرز المميزات والفوائد:\n​ترميم وتنعيم الشعر: يساعد على تهدئة الهيشان وتنعيم خصلات الشعر الخشنة أو المتقصفة.\n​فك التشابك وسهولة التصفيف: يجعل الشعر أكثر ليونة وانسيابية أثناء التمشيط وبعد الاستحمام.\n​لمعان وحيوية: يمنح الشعر مظهراً صحياً ولامعاً يشبه الحرير.",
+        "en": "Intensive hair treatment/cream from Re Noia aims to smooth dry, damaged, and stressed hair, detangle, and give it a silky texture and healthy shine, making it easy to style without weighing it down.\n​Key features and benefits:\n​Hair repair and smoothing: helps to calm frizz and smooth rough or brittle hair strands.\n​Detangling and easy styling: makes hair more supple and flowing while combing and after showering.\n​Shine and vitality: gives hair a healthy, shiny appearance similar to silk.",
         "ko": ""
       },
       "usage": {
-        "ar": "",
-        "en": "",
+        "ar": "​طريقة الاستخدام:\n​1. بعد غسل الشعر بالشامبو، جففيه قليلاً بالمنشفة للتخلص من الماء الزائد.\n​2. وزعي كمية مناسبة من العلاج على أطراف الشعر وطوله (مع تجنب فروة الرأس إذا كان شعرك دهنياً).\n​3. اتركيه من 3 إلى 10 دقائق حسب حاجة شعرك (ويمكن لفه بفوطة دافئة لنتيجة أعمق)، ثم اشطفيه جيداً بالماء الفاتر.",
+        "en": "How to use:\n1. After shampooing your hair, gently towel-dry to remove excess water.\n2. Apply an appropriate amount of treatment to the ends and length of your hair (avoid the scalp if your hair is oily).\n3. Leave it on for 3 to 10 minutes depending on your hair's needs (you can wrap it with a warm towel for deeper results), then rinse thoroughly with lukewarm water.",
         "ko": ""
       }
     },
