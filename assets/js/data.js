@@ -7,7 +7,7 @@
    ========================================================= */
 window.ELF_DATA = {
   "version": 1,
-  "updatedAt": "2026-12-17T10:53:19.649Z",
+  "updatedAt": "2026-12-17T10:55:02.347Z",
   "settings": {
     "storeName": "The Elf Shop",
     "since": 2013,
@@ -1518,13 +1518,13 @@ window.ELF_DATA = {
         "ko": ""
       },
       "desc": {
-        "ar": "",
-        "en": "",
+        "ar": "لصقات كورية مبتكرة لتغطية الحبوب والشوائب بطابع جمالي مستوحى من الثقافة الكورية (K-Signature Edition) في عبوة 48 لصقة. تجمع بين التغطية المزخرفة الجذابة والحماية الموضعية للحبوب، لتمنحكِ طريقة مريحة وعملية للتعامل مع الحبوب أثناء اليوم دون إحراج أو محاولة لمسها.  \n​أبرز المميزات والفوائد:\n​تصاميم كورية مميزة وجذابة: تضفي لمسة مرحة وعصرية على مكان الحبة بدلاً من إخفائها بتكتلات المكياج، مما يجعلها مناسبة للخروجات اليومية والفعاليات.\n​حماية موضعية وتقليل الاحتكاك: تحمي منطقة الحبة من الغبار واللمس المتكرر أو الضغط عليها، وتوفر بيئة لطيفة ومحمية للبشرة.\n​ملمس مريح وثبات جيد: تلتصق بسلاسة على البشرة الجافة والنظيفة لتبقى ثابتة لعدة ساعات أثناء الحركة اليومية.\n​عبوة عملية (48 لصقة): كمية مناسبة للاستخدام اليومي المتكرر أو لحملها في حقيبة اليد والمقلمة.\n​أبرز المكونات الفعالة:\n​حمض الساليسيليك (Salicylic Acid) وزيت أوراق شجرة الشاي (Tea Tree Leaf Oil): للمساعدة في العناية الموضعية وتهدئة البشرة المعرضة للحبوب.  \n​هيالورونات الصوديوم (Sodium Hyaluronate) ومستخلصات نباتية (مثل Epilobium Angustifolium ومستخلص بذور العنب): لدعم ترطيب البشرة وتلطيفها.",
+        "en": "Korean innovative stickers to cover pimples and blemishes with a Korean-inspired artistic touch (K-Signature Edition) in a pack of 48 stickers. Combines attractive decorative coverage and spot protection for pimples, giving you a comfortable and practical way to deal with pimples during the day without embarrassment or trying to touch them.\n\nKey features and benefits:\nKorean distinctive and attractive designs: Adds a fun and modern touch to the pimple area instead of hiding it with makeup clumps, making it suitable for daily outings and events.\nSpot protection and reduced friction: Protects the pimple area from dust, frequent touching or pressure, and provides a gentle and protected environment for the skin.\nComfortable texture and good staying power: Sticks smoothly to clean, dry skin to stay in place for several hours during daily movement.\nPractical packaging (48 stickers): Suitable quantity for repeated daily use or to carry in a handbag or pouch.\n\nKey active ingredients:\nSalicylic Acid and Tea Tree Leaf Oil: To help with spot care and soothe pimple-prone skin.\nSodium Hyaluronate and plant extracts (such as Epilobium Angustifolium and Grape Seed Extract): To support skin hydration and softness.",
         "ko": ""
       },
       "usage": {
-        "ar": "",
-        "en": "",
+        "ar": "​طريقة الاستخدام:\n​1. نظّفي منطقة الحبة وجففيها تماماً قبل وضع اللصقة (يُفضل وضعها على بشرة نظيفة وجافة لضمان أفضل ثبات قبل خطوات العناية أو المكياج).\n​2. اختاري اللصقة المناسبة لحجم الحبة، وثبّتيها على المكان المطلوب مع الضغط برفق لمدة ثانية تقريباً.  \n​3. يُنصح بتغيير اللصقة كل 6 إلى 8 ساعات، وعدم ترك اللصقة الواحدة لأكثر من 24 ساعة.  \n​4. عند الإزالة، قشّريها برفق وببطء من الحافة بشكل أفقي موازٍ للبشرة لتجنب شد الجلد.  \n​(تنبيه: للاستخدام الخارجي ولمرة واحدة فقط؛ لا تُستخدم على الجروح المفتوحة أو بالقرب من العينين، ويُوقف الاستخدام في حال حدوث أي تهيج أو احمرار غير مريح.)",
+        "en": "​How to use:\n​1. Clean and completely dry the area of the pimple before applying the patch (it is preferable to apply it on clean and dry skin to ensure the best adhesion before skincare or makeup steps).\n​2. Choose the patch suitable for the size of the pimple, and attach it to the desired area with gentle pressure for about a second.  \n​3. It is recommended to change the patch every 6 to 8 hours, and not to leave the same patch for more than 24 hours.  \n​4. When removing, peel it off gently and slowly from the edge horizontally parallel to the skin to avoid pulling the skin.  \n​(Warning: For external use only and once; do not use on open wounds or near the eyes, and stop using if any uncomfortable irritation or redness occurs.)",
         "ko": ""
       }
     },
