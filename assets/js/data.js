@@ -7,7 +7,7 @@
    ========================================================= */
 window.ELF_DATA = {
   "version": 1,
-  "updatedAt": "2026-12-17T12:03:23.126Z",
+  "updatedAt": "2026-12-17T12:04:42.062Z",
   "settings": {
     "storeName": "The Elf Shop",
     "since": 2013,
@@ -3019,13 +3019,13 @@ window.ELF_DATA = {
         "ko": ""
       },
       "desc": {
-        "ar": "",
-        "en": "",
+        "ar": "ماسك ورقي كوري غني بإيسنس خلاصة الشاي الأخضر (Green Tea Extract)، صُمم لتهدئة البشرة وترطيبها ومنحها مظهراً أكثر انتعاشاً وراحة خلال 15 إلى 20 دقيقة فقط. خيار مناسب للبشرة المختلطة أو الدهنية أو المجهدة التي تحتاج إلى تلطيف مريح وترطيب متوازن دون ثقل.\n​أبرز المميزات والفوائد:\n​تهدئة وترطيب متوازن: يساعد على تلطيف البشرة وتزويدها بترطيب مريح يتركها أكثر هدوءاً ومرونة.\n​إحساس بالانتعاش والراحة: يمد البشرة بلمسة منعشة مناسبة لتهدئة مظهر الإجهاد اليومي أو العوامل البيئية.\n​قماش مريح ومشبع بالإيسنس: يلتصق برفق على الوجه ليوزع الخلاصة المرطبة بشكل متساوٍ.\n​مناسب للاستخدام المنتظم: سهل الدمج في الروتين الأسبوعي أو عند رغبتكِ في منح البشرة انتعاشاً سريعاً ومريحاً.\n​أبرز المكونات الفعالة:\n​خلاصة أوراق الشاي الأخضر (Camellia Sinensis / Green Tea Leaf Extract): غنية بمضادات الأكسدة للمساعدة في تهدئة البشرة وتلطيفها ودعم راحتها.\n​مكونات مرطبة ومهدئة: مثل الجلسرين (Glycerin)، هيالورونات الصوديوم (Sodium Hyaluronate)، الألانتوين (Allantoin)، ومستخلصات نباتية داعمة للترطيب والتوازن حسب التركيبة.",
+        "en": "Korean sheet mask rich in essence with green tea extract, designed to soothe, hydrate and refresh the skin's appearance in just 15-20 minutes. Suitable for combination, oily or tired skin that needs gentle soothing and balanced hydration without heaviness.\n\nKey Features and Benefits:\nBalanced soothing and hydration: Helps to soothe the skin and provide comfortable hydration, leaving it calmer and more supple.\nRefreshing and relaxing sensation: Provides the skin with a refreshing touch suitable for soothing the appearance of daily stress or environmental factors.\nComfortable cloth infused with essence: Gently adheres to the face to evenly distribute the hydrating extract.\nSuitable for regular use: Easy to incorporate into your weekly routine or when you want to give your skin a quick, comfortable refresh.\n\nKey Active Ingredients:\nGreen tea leaf extract (Camellia Sinensis / Green Tea Leaf Extract): Rich in antioxidants to help soothe, soften and support the skin's comfort.\nHydrating and soothing ingredients: Such as glycerin (Glycerin), sodium hyaluronate (Sodium Hyaluronate), allantoin (Allantoin), and supportive plant extracts for hydration and balance according to the formula.",
         "ko": ""
       },
       "usage": {
-        "ar": "",
-        "en": "",
+        "ar": "طريقة الاستخدام:\n​1. نظّفي وجهكِ جيداً وجهّزي البشرة بالتونر.\n​2. أخرجي الماسك من الكيس ووزعيه بالتساوي على الوجه مع تجنب منطقة العينين والفم.\n​3. اتركيه لمدة 15 إلى 20 دقيقة ثم أزيليه برفق.\n​4. ربّتي بأطراف الأصابع على ما تبقى من الإيسنس حتى تمتصه البشرة، وأكملي بمرطبكِ المعتاد (دون الحاجة لشطفه في العادة).\n(تنبيه: للاستخدام الخارجي ولمرة واحدة فقط؛ يُفضل إجراء اختبار حساسية مسبقاً وتجنب وضعه على البشرة المتهيجة أو المجروحة).",
+        "en": "Usage instructions:\n1. Cleanse your face thoroughly and prepare your skin with toner.\n2. Remove the mask from the packet and spread it evenly on your face, avoiding the eye and mouth areas.\n3. Leave it on for 15 to 20 minutes, then gently remove.\n4. Pat the remaining essence with your fingertips until your skin absorbs it, and finish with your usual moisturizer (usually no need to rinse off).\n(Warning: For external use only, one-time use; it is preferable to conduct a sensitivity test beforehand and avoid applying it to irritated or wounded skin).",
         "ko": ""
       }
     },
