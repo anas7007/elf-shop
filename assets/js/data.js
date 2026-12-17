@@ -7,7 +7,7 @@
    ========================================================= */
 window.ELF_DATA = {
   "version": 1,
-  "updatedAt": "2026-12-17T10:46:19.523Z",
+  "updatedAt": "2026-12-17T10:47:41.440Z",
   "settings": {
     "storeName": "The Elf Shop",
     "since": 2013,
@@ -1368,13 +1368,13 @@ window.ELF_DATA = {
         "ko": ""
       },
       "desc": {
-        "ar": "",
-        "en": "",
+        "ar": "تنت شفاه كوري خفيف بقوام مائي لامع (Water Glow) يمنح الشفاه درجة سالمون/مرجاني خوخي دافئة ومشرقة (#03 Salmon Sparkle) مع لمعان زجاجي حيوي يظهر تدريجياً بعد التطبيق دون ملمس لزج أو ثقيل. يأتي بأداة توزيع عملية ثنائية الوجهين لتطبيق طبقة خفيفة شفافة أو طبقة أغنى وأكثر لمعاناً.\n​أبرز المميزات والفوائد:\n​درجة #03 Salmon Sparkle الحيوية: لون سالمون دافئ يميل للمرجاني الخوخي ويمنح الشفاه إشراقة صحية وحيوية واضحة، خاصة على الشفاه ذات التدرجات الدافئة أو المحايدة.\n​لمعان مائي وثبات لطيف: قوام خفيف يترك لمسة لامعة تتطور بلطف بعد التوزيع مع بقاء أثر لون لطيف وراحة دون إحساس باللزوجة المزعجة عند ضم الشفاه.\n​أداة تطبيق ثنائية الوجهين: تجمع بين جانب سيليكون لتوزيع طبقة خفيفة وناعمة وجانب مكسو بالألياف (Flocked) لطبقة أغنى ولمعان أوضح.\n​حجم عملي (4 جم): عبوة مدمجة وسهل الحمل في الحقيبة للاستخدام اليومي وتجديد الإطلالة في أي وقت.",
+        "en": "Korean lip tint with a light, watery texture that gives lips a warm, juicy salmon/coral glow (#03 Salmon Sparkle) with a gradual, non-sticky, glassy shine. Comes with a dual-sided applicator for a thin, sheer layer or a more intense, glossy finish.\n​Key Features and Benefits:\n​Vibrant #03 Salmon Sparkle shade: A warm salmon shade with coral undertones that gives lips a healthy, radiant glow, especially on lips with warm or neutral undertones.\n​Lightweight watery shine and gentle staying power: A light texture that leaves a shiny finish that develops gradually after application, with a subtle color payoff and comfort without a bothersome sticky feeling when pressing the lips.\n​Dual-sided applicator: Combines a silicone side for a thin, smooth layer and a flocked side for a more intense, glossier finish.\n​Practical size (4g): A compact, easy-to-carry tube for daily use and touch-ups anytime.",
         "ko": ""
       },
       "usage": {
-        "ar": "",
-        "en": "",
+        "ar": "​طريقة الاستخدام:\n​1. أزيلي الفائض من التنت على حافة العبوة، ثم وزعيه بالتساوي من منتصف الشفاه نحو الأطراف.\n​2. استخدمي الجانب السيليكوني للحصول على طبقة رقيقة طبيعية، أو الجانب المكسو بالألياف للحصول على تغطية ولمعان أغنى.\n​3. اتركي اللون واللمعان ليستقرا قليلاً دون فرك أو ضم الشفاه معاً حتى يكتمل ظهور اللمعة. (يُفضل ترطيب الشفاه مسبقاً إذا كانت بها قشور واضحة لتجنب عدم التجانس في التوزيع).",
+        "en": "​How to use:\n​1. Remove the excess tint from the edge of the tube, then distribute it evenly from the center of the lips towards the edges.\n​2. Use the silicone side for a natural thin layer, or the fiber-covered side for richer coverage and shine.\n​3. Let the color and shine settle a bit without rubbing or pressing the lips together until the shine fully appears. (It is preferable to moisturize the lips beforehand if they have visible flakes to avoid uneven distribution.)",
         "ko": ""
       }
     },
