@@ -7,7 +7,7 @@
    ========================================================= */
 window.ELF_DATA = {
   "version": 1,
-  "updatedAt": "2026-12-17T12:23:29.660Z",
+  "updatedAt": "2026-12-17T12:26:59.668Z",
   "settings": {
     "storeName": "The Elf Shop",
     "since": 2013,
@@ -3294,7 +3294,7 @@ window.ELF_DATA = {
       "id": "maxim-coffe-arabica",
       "cat": "kitchen",
       "price": 25,
-      "oldPrice": null,
+      "oldPrice": 40,
       "tags": [
         "new"
       ],
@@ -3320,12 +3320,12 @@ window.ELF_DATA = {
         "ko": ""
       },
       "desc": {
-        "ar": "",
+        "ar": "استمتع بمذاق قهوه ماكسيم بمزيج من كعم ورائحه القهوه العربيه ",
         "en": "",
         "ko": ""
       },
       "usage": {
-        "ar": "",
+        "ar": "ضع الظرف علي نصف كوب ماء او لبن مع التحليه حسب الرغبه",
         "en": "",
         "ko": ""
       }
