@@ -7,7 +7,7 @@
    ========================================================= */
 window.ELF_DATA = {
   "version": 1,
-  "updatedAt": "2026-12-17T10:49:36.741Z",
+  "updatedAt": "2026-12-17T10:51:40.735Z",
   "settings": {
     "storeName": "The Elf Shop",
     "since": 2013,
@@ -1440,17 +1440,17 @@ window.ELF_DATA = {
       },
       "name": {
         "ar": "حزمة أنف كوكوس شيت واحد ",
-        "en": "nose pack coacos",
+        "en": "nose pack coacos 1 sheet",
         "ko": ""
       },
       "desc": {
-        "ar": "",
-        "en": "",
+        "ar": "لصقات أنف كورية مصممة لتنظيف المسام بعمق والتخلص من الرؤوس السوداء والدهون الزائدة والشوائب العالقة على الأنف. تلتصق بمرونة على انحناءات الأنف لتمنحكِ بشرة أنظف وملمساً أنعم ومظهراً أكثر نقاءً بعد كل استخدام.  \n​أبرز المميزات والفوائد:\n​إزالة فعالة للرؤوس السوداء والدهون: تساعد في سحب الرؤوس السوداء والإفرازات الدهنية الزائدة من المسام بسهولة.  \n​تصميم مرن يناسب شكل الأنف: يلتصق بإحكام على جانبي الأنف ومنطقة المسام لضمان توزيع متساوٍ ونتيجة أفضل.  \n​عناية بالمسام وتنعيم الملمس: تساعد على تحسين مظهر المسام وتترك البشرة بملمس ناعم ومنتعش.  \n​تغليف صحي وسهل الاستخدام: تأتي اللصقات في عبوات فردية أو عملية للاستخدام السريع في المنزل أو أثناء السفر.  \n​أبرز المكونات الفعالة (حسب الإصدار المتوفر):  \n​في إصدار الكولاجين (Collagen Nose Pack): يحتوي على الكولاجين المتحلل (Hydrolyzed Collagen)، مستخلص بندق الساحرة (Witch Hazel Extract)، مستخلص الألوفيرا (Aloe Vera Leaf Extract)، والألانتوين (Allantoin) لدعم مرونة البشرة وتهدئتها.  \n​في إصدار الفحم (Charcoal Nose Pack): يعتمد على الفحم لامتصاص الدهون والشوائب بفعالية.",
+        "en": "Korean nose patches designed to deeply clean pores, remove blackheads, excess oil, and trapped impurities on the nose. They adhere flexibly to the contours of the nose for a cleaner, smoother, and purer appearance after each use.  \n​Key features and benefits:\n​Effective removal of blackheads and excess oil: Helps to easily draw out blackheads and excess sebum from pores.  \n​Flexible design that fits the nose shape: Adheres securely to the sides of the nose and pore area for even distribution and better results.  \n​Pore care and skin smoothing: Helps improve the appearance of pores and leaves the skin with a smooth, refreshed texture.  \n​Healthy and easy-to-use packaging: Comes in individual or convenient packs for quick use at home or while traveling.  \n​Key active ingredients (depending on the available version):  \n​In the collagen version (Collagen Nose Pack): Contains hydrolyzed collagen, witch hazel extract, aloe vera leaf extract, and allantoin to support skin elasticity and soothing.  \n​In the charcoal version (Charcoal Nose Pack): Relies on charcoal to effectively absorb oil and impurities.",
         "ko": ""
       },
       "usage": {
-        "ar": "",
-        "en": "",
+        "ar": "​طريقة الاستخدام:\n​1. اغسلي وجهكِ جيداً، ثم بلّلي منطقة الأنف بالماء (إذا كانت لصقة إزالة تقليدية تتطلب بللاً).  \n​2. أزيلي الطبقة الواقية وثبّتي اللصقة على الأنف مع الضغط بلطف لتلتصق جيداً.\n​3. اتركيها لتجف تماماً لمدة 10 إلى 15 دقيقة حتى تصبح متماسكة.  \n​4. انزعيها ببطء ورفق بدءاً من الأطراف الخارجية نحو المنتصف، ثم اشطفي أي بقايا بالماء الفاتر.\n(تنبيه: لا تُستخدم على البشرة المتهيجة أو المجروحة أو التي بها حبوب ملتهبة، ويُكتفى باستخدامها مرة إلى مرتين أسبوعياً كحد أقصى).",
+        "en": "​How to use:\n​1. Clean your face thoroughly, then wet the nose area with water (if it is a traditional removal type that requires wetting).\n​2. Remove the protective layer and apply the patch to the nose, pressing gently to adhere well.\n​3. Leave it to dry completely for 10 to 15 minutes until it becomes firm.\n​4. Remove it slowly and gently starting from the outer edges towards the center, then rinse any residue with lukewarm water.\n(Warning: Do not use on irritated, wounded, or acne-prone skin, and limit use to once or twice a week at most).",
         "ko": ""
       }
     },
