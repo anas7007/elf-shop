@@ -7,7 +7,7 @@
    ========================================================= */
 window.ELF_DATA = {
   "version": 1,
-  "updatedAt": "2026-12-17T10:12:59.010Z",
+  "updatedAt": "2026-12-17T10:14:40.839Z",
   "settings": {
     "storeName": "The Elf Shop",
     "since": 2013,
@@ -1073,13 +1073,13 @@ window.ELF_DATA = {
         "ko": ""
       },
       "desc": {
-        "ar": "",
-        "en": "",
+        "ar": "كريم كوري علاجي عالي التركيز صُمم خصيصاً لاستهداف البقع الداكنة، النمش، التصبغات الناتجة عن الشمس أو التقدم في العمر، وآثار الحبوب. يجمع بين أقوى مكونات التفتيح الآمنة مثل حمض الترانيكساميك، ألفا أربوتين، النياسيناميد، وفيتامين C مع مركب الببتيدات وزبدة الشيا لتوحيد لون البشرة وتقليل إنتاج الميلانين مع ترطيبها ودعم حاجزها الواقي.  \n​أبرز المميزات والفوائد:\n​تفتيح موجه للبقع والتصبغات: يساعد على تقليل مظهر البقع الداكنة، النمش، الكلف السطحي، وآثار الحبوب، ويمنع تفاقم التصبغات الجديدة مع الاستخدام المنتظم.  \n​توحيد وإشراقة لون البشرة: يمنح البشرة الباهتة أو غير المتجانسة مظهراً أكثر صفاءً ونضارة وإشراقة صحية.  \n​ترطيب وتقوية حاجز البشرة: غني بمرطبات فعالة (مثل زبدة الشيا والجلسرين) لدعم حاجز البشرة ومنع الجفاف أو التقشر.  \n​دعم مرونة البشرة ونعومتها: تحتوي التركيبة على ببتيدات ومضادات أكسدة تساعد في تحسين ملمس الجلد والحفاظ على مظهر ممتلئ وشاب.  \n​مناسب لمعظم أنواع البشرة: مثالي للبشرة الجافة والعادية والمختلطة التي تعاني من تصبغات أو تفاوت في اللون (للبشرة الدهنية، يُفضل وضعه موضعياً على أماكن البقع أو ضمن الروتين المسائي).  \n​أبرز المكونات الفعالة:\n​حمض الترانيكساميك (Tranexamic Acid): يقلل التصبغات والبقع البنية ويهدئ البشرة.  \n​ألفا أربوتين (Alpha-Arbutin): يعمل على تفتيح البقع الداكنة وتقليل تفاوت اللون.  \n​النياسيناميد (Niacinamide): يوحد لون البشرة ويقوي حاجزها الواقي.  \n​فيتامين C (Ascorbic Acid / Magnesium Ascorbyl Phosphate): مضاد أكسدة يعزز النضارة ويساعد في تفتيح التصبغات.\n​مركب الببتيدات (Peptides): لدعم مرونة البشرة وتجديدها ونعومتها.  \n​زبدة الشيا (Shea Butter): لترطيب وتنعيم البشرة وحمايتها من الجفاف.",
+        "en": "Korean high-concentration treatment cream specially designed to target dark spots, freckles, sun or age spots, and acne marks. Combines the strongest safe brightening ingredients such as tranexamic acid, alpha arbutin, niacinamide, and vitamin C with a peptide complex and shea butter to even out skin tone, reduce melanin production, moisturize, and support the skin's protective barrier.  \n​Key features and benefits:\n​Targeted brightening for spots and hyperpigmentation: Helps reduce the appearance of dark spots, freckles, surface discoloration, and acne marks, and prevents the worsening of new hyperpigmentation with regular use.  \n​Skin tone evening and radiance: Gives dull or uneven skin a more pure, vibrant, and healthy glow.  \n​Moisturizing and strengthening the skin barrier: Rich in effective moisturizers (such as shea butter and glycerin) to support the skin barrier and prevent dryness or flaking.  \n​Supporting skin elasticity and smoothness: The formula contains peptides and antioxidants that help improve skin texture and maintain a plump, youthful appearance.  \n​Suitable for most skin types: Ideal for dry, normal, and combination skin that suffers from hyperpigmentation or uneven tone (for oily skin, it is preferable to apply it locally on spot areas or as part of the night routine).  \n​Key active ingredients:\n​Tranexamic Acid: Reduces hyperpigmentation and brown spots and soothes the skin.  \n​Alpha Arbutin: Works to brighten dark spots and reduce uneven tone.  \n​Niacinamide: Evens out skin tone and strengthens the skin barrier.  \n​Vitamin C (Ascorbic Acid / Magnesium Ascorbyl Phosphate): Antioxidant that enhances radiance and helps brighten hyperpigmentation.\n​Peptide Complex: To support skin elasticity, renewal, and smoothness.  \n​Shea Butter: To moisturize, soften, and protect the skin from dryness.",
         "ko": ""
       },
       "usage": {
-        "ar": "",
-        "en": "",
+        "ar": "​طريقة الاستخدام:\n​1. في الخطوة الأخيرة من روتين العناية بالبشرة (بعد الغسول والتونر والسيروم)، ضعي كمية مناسبة من الكريم.  \n​2. وزعيه برفق على أماكن البقع الداكنة والتصبغات فقط كعلاج موضعي، أو كطبقة رقيقة على كامل الوجه.  \n​3. ربّتي بلطف بأطراف الأصابع حتى يتم امتصاصه بالكامل.\n​يُستخدم صباحاً ومساءً (مع ضرورة استخدام واقي شمس عالي الحماية خلال النهار، وملاحظة أن النتائج تظهر تدريجياً مع الاستمرار المنتظم لمدة 4 إلى 8 أسابيع).",
+        "en": "​How to use:\n​1. In the final step of your skincare routine (after cleanser, toner, and serum), apply an appropriate amount of cream.\n​2. Gently spread it on dark spots and hyperpigmentation only as a spot treatment, or as a thin layer all over the face.\n​3. Pat gently with fingertips until fully absorbed.\n​Use morning and evening (with the necessity of using high-protection sunscreen during the day, noting that results appear gradually with consistent use for 4 to 8 weeks).",
         "ko": ""
       }
     },
