@@ -7,7 +7,7 @@
    ========================================================= */
 window.ELF_DATA = {
   "version": 1,
-  "updatedAt": "2026-12-17T10:14:40.839Z",
+  "updatedAt": "2026-12-17T10:17:33.367Z",
   "settings": {
     "storeName": "The Elf Shop",
     "since": 2013,
@@ -1110,13 +1110,13 @@ window.ELF_DATA = {
         "ko": ""
       },
       "desc": {
-        "ar": "",
-        "en": "",
+        "ar": "ملمع ونافخ شفاه كوري بقوام \"إيسنس\" خفيف ومريح، يمنح الشفاه امتلاءً طبيعياً فورياً ولمعاناً زجاجياً عالياً مع درجة لون أحمر نقي وشفاف (02 Pure Red). يجمع بين تقنية النانو/السيليكا الدقيقة لمنح تأثير الامتلاء، ومكونات ترطيب غنية تحافظ على نعومة الشفاه، مع أداة توزيع ناعمة من السيليكون لسهولة الاستخدام وتوزيع متجانس.  \n​أبرز المميزات والفوائد:\n​تأثير امتلاء فوري (Plumping Effect): يمنح الشفاه مظهراً أكثر امتلاءً وتحديداً مع شعور بوخز لطيف ومؤقت يدل على فعالية المنتج.  \n​لون أحمر نقي ولمعان زجاجي (02 Pure Red): يضفي لوناً أحمر مشرقاً وجذاباً مع لمعان عالٍ، ويمكن ارتداؤه بمفرده لإطلالة جريئة أو فوق الروج المفضل لديكِ.  \n​ترطيب وتنعيم عميق: غني بمرطبات قوية تحمي الشفاه من الجفاف وتحافظ على مرونتها وملمسها الناعم.  \n​أداة تطبيق من السيليكون: تأتي العبوة بأداة توزيع سيليكون ناعمة وصحية تسهل فرد المنتج بالتساوي وتُنظف بسهولة.  \n​حجم عملي (4 مل): أنبوب مدمج وسهل الحمل في الحقيبة لتجديد الإطلالة في أي وقت.  \n​أبرز المكونات الفعالة:\n​السنتيلا أسياتيكا (Centella Asiatica Extract) وحمض الهيالورونيك (Sodium Hyaluronate): لترطيب الشفاه وتهدئتها.  \n​السيراميد (Ceramide NP, Ceramide NS) والبانثينول (Panthenol): لدعم حاجز رطوبة الشفاه ومنع الجفاف.  \n​زبدة الشيا (Shea Butter) وزيت جوز الهند (Coconut Oil) والسكوالان (Squalane) وفيتامين E (Tocopherol): لتغذية الشفاه وتنعيمها.  \n​Menthyl Lactate & Vanillyl Butyl Ether مع Silica: لمنح الإحساس بالوخز اللطيف والانتعاش وتأثير الامتلاء الفوري",
+        "en": "Korean Lip Gloss with \"Essence\" Lightweight and Comfortable Texture, Provides Natural Instant Fullness and High-Glass Shine with Pure Red Shade (02 Pure Red). Combines Nano/Silica Technology for Instant Fullness Effect and Hydrating Ingredients to Keep Lips Soft, with a Soft Silicone Applicator for Easy Application and Even Distribution.  \n​Key Features and Benefits:\n​Instant Fullness Effect (Plumping Effect): Gives Lips a Fuller Appearance with a Gentle, Temporary Tingling Sensation Indicating Product Effectiveness.  \n​Pure Red Shade with High-Glass Shine (02 Pure Red): Adds a Bright, Attractive Red Color with High Shine, and Can Be Worn Alone for a Bold Look or Over Your Favorite Rouge.  \n​Deep Hydration and Smoothing: Rich in Powerful Moisturizers to Protect Lips from Dryness and Maintain Softness and Smoothness.  \n​Silicone Applicator: Comes with a Soft, Healthy Silicone Applicator for Easy, Even Application and Easy Cleaning.  \n​Practical Size (4 ml): Integrated Tube and Easy-to-Carry Packaging for a Quick Refresh Anytime.  \n​Key Active Ingredients:\n​Centella Asiatica Extract and Sodium Hyaluronate: For Lip Hydration and Soothing.  \n​Ceramide NP, Ceramide NS, and Panthenol: To Support Lip Moisture Barrier and Prevent Dryness.  \n​Shea Butter, Coconut Oil, Squalane, and Tocopherol: For Lip Nourishment and Smoothing.  \n​Menthyl Lactate & Vanillyl Butyl Ether with Silica: For Gentle Tingling Sensation, Revitalization, and Instant Fullness Effect",
         "ko": ""
       },
       "usage": {
-        "ar": "",
-        "en": "",
+        "ar": "​طريقة الاستخدام:\n​1. استخدمي أداة التطبيق السيليكونية المرفقة لأخذ كمية مناسبة وتوزيعها بالتساوي على شفاه نظيفة وجافة.  \n​2. يمكن استخدامه بمفرده لمظهر ممتلئ ولامع بلون أحمر شفاف، أو فوق التنت/الروج كطبقة أخيرة (Topper).  \n​تنويه مهم: من الطبيعي الشعور بوخز خفيف أو مؤقت بعد التطبيق (تختلف شدته من شخص لآخر). يُنصح بتجنب استخدامه على الشفاه المجروحة أو المتشققة بشدة أو المتهيجة، والتوقف عن استخدامه في حال حدوث أي تهيج غير مريح",
+        "en": "​How to use:\n​1. Use the silicone applicator tool included to take an appropriate amount and distribute it evenly on clean, dry lips.  \n​2. Can be used alone for a full, glossy look with a transparent red color, or over tint/lipstick as the final layer (Topper).  \n​Important note: It is normal to feel a slight, temporary tingling sensation after application (the intensity varies from person to person). It is advised to avoid using it on severely chapped, cracked, or irritated lips, and to stop using it if any uncomfortable irritation occurs.",
         "ko": ""
       }
     },
