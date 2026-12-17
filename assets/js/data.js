@@ -7,7 +7,7 @@
    ========================================================= */
 window.ELF_DATA = {
   "version": 1,
-  "updatedAt": "2026-12-17T09:45:01.889Z",
+  "updatedAt": "2026-12-17T09:47:11.650Z",
   "settings": {
     "storeName": "The Elf Shop",
     "since": 2013,
@@ -651,13 +651,13 @@ window.ELF_DATA = {
         "ko": ""
       },
       "desc": {
-        "ar": "",
-        "en": "",
+        "ar": "واقي شمس كوري كيميائي يومي يحتوي على 66.7% من خلاصة الترطيب (Hydrating Essence) لتوفير حماية عالية وواسعة الطيف من أشعة الشمس (SPF50+ PA++++) مع ترطيب عميق وملمس خفيف وغير لزج يترك البشرة ندية ومنتعشة.\n​أبرز المميزات والفوائد:\n​حماية عالية ومرطبة: يمنح حماية فعالة من أشعة UVA وUVB دون التسبب في جفاف البشرة أو شدها، مما يجعله مثالياً للبشرة الجافة والمختلطة.\n​قوام مائي خفيف وغير لزج: ينساب بسهولة على البشرة ويُمتص بسرعة مع لمسة مرطبة وناعمة، ومناسب للاستخدام اليومي.\n​تفتيح لطيف ودعم للبشرة: غني بـ النياسيناميد (Niacinamide) ومستخلصات نباتية مرطبة ومهدئة للحفاظ على نضارة البشرة.\n​أبرز المكونات الفعالة:\n​النياسيناميد (Niacinamide): لتفتيح البشرة وتوحيد لونها ودعم حاجزها الواقي.\n​مستخلص الأغاف الأزرق (Blue Agave Leaf Extract) والصبار (Aloe Ferox Leaf Extract): للترطيب العميق وتهدئة البشرة.\n​مستخلص نبتة الهوتوينيا (Houttuynia Cordata Extract) ورشيح الخميرة المخمرة (Yeast Ferment Filtrate): لتهدئة البشرة وتعزيز رطوبتها.\n​فلاتر حماية كيميائية: مثل Homosalate، Ethylhexyl Methoxycinnamate، Ethylhexyl Salicylate، Avobenzone، Octocrylene، وBis-Ethylhexyloxyphenol Methoxyphenyl Triazine",
+        "en": "Korean chemical daily sunscreen containing 66.7% hydrating essence for high and broad-spectrum sun protection (SPF50+ PA++++) with deep hydration, light and non-sticky texture leaving the skin smooth and refreshed.\nMain features and benefits:\nHigh protection and hydrating: Provides effective protection against UVA and UVB rays without causing dryness or tightness, making it ideal for dry and combination skin.\nLight and non-sticky watery texture: Glides easily on the skin and absorbs quickly with a moisturizing and smooth touch, suitable for daily use.\nGentle brightening and skin support: Rich in niacinamide and hydrating, soothing plant extracts to maintain skin radiance.\nKey active ingredients:\nNiacinamide: For brightening the skin, evening out skin tone and supporting the skin barrier.\nBlue agave leaf extract and aloe ferox leaf extract: For deep hydration and soothing the skin.\nHouttuynia cordata extract and yeast ferment filtrate: For soothing the skin and enhancing its moisture.\nChemical filters: Such as Homosalate, Ethylhexyl Methoxycinnamate, Ethylhexyl Salicylate, Avobenzone, Octocrylene, and Bis-Ethylhexyloxyphenol Methoxyphenyl Triazine.",
         "ko": ""
       },
       "usage": {
-        "ar": "",
-        "en": "",
+        "ar": "​طريقة الاستخدام:\n​1. في الخطوة الأخيرة من روتين العناية الأساسي بالبشرة، وزعي كمية مناسبة من واقي الشمس بالتساوي على الوجه والمناطق المعرضة للشمس.\n​2. تجنبي ملامسة منطقة العينين مباشرة.\n​يُنصح بإعادة تطبيقه كل ساعتين عند التعرض المستمر للشمس.",
+        "en": "​How to use:\n​1. In the final step of your basic skincare routine, apply an appropriate amount of sunscreen evenly to the face and sun-exposed areas.\n​2. Avoid direct contact with the eye area.\n​Reapply every two hours when exposed to the sun continuously.",
         "ko": ""
       }
     },
