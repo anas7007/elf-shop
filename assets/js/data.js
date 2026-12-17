@@ -7,7 +7,7 @@
    ========================================================= */
 window.ELF_DATA = {
   "version": 1,
-  "updatedAt": "2026-12-17T12:14:33.682Z",
+  "updatedAt": "2026-12-17T12:22:21.362Z",
   "settings": {
     "storeName": "The Elf Shop",
     "since": 2013,
@@ -3217,7 +3217,7 @@ window.ELF_DATA = {
       "id": "stales-chopstisks",
       "cat": "kitchen",
       "price": 100,
-      "oldPrice": null,
+      "oldPrice": 120,
       "tags": [
         "best"
       ],
