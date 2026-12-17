@@ -7,7 +7,7 @@
    ========================================================= */
 window.ELF_DATA = {
   "version": 1,
-  "updatedAt": "2026-12-17T09:09:57.551Z",
+  "updatedAt": "2026-12-17T09:12:23.660Z",
   "settings": {
     "storeName": "The Elf Shop",
     "since": 2013,
@@ -2144,14 +2144,18 @@ window.ELF_DATA = {
     {
       "id": "deepcleanser",
       "cat": "skincare",
-      "price": 1000,
-      "oldPrice": null,
+      "price": 850,
+      "oldPrice": 1400,
       "tags": [
         "new"
       ],
       "size": "180",
       "hidden": false,
-      "images": [],
+      "images": [
+        "assets/products/deepcleanser-mxrccb570.jpg",
+        "assets/products/deepcleanser-mxrccb571.jpg",
+        "assets/products/deepcleanser-mxrccb572.jpg"
+      ],
       "art": {
         "type": "bottle",
         "c1": "#E8ECFF",
@@ -2164,13 +2168,13 @@ window.ELF_DATA = {
         "ko": ""
       },
       "desc": {
-        "ar": "",
-        "en": "",
+        "ar": "منظف كريمي لطيف يذيب المكياج، الدهون الزائدة، والشوائب بفعالية من أعماق المسام، ويمنح البشرة تنظيفاً عميقاً مع تغذية وترطيب في خطوة واحدة، ليتركها صافية وناعمة ومشرقة دون أن يسبب جفافاً.\n​أبرز المميزات والفوائد:\n​عناية مزدوجة (تنظيف وتغذية): تذيب جزيئات المنظف بقايا المكياج والزهم، وتُكوّن في الوقت نفسه طبقة مرطبة تحافظ على إشراقة البشرة ومرونتها.\n​تركيبة كريمية لطيفة: قوام كريمي أبيض يزيل الشوائب بلطف دون تهيج البشرة.\n​تأثير التدليك والتنقية: يساعد أثناء التدليك على إزالة الأوساخ العالقة ومنح البشرة مظهراً نقياً وصحياً.\n​الترتيب في الروتين: يُعد الخطوة الأولى في مجموعة Atomy Evening Care (قبل الغسول الرغوي، وجل التقشير، وماسك التقشير).\n​أبرز المكونات الفعالة:\n​مستخلص الجينسنغ وأوراق الجنكة (Ginseng & Ginkgo Leaf Extract): لترطيب وشد البشرة المرهقة.\n​ماء الشاي الأخضر (Green Tea Water): لتنقية البشرة ودعم ترطيبها وصفائها.\n​مستخلص الجزر والتوكوفيرول أسيتات (Carrot Extract & Tocopherol Acetate): لتغذية البشرة وتعزيز مرونتها ومنحها إشراقة صحية.",
+        "en": "A gentle creamy cleanser that effectively dissolves makeup, excess oil, and impurities from deep within the pores, providing the skin with a deep cleanse and nourishment in one step, leaving it clear, smooth, and radiant without causing dryness.\n​Key features and benefits:\n​Double care (cleansing and nourishment): The cleanser's particles dissolve makeup and sebum residues, while simultaneously forming a moisturizing layer that maintains the skin's radiance and elasticity.\n​Gentle creamy texture: A white creamy texture that gently removes impurities without irritating the skin.\n​Massage and purification effect: Helps during massage to remove stuck dirt and give the skin a clean and healthy appearance.\n​Order in routine: It is the first step in the Atomy Evening Care line (before cleansing foam, exfoliating gel, and exfoliating mask).\n​Key active ingredients:\n​Ginseng and Ginkgo Leaf Extract: To moisturize and firm tired skin.\n​Green Tea Water: To purify the skin and support its hydration and clarity.\n​Carrot Extract & Tocopherol Acetate: To nourish the skin, enhance its elasticity, and give it a healthy glow.",
         "ko": ""
       },
       "usage": {
-        "ar": "",
-        "en": "",
+        "ar": "​طريقة الاستخدام:\n​1. ضعي كمية مناسبة من المنظف على بشرة جافة.\n​2. دلكي الوجه بلطف لإذابة المكياج والشوائب.\n​3. امسحيه بمنديل ناعم أو اشطفيه جيداً بالماء الفاتر، ثم تابعي باستخدام الغسول الرغوي (Foam Cleanser).",
+        "en": "​How to use:\n​1. Apply an appropriate amount of cleanser to dry skin.\n​2. Gently massage the face to dissolve makeup and impurities.\n​3. Wipe off with a soft tissue or rinse thoroughly with warm water, then continue with the cleansing foam (Foam Cleanser).",
         "ko": ""
       }
     },
