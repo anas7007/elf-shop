@@ -7,7 +7,7 @@
    ========================================================= */
 window.ELF_DATA = {
   "version": 1,
-  "updatedAt": "2026-12-17T09:00:45.471Z",
+  "updatedAt": "2026-12-17T09:03:50.010Z",
   "settings": {
     "storeName": "The Elf Shop",
     "since": 2013,
@@ -2002,14 +2002,17 @@ window.ELF_DATA = {
     {
       "id": "tooth-past-small",
       "cat": "skincare",
-      "price": 280,
-      "oldPrice": null,
+      "price": 200,
+      "oldPrice": 280,
       "tags": [
         "new"
       ],
       "size": "120",
       "hidden": false,
-      "images": [],
+      "images": [
+        "assets/products/tooth-past-small-mxrc1at60.jpg",
+        "assets/products/tooth-past-small-mxrc1at61.jpg"
+      ],
       "art": {
         "type": "bottle",
         "c1": "#E8ECFF",
@@ -2022,13 +2025,13 @@ window.ELF_DATA = {
         "ko": ""
       },
       "desc": {
-        "ar": "",
-        "en": "",
+        "ar": "معجون أسنان يومي غني بخلاصة البروبوليس (صمغ النحل) وخلاصة الشاي الأخضر، يساعد على تنظيف الأسنان بفعالية، وتقليل التكلسات والبلاك، وإنعاش النفس مع عناية لطيفة باللثة.\n​أبرز المميزات والفوائد:\n​عناية باللثة ونفس منعش: يحتوي على خلاصة البروبوليس المعروفة بخصائصها المهدئة والحامية، وخلاصة الشاي الأخضر التي تساعد على تنقية الفم ومنح رائحة نفس منعشة.\n​تقليل البلاك والتكلسات: يساعد مع التفريش المنتظم على إزالة بقايا الطعام والترسبات السطحية وتقليل تراكم الجير.\n​حجم عملي للسفر والحقيبة: عبوة 50 جرام خفيفة ومناسبة للحقيبة اليومية أو السفر والتنقل.",
+        "en": "Daily toothpaste enriched with propolis (bee glue) and green tea extract, effectively cleans teeth, reduces tartar and plaque, and refreshes breath with gentle care for the gums.\n​Key features and benefits:\n​Gum care and fresh breath: Contains propolis extract known for its soothing and protective properties, and green tea extract that helps purify the mouth and provide a refreshing breath.\n​Reduces plaque and tartar: Helps remove food residue and surface deposits with regular brushing and reduces tartar buildup.\n​Practical size for travel and bags: 50g light tube suitable for daily bags or travel.",
         "ko": ""
       },
       "usage": {
-        "ar": "",
-        "en": "",
+        "ar": "​طريقة الاستخدام:\n​ضعي كمية مناسبة من المعجون على فرشاة الأسنان، واغسلي أسنانك جيداً بعد الوجبات أو مرتين يومياً على الأقل، ثم اشطفي الفم بالماء.",
+        "en": "How to use:\nApply an adequate amount of paste to the toothbrush, wash your teeth well after meals or at least twice a day, then rinse your mouth with water.",
         "ko": ""
       }
     },
