@@ -7,7 +7,7 @@
    ========================================================= */
 window.ELF_DATA = {
   "version": 1,
-  "updatedAt": "2026-12-17T10:51:40.735Z",
+  "updatedAt": "2026-12-17T10:53:19.649Z",
   "settings": {
     "storeName": "The Elf Shop",
     "since": 2013,
@@ -1483,13 +1483,13 @@ window.ELF_DATA = {
         "ko": ""
       },
       "desc": {
-        "ar": "",
-        "en": "",
+        "ar": "مجموعة كورية متكاملة من 3 خطوات مصممة للعناية بأنف أنظف ومسام أكثر نعومة؛ تبدأ بإذابة الدهون والرؤوس السوداء وتليينها، ثم إزالة الشوائب العالقة، وتنتهي بتهدئة البشرة وترطيبها وتحسين مظهر المسام دون إجهاد زائد.\n​أبرز المميزات والفوائد:\n​عناية متكاملة في 3 خطوات: تجمع بين تليين الدهون، إزالة الشوائب، وتهدئة المسام في عبوة واحدة متكاملة.  \n​تسهيل التخلص من الرؤوس السوداء: الخطوة الأولى تساعد على إخراج الدهون المتراكمة وتليينها لتكون إزالتها أسهل وألطف.  \n​تهدئة وإنعاش بعد التنظيف: الخطوة الثالثة تمنح الأنف ترطيباً وتهدئة بعد خطوة الإزالة لترك البشرة بملمس مريح وناعم.  \n​مناسب للاستخدام الأسبوعي المنزلي: خيار عملي للعناية الدورية بالمسام في المنزل.  \n​أبرز المكونات الفعالة (حسب التركيبة):\n​مكونات مرطبة ومهدئة (في الخطوة 1 و3): مثل الجلسرين (Glycerin)، الألانتوين (Allantoin)، مستخلص الألوفيرا (Aloe Vera)، مستخلص الشاي الأخضر (Green Tea)، ومستخلص بندق الساحرة (Witch Hazel) للمساعدة في ترطيب وتهدئة البشرة.  \n​مكونات إزالة وتثبيت (في الخطوة 2): تركيبة لاصقة مصممة لالتقاط الدهون والشوائب السطحية عند جفافها وإزالتها.",
+        "en": "Complete 3-step Korean set designed for a cleaner nose and smoother pores; starts by dissolving and softening blackheads and sebum, then removing trapped impurities, and ends by soothing and hydrating the skin and improving the appearance of pores without excessive irritation.\n\nKey Features and Benefits:\n\n3-Step Complete Care: Combines sebum softening, impurity removal, and pore soothing in one comprehensive package.\n\nEasier Blackhead Removal: The first step helps to draw out accumulated sebum and soften it for easier and gentler removal.\n\nSoothing and Revitalizing After Cleansing: The third step provides hydration and soothing after the removal step, leaving the skin with a comfortable and smooth feel.\n\nSuitable for Weekly Home Use: A practical option for periodic pore care at home.\n\nKey Active Ingredients (According to the Formula):\n\nHydrating and Soothing Ingredients (in Step 1 & 3): Such as glycerin (Glycerin), allantoin (Allantoin), aloe vera extract (Aloe Vera), green tea extract (Green Tea), and witch hazel extract (Witch Hazel) to help hydrate and soothe the skin.\n\nRemoval and Fixing Ingredients (in Step 2): A sticky formula designed to capture surface sebum and impurities upon drying and remove them.",
         "ko": ""
       },
       "usage": {
-        "ar": "",
-        "en": "",
+        "ar": "​طريقة الاستخدام:\n​1. الخطوة 1 (فتح وتليين المسام): بعد غسل الوجه، ضعي لصقة الخطوة الأولى على الأنف لمدة 15 إلى 20 دقيقة، ثم أزيليها وامسحي الدهون التي ظهرت بلطف.  \n​2. الخطوة 2 (إزالة الرؤوس السوداء): بأيدٍ جافة أزيلي الغلاف الشفاف، بلّلي الأنف بالماء جيداً، ثم ثبّتي لصقة الخطوة الثانية واتركيها 10 إلى 15 دقيقة حتى تجف تماماً، ثم انزعيها ببطء ورفق.\n​3. الخطوة 3 (تهدئة وتنعيم المسام): ضعي لصقة الخطوة الثالثة على الأنف لمدة 5 إلى 10 دقائق، ثم أزيليها وربّتي بلطف على ما تبقى من الإيسنس حتى تمتصه البشرة.  \n​(تنبيه: لا تُستخدم على البشرة المتهيجة أو المجروحة أو التي بها حبوب ملتهبة، ويُتجنب ملامسة العينين، ويُكتفى باستخدامها مرة واحدة أسبوعياً أو حسب حاجة البشرة).",
+        "en": "​How to use:\n​1. Step 1 (Open and soften pores): After washing your face, apply the first step patch on your nose for 15 to 20 minutes, then remove it and gently wipe off the oil that appeared.  \n​2. Step 2 (Remove blackheads): With dry hands, remove the transparent cover, wet your nose well with water, then apply the second step patch and leave it for 10 to 15 minutes until it is completely dry, then peel it off slowly and gently.\n​3. Step 3 (Sooth and smooth pores): Apply the third step patch on your nose for 5 to 10 minutes, then remove it and gently pat on the remaining essence until the skin absorbs it.  \n​(Warning: Do not use on irritated, wounded or acne-prone skin, avoid contact with eyes, and use it once a week or as needed by the skin).",
         "ko": ""
       }
     },
