@@ -7,7 +7,7 @@
    ========================================================= */
 window.ELF_DATA = {
   "version": 1,
-  "updatedAt": "2026-12-17T12:10:58.241Z",
+  "updatedAt": "2026-12-17T12:14:33.682Z",
   "settings": {
     "storeName": "The Elf Shop",
     "since": 2013,
@@ -3144,9 +3144,10 @@ window.ELF_DATA = {
       "id": "grape-candy",
       "cat": "kitchen",
       "price": 15,
-      "oldPrice": null,
+      "oldPrice": 25,
       "tags": [
-        "new"
+        "new",
+        "best"
       ],
       "size": "10",
       "hidden": false,
