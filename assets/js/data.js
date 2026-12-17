@@ -7,7 +7,7 @@
    ========================================================= */
 window.ELF_DATA = {
   "version": 1,
-  "updatedAt": "2026-12-17T11:56:11.047Z",
+  "updatedAt": "2026-12-17T11:57:44.718Z",
   "settings": {
     "storeName": "The Elf Shop",
     "since": 2013,
@@ -2839,13 +2839,13 @@ window.ELF_DATA = {
         "ko": ""
       },
       "desc": {
-        "ar": "",
-        "en": "",
+        "ar": "ماسك ورقي كوري غني بإيسنس الكولاجين (Collagen)، صُمم لترطيب البشرة ودعم مرونتها ونعومتها ومنحها مظهراً أكثر حيوية وراحة خلال 15 إلى 20 دقيقة فقط. خيار عملي ومناسب للبشرة الجافة أو المجهدة أو التي تحتاج إلى ترطيب ودعم لمظهر المرونة بشكل منتظم.  \n​أبرز المميزات والفوائد:\n​دعم مرونة ونعومة البشرة: يساعد على تحسين مظهر مرونة الجلد وتنعيم ملمسه ليبدو أكثر ليونة وراحة.  \n​ترطيب مريح ومناسب للاستخدام المنتظم: يمنح البشرة ترطيباً خفيفاً إلى متوسط يساعد في تقليل مظهر الجفاف والخشونة.  \n​قماش مريح ومشبع بالإيسنس: يلتصق برفق على الوجه ليوزع خلاصة الترطيب بشكل متساوٍ.  \n​عملي للعناية اليومية أو الأسبوعية: سهل الاستخدام في روتين العناية المعتاد أو عند الرغبة في تجديد انتعاش البشرة سريعاً.  \n​أبرز المكونات الفعالة:\n​كولاجين متحلل / خلاصة الكولاجين (Hydrolyzed Collagen / Collagen Extract): لدعم ترطيب البشرة وتحسين مظهر مرونتها ونعومتها.  \n​مكونات مرطبة ومهدئة: مثل الجلسرين (Glycerin)، هيالورونات الصوديوم (Sodium Hyaluronate)، الألانتوين (Allantoin)، ومستخلصات نباتية داعمة للترطيب والحيوية حسب التركيبة.",
+        "en": "Korean sheet mask rich in collagen essence (Collagen), designed to hydrate the skin, support its elasticity and smoothness, and give it a more lively and comfortable appearance in just 15 to 20 minutes. A practical choice suitable for dry, tired, or skin in need of regular hydration and elasticity support.  \n​Key features and benefits:\n​Supports skin elasticity and smoothness: Helps improve the appearance of skin elasticity and smoothness, making it look softer and more comfortable.  \n​Comfortable hydration suitable for regular use: Provides light to medium hydration that helps reduce the appearance of dryness and roughness.  \n​Comfortable fabric soaked in essence: Gently adheres to the face to evenly distribute the hydrating essence.  \n​Practical for daily or weekly care: Easy to use in your regular skincare routine or when you want to quickly refresh your skin.  \n​Key active ingredients:\n​Hydrolyzed collagen / collagen extract (Hydrolyzed Collagen / Collagen Extract): To support skin hydration and improve the appearance of elasticity and smoothness.  \n​Hydrating and soothing ingredients: Such as glycerin (Glycerin), sodium hyaluronate (Sodium Hyaluronate), allantoin (Allantoin), and plant extracts that support hydration and vitality according to the formula.",
         "ko": ""
       },
       "usage": {
-        "ar": "",
-        "en": "",
+        "ar": "​طريقة الاستخدام:\n​1. نظّفي وجهكِ جيداً وجهّزي البشرة بالتونر.  \n​2. أخرجي الماسك من الكيس ووزعيه بالتساوي على الوجه مع تجنب منطقة العينين والفم.  \n​3. اتركيه لمدة 15 إلى 20 دقيقة ثم أزيليه برفق.  \n​4. ربّتي بأطراف الأصابع على ما تبقى من الإيسنس حتى تمتصه البشرة، وأكملي بمرطبكِ المعتاد (دون الحاجة لشطفه في العادة).\n(تنبيه: للاستخدام الخارجي ولمرة واحدة فقط؛ يُفضل إجراء اختبار حساسية مسبقاً وتجنب وضعه على البشرة المتهيجة أو المجروحة).",
+        "en": "Usage method:\n1. Clean your face thoroughly and prepare your skin with toner.\n2. Remove the mask from the packet and spread it evenly on your face, avoiding the eye and mouth areas.\n3. Leave it on for 15 to 20 minutes, then gently remove it.\n4. Pat the remaining essence with your fingertips until your skin absorbs it, then finish with your usual moisturizer (no need to rinse it off usually).\n(Warning: For external use only, one-time use; it is preferable to conduct a sensitivity test beforehand and avoid applying it to irritated or wounded skin).",
         "ko": ""
       }
     },
