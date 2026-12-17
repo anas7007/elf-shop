@@ -7,7 +7,7 @@
    ========================================================= */
 window.ELF_DATA = {
   "version": 1,
-  "updatedAt": "2026-12-17T09:53:37.319Z",
+  "updatedAt": "2026-12-17T09:56:11.748Z",
   "settings": {
     "storeName": "The Elf Shop",
     "since": 2013,
@@ -843,13 +843,13 @@ window.ELF_DATA = {
         "ko": ""
       },
       "desc": {
-        "ar": "",
-        "en": "",
+        "ar": "أمبول كوري معزز (Booster) عالي التركيز مخصص لتفتيح البشرة الباهتة وتوحيد لونها واستعادة حيويتها وإشراقتها الزجاجية (Glass Skin). يجمع بين فعالية فيتامين C والجلوتاثيون والنياسيناميد مع 5 أنواع من السيراميد لحماية حاجز البشرة وترطيبها، ويأتي بتصميم مبتكر بأداة سحب تشبه السرنجة للحفاظ على نقاء المكونات ودقة الجرعة.\n​أبرز المميزات والفوائد:\n​تفتيح قوي ومكافحة التصبغات: يعمل على تقليل البقع الداكنة، وآثار الحبوب، والبهتان، وتوحيد لون البشرة لمظهر أكثر صفاءً ونضارة.\n​تقوية حاجز البشرة وترطيبها: غني بمركب السيراميد وحمض الهيالورونيك لترطيب البشرة بعمق ومنع جفافها دون التسبب في تهيجها.\n​تصميم صحي ومبتكر (Syringe Applicator): يأتي بأداة توزيع دقيقة تشبه السرنجة (بدون إبرة) تضمن سحب الكمية المطلوبة بدقة وتمنع تلوث المنتج أو أكسدته بسرعة.\n​قوام خفيف ومناسب للاستخدام اليومي: قوام ناعم سريع الامتصاص ينساب بسهولة، ومناسب لجميع أنواع البشرة (بما في ذلك البشرة الباهتة أو التي تعاني من تفاوت اللون).\n​آمن ومختبر جلدياً: مصمم ليكون لطيفاً على البشرة (مناسب للاستخدام صباحاً ومساءً، مع أهمية وضع واقي شمس نهاراً).\n​أبرز المكونات الفعالة:\n​فيتامين C (Vitamin C): لتفتيح البشرة، وتقليل مظهر البقع الداكنة، وتعزيز النضارة.\n​الجلوتاثيون (Glutathione): مضاد أكسدة قوي يساعد على تثبيط الميلانين ومنح البشرة إشراقة واضحة.\n​النياسيناميد (Niacinamide): لتوحيد لون البشرة وتحسين ملمسها ودعم الحاجز الواقي.\n​مركب 5 سيراميد (5-Ceramide Complex) وحمض الهيالورونيك (Hyaluronic Acid): لترطيب البشرة بعمق والحفاظ على مرونتها ورطوبتها.",
+        "en": "High-concentration Korean booster ampoule for brightening dull skin, evening out skin tone, and restoring its glass-like radiance. Combines the power of Vitamin C, glutathione, and niacinamide with 5 types of ceramides to protect the skin barrier and moisturize, comes with an innovative syringe-like applicator to keep ingredients pure and doses accurate.\n​Key features and benefits:\n​Strong brightening and anti-pigmentation: Reduces dark spots, acne marks, dullness, and evens out skin tone for a more radiant and youthful appearance.\n​Strengthens skin barrier and moisturizes: Rich in ceramide compound and hyaluronic acid to deeply hydrate the skin and prevent dryness without causing irritation.\n​Healthy and innovative design (Syringe Applicator): Comes with a precise, syringe-like (needle-free) dispenser that ensures the exact amount is drawn out and prevents the product from being contaminated or oxidized quickly.\n​Light texture suitable for daily use: Smooth, fast-absorbing consistency that glides on easily, suitable for all skin types (including dull or uneven skin).\n​Safe and dermatologically tested: Designed to be gentle on the skin (suitable for morning and evening use, with the importance of applying sunscreen during the day).\n​Key active ingredients:\n​Vitamin C: For brightening the skin, reducing the appearance of dark spots, and enhancing radiance.\n​Glutathione: A powerful antioxidant that helps inhibit melanin and gives the skin a clear glow.\n​Niacinamide: For evening out skin tone, improving texture, and supporting the protective barrier.\n​5-Ceramide Complex and Hyaluronic Acid: For deeply hydrating the skin and maintaining its elasticity and moisture.",
         "ko": ""
       },
       "usage": {
-        "ar": "",
-        "en": "",
+        "ar": "​طريقة الاستخدام:\n​1. أزيلي الغطاء وأدخلي أداة السحب (السرنجة) المرفقة داخل فوهة العبوة.\n​2. أميلي العبوة قليلاً واسحبي الكمية المناسبة (2–3 قطرات) من الأمبول.\n​3. بعد غسل الوجه (وبعد التونر)، وزعي المنتج بالتساوي على الوجه والرقبة وربّتي بلطف بأطراف الأصابع حتى يتم الامتصاص بالكامل، ثم تابعي بالمرطب.\n​يُستخدم صباحاً ومساءً (مع ضرورة استخدام واقي شمس خلال النهار). (نصيحة إضافية: يمكن استخدامه قبل الماسكات الورقية لتعزيز الامتصاص والإشراقة).",
+        "en": "​How to use:\n​1. Remove the cap and insert the provided dropper into the bottle opening.\n​2. Tilt the bottle slightly and dispense the appropriate amount (2–3 drops) of the ampoule.\n​3. After cleansing the face (and after toner), apply the product evenly to the face and neck, gently pat with fingertips until fully absorbed, then follow with a moisturizer.\n​Use morning and evening (with sunscreen during the day). (Extra tip: Can be used before sheet masks to enhance absorption and radiance).",
         "ko": ""
       }
     },
