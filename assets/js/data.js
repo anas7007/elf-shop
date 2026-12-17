@@ -7,7 +7,7 @@
    ========================================================= */
 window.ELF_DATA = {
   "version": 1,
-  "updatedAt": "2026-12-17T10:56:43.953Z",
+  "updatedAt": "2026-12-17T10:59:11.448Z",
   "settings": {
     "storeName": "The Elf Shop",
     "since": 2013,
@@ -1592,13 +1592,13 @@ window.ELF_DATA = {
         "ko": ""
       },
       "desc": {
-        "ar": "",
-        "en": "",
+        "ar": "بلسم تنظيف كوري متعدد المهام بقوام ناعم يشبه السوربيه (Sherbet) يذوب على البشرة ليتحول إلى زيت ناعم يزيل المكياج وواقي الشمس والدهون اليومية بسهولة. عند إضافة القليل من الماء يتحول إلى قوام حليبي يُشطف نظيفاً دون ترك أثر دهني مزعج أو إحساس بالشد والجفاف.  \n​أبرز المميزات والفوائد:\n​إزالة فعالة للمكياج وواقي الشمس: يذيب المكياج اليومي والمكياج المقاوم للماء وبقايا واقي الشمس والشوائب الزيتية بلطف دون الحاجة للفرك القاسي.  \n​تحول ذكي للقوام (بلسم ← زيت ← حليب): يبدأ بقوام متماسك ناعم، ثم يتحول مع التدليك إلى زيت خفيف، ومع الماء يصبح مستحلباً حليبياً يسهل شطفه.  \n​يحافظ على توازن رطوبة البشرة: ينظف بعمق مع الحفاظ على نعومة ومرونة البشرة دون تجفيفها.  \n​مناسب لمعظم أنواع البشرة: خيار عملي ومحبوب لمختلف أنواع البشرة (العادية، الجافة، المختلطة، والدهنية عند الشطف الجيد أو استخدام غسول مائي بعده).  \n​ملعقة توزيع مرفقة: يأتي بملعقة صغيرة (Spatula) لأخذ الكمية المطلوبة بسهولة ونظافة.  \n​أبرز المكونات الفعالة:\n​مستخلص الكرز الهندي / الأسيرولا (Acerola Extract): غني بفيتامين C ومضادات الأكسدة للمساعدة في دعم نضارة وإشراقة البشرة.  \n​فيتامين E (Tocopheryl Acetate): مضاد أكسدة يساعد على تلطيف البشرة وحمايتها والحفاظ على نعومتها.\n​مكونات نباتية ومرطبة: مثل ماء الينابيع الساخنة (Onsen-Sui)، مستخلص الخيزران (Bamboo)، مستخلص الروس (Rooibos)، ومستخلص جذور الأنجليكا (Angelica Root) للمساعدة في تهدئة البشرة وترطيبها.",
+        "en": "Korean multi-tasking balm with a smooth sherbet-like texture that melts on the skin to turn into a light oil, easily removing daily makeup, sunscreen, and oil. When a little water is added, it turns into a milky texture that rinses off cleanly without leaving an annoying greasy residue or a tight, dry feeling.  \n​Key features and benefits:\n​Effective makeup and sunscreen removal: Gently dissolves daily makeup, waterproof makeup, and sunscreen residue, as well as oily impurities without the need for harsh rubbing.  \n​Smart texture transformation (balm ← oil ← milk): Starts with a smooth, solid texture, then turns into a light oil with massage, and with water becomes a milky emulsion that is easy to rinse off.  \n​Maintains skin moisture balance: Cleanses deeply while preserving the softness and elasticity of the skin without drying it out.  \n​Suitable for most skin types: A practical and popular choice for various skin types (normal, dry, combination, and oily when rinsed well or followed by a water-based cleanser).  \n​Scoop included: Comes with a small spatula for easily and hygienically taking the required amount.  \n​Key active ingredients:\n​Indian Cherry / Acerola Extract: Rich in vitamin C and antioxidants to help support skin radiance and brightness.  \n​Vitamin E (Tocopheryl Acetate): An antioxidant that helps soften, protect, and maintain the smoothness of the skin.\n​Plant-based and hydrating ingredients: Such as hot spring water (Onsen-Sui), bamboo extract (Bamboo), rooibos extract (Rooibos), and angelica root extract (Angelica Root) to help soothe and hydrate the skin.",
         "ko": ""
       },
       "usage": {
-        "ar": "",
-        "en": "",
+        "ar": "​طريقة الاستخدام:\n​1. تأكدي من أن يديكِ ووجهكِ جافان تماماً.  \n​2. خذي كمية مناسبة (بحجم حبة بازلاء كبيرة تقريباً) باستخدام الملعقة المرفقة، وادفئيها قليلاً بين أطراف الأصابع.  \n​3. دلكي الوجه بلطف بحركات دائرية لإذابة المكياج وواقي الشمس والشوائب، مع التربيت اللطيف على منطقة العيون والشفاه.  \n​4. أضيفي القليل من الماء الفاتر واستمري في التدليك حتى يتحول الزيت إلى قوام حليبي (Emulsify)، ثم اشطفي وجهكِ جيداً بالماء الفاتر.  \n​يُنصح بإتباعه بغسول وجه مائي لطيف لإكمال التنظيف المزدوج (Double Cleansing) خاصة عند وضع مكياج ثقيل أو واقي شمس، ويُفضل إجراء اختبار حساسية قبل الاستخدام الأول.",
+        "en": "​Usage method:\n​1. Make sure your hands and face are completely dry.  \n​2. Take an appropriate amount (about the size of a large pea) using the attached spoon, and warm it slightly between your fingertips.  \n​3. Gently massage your face in circular motions to dissolve makeup, sunscreen, and impurities, with light patting on the eye and lip areas.  \n​4. Add a little warm water and continue massaging until the oil turns into a milky consistency (Emulsify), then rinse your face well with warm water.  \n​It is recommended to follow up with a gentle water-based cleanser to complete double cleansing, especially when wearing heavy makeup or sunscreen. It is advisable to perform an allergy test before first use.",
         "ko": ""
       }
     },
