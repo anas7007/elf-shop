@@ -7,7 +7,7 @@
    ========================================================= */
 window.ELF_DATA = {
   "version": 1,
-  "updatedAt": "2026-12-17T08:50:22.907Z",
+  "updatedAt": "2026-12-17T08:51:30.823Z",
   "settings": {
     "storeName": "The Elf Shop",
     "since": 2013,
@@ -1789,8 +1789,8 @@ window.ELF_DATA = {
     {
       "id": "tooth-brush-set",
       "cat": "skincare",
-      "price": 500,
-      "oldPrice": null,
+      "price": 350,
+      "oldPrice": 550,
       "tags": [
         "best"
       ],
